@@ -9301,8 +9301,19 @@
     "23935597",
     "35980974",
     "23761969",
-    "19243617"
+    "19243617",
+    "30809231",
+    "11602633"
    ],
+   "seed_sentences": {
+    "30809231": [
+     "Also cross-presentation of OVA-protein by CD40-matured CD8+ cDC1 was strongly reduced in Ppef2−/− mice, indicating that DCs have limited T cell priming ability when they lack Ppef2."
+    ],
+    "11602633": [
+     "As IL-12 synthesized by activated CD8+ DCs can be detected within 2 h and reaches steady state levels within 10 h 13, RNA samples were taken 4 h after stimulation and subjected to Northern blot analysis (Fig. 6 A).",
+     "The results presented here for DCs are consistent with these findings, namely the loss of c-Rel does not disrupt splenic DC development, but IL-12 expression by activated CD8+ DCs is impaired."
+    ]
+   },
    "cell": "CL:0001005",
    "objects": {
     "interleukin-12 production": {
@@ -9363,6 +9374,14 @@
     "31681331",
     "8006591"
    ],
+   "seed_sentences": {
+    "18782791": [
+     "In particular, the respective membrane expression of IgD and CD38 distributes mature B cells (Bm) into sequential stages from Bm1 through Bm5 cells.11 Once activated in secondary lymphoid organs, naïve Bm1 (IgD+/CD38−) become Bm2 (IgD+, CD38+), and progress to germinal centre founder Bm2′ cells (IgD+/CD38++)."
+    ],
+    "36091064": [
+     "This model suggests that naive Bm1 cells (IgD+CD38−) become Bm2 cells (IgD+CD38+) once they are activated and then develop into GC founder Bm2′ cells (IgD+CD38++)."
+    ]
+   },
    "cell": "CL:0000962",
    "objects": {
     "B cell differentiation (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
@@ -9436,6 +9455,11 @@
     "27375624",
     "19243617"
    ],
+   "seed_sentences": {
+    "27375624": [
+     "In 2003, Itano and colleagues showed that these resident DCs are primarily composed of MHC-IIhigh/CD11c+/CD11b+/CD205int/CD8αlow/B220− interstitial DCs found in all LN types from the afferent ducts and MHC-IIhigh/CD11c+/CD11b+/CD205high/CD8αint/B220− epidermal Langerhans DCs, which migrate exclusively from the skin to DLNs (43)."
+    ]
+   },
    "cell": "CL:0001015",
    "objects": {
     "dendritic cell migration": {

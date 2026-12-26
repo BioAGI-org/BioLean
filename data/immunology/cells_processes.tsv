@@ -664,6 +664,7 @@ GO:0019882	CL:0000941	quote	capable_of	unstated	34748687|35927511
 GO:0019882	CL:0000990	quote	capable_of	mouse	42096330
 GO:0019882	CL:0000990	quote	capable_of	unstated	30352680
 GO:0019882	CL:0000994	cl	capable_of	unstated	15771572|17850486
+GO:0019882	CL:0001005	quote	capable_of	mouse	30809231
 GO:0019882	CL:0001006	quote	capable_of	unstated	28220120|30036960|42498909
 GO:0019882	CL:0001010	quote	capable_of	human	29971067
 GO:0019882	CL:0001014	quote	capable_of	human	42720713
