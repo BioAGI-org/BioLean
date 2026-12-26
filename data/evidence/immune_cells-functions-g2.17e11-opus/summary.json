@@ -5258,16 +5258,16 @@
    "link": "CL_0001005-function3",
    "statement": "mature CD8-alpha-positive CD11b-negative dendritic cell function interleukin-12 production; interleukin-10 production; antigen processing and presentation",
    "papers_read": null,
-   "quotes_proposed": 1,
-   "quotes_found_in_paper": 1,
-   "sound_supports": 0,
+   "quotes_proposed": 3,
+   "quotes_found_in_paper": 3,
+   "sound_supports": 1,
    "sound_refutes": 0,
-   "papers_with_sound_support": 0,
+   "papers_with_sound_support": 1,
    "meets_g3_large_bar": false,
-   "meets_bar": false,
+   "meets_bar": true,
    "cost_searcher_usd": 0.0,
-   "cost_checker_usd": 0.142526,
-   "cost_per_sound_quote_usd": null
+   "cost_checker_usd": 0.201241,
+   "cost_per_sound_quote_usd": 0.201241
   },
   {
    "link": "CL_0001053-function3",
@@ -5361,10 +5361,10 @@
   }
  ],
  "cost_searcher_usd": 0.0,
- "cost_checker_usd": 0.959368,
+ "cost_checker_usd": 1.018083,
  "links_waiting": 0,
- "sound_quotes": 6,
- "cost_total_usd": 0.959368,
- "cost_per_sound_quote_usd": 0.159895,
- "checker_cost_per_sound_quote_usd": 0.159895
+ "sound_quotes": 7,
+ "cost_total_usd": 1.018083,
+ "cost_per_sound_quote_usd": 0.14544,
+ "checker_cost_per_sound_quote_usd": 0.14544
 }
