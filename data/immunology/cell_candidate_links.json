@@ -9465,6 +9465,122 @@
      "curie": "GO:0046630"
     }
    }
+  },
+  {
+   "id": "CL_0000775-function4",
+   "kind": "cell",
+   "agent": "neutrophil",
+   "effect": "function",
+   "targets": [
+    "type III hypersensitivity"
+   ],
+   "need": 1,
+   "meaning": "Any of the immature or mature forms of a granular leukocyte that in its mature form has a nucleus with three to five lobes connected by slender threads of chromatin, and cytoplasm containing fine inconspicuous granules and stainable by neutral dyes. Also called: neutrocyte; neutrophil leucocyte; neutrophil leukocyte; neutrophilic leucocyte; neutrophilic leukocyte.",
+   "seed_pmids": [
+    "30263032",
+    "23994464",
+    "22197976",
+    "24562309",
+    "25827019"
+   ],
+   "cell": "CL:0000775",
+   "objects": {
+    "type III hypersensitivity": {
+     "rel": "RO:0002215",
+     "curie": "GO:0001802"
+    }
+   }
+  },
+  {
+   "id": "CL_0000786-function4",
+   "kind": "cell",
+   "agent": "plasma cell",
+   "effect": "function",
+   "targets": [
+    "type IIb hypersensitivity"
+   ],
+   "need": 1,
+   "meaning": "A terminally differentiated, post-mitotic, antibody secreting cell of the B cell lineage with the phenotype CD138-positive, surface immunonoglobulin-negative, and MHC Class II-negative. Plasma cells are oval or round with extensive rough endoplasmic reticulum, a well-developed Golgi apparatus, and a round nucleus having a characteristic cartwheel heterochromatin pattern and are devoted to producing large amounts of immunoglobulin. Also called: plasma B cell; plasma B-cell; plasmacyte; plasmocyte.",
+   "seed_pmids": [
+    "27752256",
+    "28620373",
+    "19447676",
+    "20081059",
+    "20839338",
+    "20951740",
+    "6364822",
+    "12193648",
+    "15714584",
+    "17067941",
+    "28459117",
+    "31892341"
+   ],
+   "cell": "CL:0000786",
+   "objects": {
+    "type IIb hypersensitivity": {
+     "rel": "RO:0002215",
+     "curie": "GO:0001795"
+    }
+   }
+  },
+  {
+   "id": "CL_0000816-function3",
+   "kind": "cell",
+   "agent": "immature B cell",
+   "effect": "function",
+   "targets": [
+    "central B cell anergy (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)",
+    "central B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
+   ],
+   "need": 1,
+   "meaning": "An immature B cell is a B cell that has the phenotype surface IgM-positive and surface IgD-negative, and have not undergone class immunoglobulin class switching or peripheral encounter with antigen and activation. Also called: immature B lymphocyte; immature B-cell; immature B-lymphocyte; newly formed B cell.",
+   "seed_pmids": [
+    "22558161",
+    "31562329",
+    "36220996",
+    "19620627",
+    "20081059",
+    "20839338",
+    "23087687"
+   ],
+   "cell": "CL:0000816",
+   "objects": {
+    "central B cell anergy (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
+     "rel": "RO:0000056",
+     "curie": "GO:0002341"
+    },
+    "central B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
+     "rel": "RO:0000056",
+     "curie": "GO:0002348"
+    }
+   }
+  },
+  {
+   "id": "CL_0000236-function9",
+   "kind": "cell",
+   "agent": "B cell",
+   "effect": "function",
+   "targets": [
+    "peripheral B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
+   ],
+   "need": 1,
+   "meaning": "A lymphocyte of B lineage that is capable of B cell mediated immunity. Also called: B lymphocyte; B-cell; B-lymphocyte.",
+   "seed_pmids": [
+    "15897279",
+    "1903427",
+    "24890772",
+    "25827019",
+    "31892341",
+    "6364822",
+    "33324003"
+   ],
+   "cell": "CL:0000236",
+   "objects": {
+    "peripheral B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
+     "rel": "RO:0000056",
+     "curie": "GO:0002350"
+    }
+   }
   }
  ]
 }
