@@ -154,6 +154,7 @@ GO:0002339	CL:0000958	quote	capable_of	unstated	32183811|42859222
 GO:0002339	CL:0009111	quote	capable_of	mouse	27162138|38261619
 GO:0002339	CL:0009111	quote	capable_of	unstated	42614320|42693308
 GO:0002340	CL:0000816	quote	participates_in	unstated	20861359
+GO:0002341	CL:0000816	quote	participates_in	unstated	31562329
 GO:0002342	CL:0000816	quote	participates_in	mouse	16778059|33557010|36637517|38824171
 GO:0002342	CL:0000816	quote	participates_in	unstated	26605835
 GO:0002343	CL:0000236	quote	participates_in	unstated	42148072
@@ -161,8 +162,10 @@ GO:0002345	CL:0000844	quote	capable_of	human	38620028
 GO:0002346	CL:0000236	quote	participates_in	unstated	42148072|42882397
 GO:0002347	CL:0000623	mouse_go	capable_of	mouse	31024568
 GO:0002348	CL:0000816	quote	participates_in	mouse	38796853
+GO:0002348	CL:0000816	quote	participates_in	unstated	36220996
 GO:0002349	CL:0000043	cl	capable_of	unstated	18466030|19231594|20837449
 GO:0002349	CL:0000097	cl	capable_of	unstated	9354811|15153310|16330751|16455980|18483499|19671378|21236338
+GO:0002350	CL:0000236	quote	participates_in	mouse	1903427
 GO:0002351	CL:0000043	cl	capable_of	unstated	18466030|19231594|20837449
 GO:0002356	CL:0000236	quote	participates_in	unstated	28580957
 GO:0002358	CL:0000236	quote	participates_in	mouse	25172502|39911392

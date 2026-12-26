@@ -125,6 +125,25 @@
      "curie": "GO:0090719"
     }
    }
+  },
+  {
+   "id": "CL_0000786-function4",
+   "kind": "cell",
+   "agent": "plasma cell",
+   "effect": "function",
+   "targets": [
+    "type IIb hypersensitivity"
+   ],
+   "need": 1,
+   "meaning": "A terminally differentiated, post-mitotic, antibody secreting cell of the B cell lineage with the phenotype CD138-positive, surface immunonoglobulin-negative, and MHC Class II-negative. Plasma cells are oval or round with extensive rough endoplasmic reticulum, a well-developed Golgi apparatus, and a round nucleus having a characteristic cartwheel heterochromatin pattern and are devoted to producing large amounts of immunoglobulin. Also called: plasma B cell; plasma B-cell; plasmacyte; plasmocyte. What type IIb hypersensitivity is: An inflammatory response resulting in cell death or dysfunction mediated by the direct binding of antibody to cellular receptors.",
+   "seed_pmids": [],
+   "cell": "CL:0000786",
+   "objects": {
+    "type IIb hypersensitivity": {
+     "rel": "RO:0002215",
+     "curie": "GO:0001795"
+    }
+   }
   }
  ]
 }

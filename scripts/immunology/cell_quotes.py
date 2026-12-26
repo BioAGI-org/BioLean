@@ -129,6 +129,10 @@ G2.17e batch 10: the same route for the last pinned cells with a short name (`# 
 into immune_cells-functions-g2.17e10 (`sound --round g2.17e10`).
 G2.17e batch 11: second phrases for the cells batch 10 searched once with nothing (`# G2.17e batch 11` block), run
 seeds-only into immune_cells-functions-g2.17e11 (`sound --round g2.17e11`).
+G2.19f-seeds: the G2.19f processes batches 6-10 and the gN-reviews rounds left without a sound human quote are
+reseeded with papers whose full text names the cell and the process, found by Europe PMC exact-phrase search
+(`# G2.19f-seeds` block of `cell_function_candidates.tsv`), and run seeds-only (`--max-papers 0`) into
+immune_cells-functions-g2.19f-seeds (`sound --round g2.19f-seeds`), as G2.17k.
 G2.19g-a: batch 4's processes with mouse quotes only are reread in round g2.19f4-reviews (`block-reviews --block
 "G2.19f batch 4"`).
 
@@ -229,7 +233,8 @@ ROUNDS = {'g2.16b': EVIDENCE / 'immune_cells', 'reviews': EVIDENCE / 'immune_cel
           'g2.17e8': EVIDENCE / 'immune_cells-functions-g2.17e8',
           'g2.17e9': EVIDENCE / 'immune_cells-functions-g2.17e9',
           'g2.17e10': EVIDENCE / 'immune_cells-functions-g2.17e10',
-          'g2.17e11': EVIDENCE / 'immune_cells-functions-g2.17e11'}  # Opus: the dir + '-opus'
+          'g2.17e11': EVIDENCE / 'immune_cells-functions-g2.17e11',
+          'g2.19f-seeds': EVIDENCE / 'immune_cells-functions-g2.19f-seeds'}  # Opus: the dir + '-opus'
 CANDIDATES = ROOT / 'data' / 'immunology' / 'cell_function_candidates.tsv'  # G2.17h: (cell, GO process) by hand
 CANDIDATE_LINKS = ROOT / 'data' / 'immunology' / 'cell_candidate_links.json'
 MARKER_CANDIDATE_LINKS = ROOT / 'data' / 'immunology' / 'cell_marker_candidate_links.json'  # G2.18a

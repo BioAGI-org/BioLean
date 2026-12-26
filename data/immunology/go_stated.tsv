@@ -110,13 +110,13 @@ processes	GO:0002337	B-1a B cell differentiation	0	0
 processes	GO:0002338	B-1b B cell differentiation	0	0	
 processes	GO:0002339	B cell selection	0	0	cells:quote
 processes	GO:0002340	central B cell selection	0	0	cells:quote
-processes	GO:0002341	central B cell anergy	0	0	
+processes	GO:0002341	central B cell anergy	0	0	cells:quote
 processes	GO:0002342	central B cell deletion	0	0	cells:quote
 processes	GO:0002343	peripheral B cell selection	0	0	cells:quote
 processes	GO:0002344	B cell affinity maturation	0	0	reactome:pathway
 processes	GO:0002345	peripheral B cell receptor editing	0	0	cells:quote
 processes	GO:0002346	B cell positive selection	0	0	cells:quote
-processes	GO:0002348	central B cell positive selection	0	0	
+processes	GO:0002348	central B cell positive selection	0	0	cells:quote
 processes	GO:0002350	peripheral B cell positive selection	0	0	
 processes	GO:0002352	B cell negative selection	0	0	
 processes	GO:0002354	central B cell negative selection	0	0	

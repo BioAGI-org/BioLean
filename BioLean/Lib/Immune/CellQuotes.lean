@@ -9,7 +9,7 @@ PMC (seeded with the papers the repository already holds for the cell) for a quo
 one of its CL markers or one of its CL functions; each quote is in its paper word for word, and Opus rechecked every
 quote Haiku passed. A quote both pass gives that CL statement with the paper as evidence: ECO:0000304, author statement supported by traceable reference used in manual assertion.
 When the quote is about mouse cells the subject is the cell in a mouse context and the item sets `taxon := mouse`.
-575 statements on 246 cells. No person has checked these marks. -/
+578 statements on 246 cells. No person has checked these marks. -/
 
 namespace BioLean.Immune.CL
 open BioLean
@@ -261,6 +261,8 @@ def quoted_CL_0000236 : List Statement × List Statement × List Statement :=
    qParticipatesInProcess CL_0000236 GO_0002346
     [quote 42148072 2026 "where the temporal relationship between BCR and CD40 signaling are key to determining whether a B-cell is positively or negatively selected." "not stated",
      quote 42882397 2026 "Under normal conditions, this ensures the positive selection of B cells with superior antigen affinity." "not stated"],
+   qMouseParticipatesInProcess CL_0000236 GO_0002350
+    [quote 1903427 1991 "The data indicate that the recruitment of newly generated B cells into the long-lived peripheral B cell pool is mediated through positive selection by internal and/or external antigens." "mouse" (some Taxa.mouse)],
    qParticipatesInProcess CL_0000236 GO_0002356
     [quote 28580957 2017 "GCs are sites within the B cell follicles of secondary lymphoid organs where antigen-stimulated B cells undergo clonal expansion and a series of differentiation events, including somatic hypermutation and immunoglobulin class switching, selection of B cells with high-affinity B cell receptors (affinity maturation), and deletion of self-reactive B cells (negative selection)" "not stated"],
    qParticipatesInProcess CL_0000236 GO_0002358
@@ -1041,6 +1043,8 @@ def quoted_CL_0000816 : List Statement × List Statement × List Statement :=
    [],
    [qParticipatesInProcess CL_0000816 GO_0002340
     [quote 20861359 2010 "In the bone marrow, immature B cells undergo a selection process that eliminates self-reactive specificities and generates the naïve mature B cell repertoire in the periphery (reviewed by (19–21))." "not stated"],
+   qParticipatesInProcess CL_0000816 GO_0002341
+    [quote 31562329 2019 "During B-cell development in the bone marrow (BM), immature B cells expressing a self-reactive B cell receptor (BCR) are negatively selected by three distinct mechanisms: clonal deletion, receptor editing and anergy, to establish self-tolerance1–6." "not stated"],
    qParticipatesInProcess CL_0000816 GO_0002342
     [quote 26605835 2015 "Immature B cells with newly rearranged B cell receptors (BCRs) are first tested for reactivity towards self-antigens in the bone marrow. Depending on the strength of BCR signaling and the physical form of the antigen, reactive cells are deleted [1], subjected to receptor editing [2] or rendered functionally anergic [3]." "not stated"],
    qMouseParticipatesInProcess CL_0000816 GO_0002342
@@ -1048,6 +1052,8 @@ def quoted_CL_0000816 : List Statement × List Statement × List Statement :=
      quote 33557010 2021 "Self-reactive immature B cells are eliminated through apoptosis by tolerance mechanisms, failing to eliminate these cells results in autoimmune diseases." "mouse" (some Taxa.mouse),
      quote 36637517 2023 "Newly generated immature B cells that bind self-antigen with high avidity arrest in differentiation and undergo central tolerance via receptor editing and clonal deletion." "mouse" (some Taxa.mouse),
      quote 38824171 2024 "Clonal deletion of immature B cells was first demonstrated in transgenic mice expressing a monoclonal self-reactive BCR9." "mouse" (some Taxa.mouse)],
+   qParticipatesInProcess CL_0000816 GO_0002348
+    [quote 36220996 2022 "During B-cell development, BCR signaling controls the negative and positive selection of immature B cells in the bone marrow, which largely shape the BCR repertoire." "not stated"],
    qMouseParticipatesInProcess CL_0000816 GO_0002348
     [quote 38796853 2024 "Overall, we show that the transcription factor Foxo1 is a major gatekeeper of central B cell tolerance and that PI3K drives positive selection of immature B cells and establishes allelic exclusion by suppressing Foxo1." "mouse" (some Taxa.mouse)],
    qCapableOfProcess CL_0000816 GO_0002452

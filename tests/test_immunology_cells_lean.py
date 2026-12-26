@@ -636,15 +636,16 @@ def test_g2_19f_batch_6_reviews_round_rereads_its_misses():
 
 def test_g2_19f_batch_7_reviews_round_rereads_its_misses():
     """G2.19f batch 8: batch 7's reviews round rereads its 8 misses and 2 mouse-only processes, unseeded; GO:0002354,
-    whose one quote is pinned under GO:0002516, is not reread."""
+    whose one quote is pinned under GO:0002516, is not reread. G2.19f-seeds confirmed GO:0002341 and GO:0002348, so
+    `block-reviews` no longer lists them."""
     sys.path.insert(0, str(SCRIPT.parent))
     import cell_quotes as cq
     rnd, path = cq.block_round('G2.19f batch 7')
     assert rnd == 'g2.19f7-reviews' and rnd in cq.ROUNDS and cq.round_links(rnd) == path
     links = json.loads(path.read_text(encoding='utf-8'))['links']
     got = {o['curie'] for k in links for o in k['objects'].values()}
-    assert got == {'GO:0002341', 'GO:0002343', 'GO:0002350', 'GO:0002356', 'GO:0002570', 'GO:0002571', 'GO:0002464',
-                   'GO:0001802', 'GO:0002342', 'GO:0002348'}
+    assert got == {'GO:0002343', 'GO:0002350', 'GO:0002356', 'GO:0002570', 'GO:0002571', 'GO:0002464', 'GO:0001802',
+                   'GO:0002342'}
     assert all(k['seed_pmids'] == [] for k in links)
 
 

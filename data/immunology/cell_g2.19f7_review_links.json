@@ -8,26 +8,16 @@
    "agent": "immature B cell",
    "effect": "function",
    "targets": [
-    "central B cell anergy (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)",
-    "central B cell deletion (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)",
-    "central B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
+    "central B cell deletion (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
    ],
    "need": 1,
-   "meaning": "An immature B cell is a B cell that has the phenotype surface IgM-positive and surface IgD-negative, and have not undergone class immunoglobulin class switching or peripheral encounter with antigen and activation. Also called: immature B lymphocyte; immature B-cell; immature B-lymphocyte; newly formed B cell. What central B cell anergy is: Any process contributing to anergy, a state of functional inactivation that occurs as part of tolerance induction, in B cells in the bone marrow. What central B cell deletion is: The deletion of B cells by apoptotic process occurring as part of central tolerance induction and B cell selection. What central B cell positive selection is: Any process leading to positive selection of B cells in the bone marrow. Positive selection is the process in which B or T cells are selected to survive based on signaling through their antigen receptors.",
+   "meaning": "An immature B cell is a B cell that has the phenotype surface IgM-positive and surface IgD-negative, and have not undergone class immunoglobulin class switching or peripheral encounter with antigen and activation. Also called: immature B lymphocyte; immature B-cell; immature B-lymphocyte; newly formed B cell. What central B cell deletion is: The deletion of B cells by apoptotic process occurring as part of central tolerance induction and B cell selection.",
    "seed_pmids": [],
    "cell": "CL:0000816",
    "objects": {
-    "central B cell anergy (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
-     "rel": "RO:0000056",
-     "curie": "GO:0002341"
-    },
     "central B cell deletion (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
      "rel": "RO:0000056",
      "curie": "GO:0002342"
-    },
-    "central B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
-     "rel": "RO:0000056",
-     "curie": "GO:0002348"
     }
    }
   },
@@ -133,6 +123,44 @@
     "type III hypersensitivity": {
      "rel": "RO:0002215",
      "curie": "GO:0001802"
+    }
+   }
+  },
+  {
+   "id": "CL_0000775-function4",
+   "kind": "cell",
+   "agent": "neutrophil",
+   "effect": "function",
+   "targets": [
+    "type III hypersensitivity"
+   ],
+   "need": 1,
+   "meaning": "Any of the immature or mature forms of a granular leukocyte that in its mature form has a nucleus with three to five lobes connected by slender threads of chromatin, and cytoplasm containing fine inconspicuous granules and stainable by neutral dyes. Also called: neutrocyte; neutrophil leucocyte; neutrophil leukocyte; neutrophilic leucocyte; neutrophilic leukocyte. What type III hypersensitivity is: An inflammatory response resulting from recognition of immune complexes via complement or Fc receptors on effector cells leading to activation of neutrophils and other leukocytes and damage to bystander tissue.",
+   "seed_pmids": [],
+   "cell": "CL:0000775",
+   "objects": {
+    "type III hypersensitivity": {
+     "rel": "RO:0002215",
+     "curie": "GO:0001802"
+    }
+   }
+  },
+  {
+   "id": "CL_0000236-function9",
+   "kind": "cell",
+   "agent": "B cell",
+   "effect": "function",
+   "targets": [
+    "peripheral B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
+   ],
+   "need": 1,
+   "meaning": "A lymphocyte of B lineage that is capable of B cell mediated immunity. Also called: B lymphocyte; B-cell; B-lymphocyte. What peripheral B cell positive selection is: Any process leading to positive selection of B cells in the periphery. Positive selection is the process in which B or T cells are selected to survive based on signaling through their antigen receptors.",
+   "seed_pmids": [],
+   "cell": "CL:0000236",
+   "objects": {
+    "peripheral B cell positive selection (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
+     "rel": "RO:0000056",
+     "curie": "GO:0002350"
     }
    }
   }
