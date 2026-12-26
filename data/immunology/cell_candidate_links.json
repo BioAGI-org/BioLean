@@ -9259,6 +9259,212 @@
      "curie": "GO:0032640"
     }
    }
+  },
+  {
+   "id": "CL_0002049-function3",
+   "kind": "cell",
+   "agent": "fraction C precursor B cell",
+   "effect": "function",
+   "targets": [
+    "immunoglobulin V(D)J recombination"
+   ],
+   "need": 1,
+   "meaning": "A precursor B cell that is CD45R-positive, CD43-positive, CD24-positive, and BP-positive. Intracellularly expression of surrogate light chain, Rag1 and Rag2, TdT, occurs while there is no expression of mu heavy chain.",
+   "seed_pmids": [
+    "32081131",
+    "9874565",
+    "25123279",
+    "17582343",
+    "37442242"
+   ],
+   "cell": "CL:0002049",
+   "objects": {
+    "immunoglobulin V(D)J recombination": {
+     "rel": "RO:0002215",
+     "curie": "GO:0033152"
+    }
+   }
+  },
+  {
+   "id": "CL_0001005-function3",
+   "kind": "cell",
+   "agent": "mature CD8-alpha-positive CD11b-negative dendritic cell",
+   "effect": "function",
+   "targets": [
+    "interleukin-12 production",
+    "interleukin-10 production",
+    "antigen processing and presentation"
+   ],
+   "need": 1,
+   "meaning": "Mature CD8-alpha-positive CD11b-negative dendritic cell is a CD8-alpha-positive CD11b-negative dendritic cell that is CD80-high, CD86-high, MHCII-high and is CD83-positive.",
+   "seed_pmids": [
+    "23935597",
+    "35980974",
+    "23761969",
+    "19243617"
+   ],
+   "cell": "CL:0001005",
+   "objects": {
+    "interleukin-12 production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032615"
+    },
+    "interleukin-10 production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032613"
+    },
+    "antigen processing and presentation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0019882"
+    }
+   }
+  },
+  {
+   "id": "CL_0001053-function3",
+   "kind": "cell",
+   "agent": "IgD-negative memory B cell",
+   "effect": "function",
+   "targets": [
+    "immunoglobulin production"
+   ],
+   "need": 1,
+   "meaning": "A memory B cell that lacks expression of surface IgD. Also called: IgD- memory B cell.",
+   "seed_pmids": [
+    "35020866",
+    "39939347",
+    "40695977",
+    "22343568"
+   ],
+   "cell": "CL:0001053",
+   "objects": {
+    "immunoglobulin production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002377"
+    }
+   }
+  },
+  {
+   "id": "CL_0000962-function3",
+   "kind": "cell",
+   "agent": "Bm2 B cell",
+   "effect": "function",
+   "targets": [
+    "B cell differentiation (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
+   ],
+   "need": 1,
+   "meaning": "A follicular B cell that is IgD-positive and CD23-positive and CD38-positive. This naive cell type is activated in the extrafollicular areas via interaction with dendritic cells and antigen specific T cells. Also called: Bm2 B lymphocyte; Bm2 B-cell; Bm2 B-lymphocyte.",
+   "seed_pmids": [
+    "18782791",
+    "36091064",
+    "11564773",
+    "17992590",
+    "18432934",
+    "19350211",
+    "31681331",
+    "8006591"
+   ],
+   "cell": "CL:0000962",
+   "objects": {
+    "B cell differentiation (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
+     "rel": "RO:0000056",
+     "curie": "GO:0030183"
+    }
+   }
+  },
+  {
+   "id": "CL_0001051-function2",
+   "kind": "cell",
+   "agent": "CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell",
+   "effect": "function",
+   "targets": [
+    "tumor necrosis factor production",
+    "type II interferon production"
+   ],
+   "need": 1,
+   "meaning": "A CD4-positive, alpha-beta T cell that has the phenotype CXCR3-negative, CCR6-negative. Also called: CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T lymphocyte; CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T-cell; CD4-positive, CXCR3-negative, CCR6-negative, alpha-beta T-lymphocyte.",
+   "seed_pmids": [
+    "35062785",
+    "38010150",
+    "22343568"
+   ],
+   "cell": "CL:0001051",
+   "objects": {
+    "tumor necrosis factor production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032640"
+    },
+    "type II interferon production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032609"
+    }
+   }
+  },
+  {
+   "id": "CL_0001052-function2",
+   "kind": "cell",
+   "agent": "CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T cell",
+   "effect": "function",
+   "targets": [
+    "tumor necrosis factor production"
+   ],
+   "need": 1,
+   "meaning": "A CD8-positive, alpha-beta T cell that has the phenotype CXCR3-negative, CCR6-negative. Also called: CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T lymphocyte; CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T-cell; CD8-positive, CXCR3-negative, CCR6-negative, alpha-beta T-lymphocyte.",
+   "seed_pmids": [
+    "35062785",
+    "38010150",
+    "22343568"
+   ],
+   "cell": "CL:0001052",
+   "objects": {
+    "tumor necrosis factor production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032640"
+    }
+   }
+  },
+  {
+   "id": "CL_0001015-function2",
+   "kind": "cell",
+   "agent": "CD8-alpha-low Langerhans cell",
+   "effect": "function",
+   "targets": [
+    "dendritic cell migration"
+   ],
+   "need": 1,
+   "meaning": "CD8-alpha-low Langerhans cell is a Langerhans cell that is CD205-high and is CD8-alpha-low.",
+   "seed_pmids": [
+    "27375624",
+    "19243617"
+   ],
+   "cell": "CL:0001015",
+   "objects": {
+    "dendritic cell migration": {
+     "rel": "RO:0002215",
+     "curie": "GO:0036336"
+    }
+   }
+  },
+  {
+   "id": "CL_0002126-function2",
+   "kind": "cell",
+   "agent": "CD25-positive, CD27-positive immature gamma-delta T cell",
+   "effect": "function",
+   "targets": [
+    "gamma-delta T cell proliferation"
+   ],
+   "need": 1,
+   "meaning": "A CD25-positive, CD27-positive immature gamma-delta T cell found in the thymus that has an immature phenotype (i.e. CD24-high, CD25-high, CD62L-high, CD44-high, CD2-low, CD5-low).",
+   "seed_pmids": [
+    "24493796",
+    "19270712"
+   ],
+   "cell": "CL:0002126",
+   "objects": {
+    "gamma-delta T cell proliferation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0046630"
+    }
+   }
   }
  ]
 }
