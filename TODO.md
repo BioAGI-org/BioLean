@@ -75,12 +75,13 @@ Each goal needs a measure that a script can compute. The measures below are prop
   sentences naming their own lineage (43176625's "myelocytes proliferate" is about neutrophil precursors). Drop Gr1+ CD43+ monocyte (2 searches,
   no sentence names Gr-1 and CD43 on monocytes) and DX5− NK1.1+ NK (only liver CD49a+ DX5− trNK gates; 38026197 says
   NK1.1+ DX5− cells "do not exhibit cytolytic effector functions").
-- **G2.17e batch 10 follow-up: fix the iNKT stage pins** (small; from G2.17e batch 10). CL numbers the thymic iNKT
-  stages one behind the papers: CL's stage I (CD24-high) is the papers' stage 0, stage II their stage 1, stage III
-  (CD44+ NK1.1−) their stage 2 (Opus, batch 10). Batch 4's rows pin IL-4 for stage I and IFN-γ for stage III from the
-  papers' numbering; replace them (stage III: IL-4 and IL-17, the papers' stage 2; batch 10's stage III row is already on
-  stage 2) and check that no counted quote
-  names the wrong stage (stage II's 30013556 is right).
+- **G2.17e batch 10 follow-up-a: search the corrected iNKT pins** (small; from G2.17e batch 10 follow-up). Stage
+  III's IL-17 production pin (`CL:0002041`, `GO:0032620`, the papers' stage 2 NKT17 cells) has never been searched;
+  run it seeds-only as batch 10 (cells do not move: stage III already counts). Stage IV (`CL:0002042`, CD44-positive,
+  DX5-high, NK1.1-negative) has no pin and no function. It is not the papers' stage 3 (NK1.1-positive), so their
+  stage 3 IFN-γ sentences do not fit; CL splits the papers' stage 2 by DX5 into III (low) and IV (high), so it needs a
+  sentence naming DX5+ (CD49b+) NK1.1− thymic iNKT cells doing something. Decide too whether stage III's counted
+  quote (37742056, the papers' whole stage 2) is a parent's function under D9. CL's stage = papers' stage + 1 for I to III (`changelog.d/2026-12-26-G2.17e-batch-10-fu.md`).
 - **G2.19f-seeds: phrase-search seeds for the 33 processes two rounds missed** (medium, later; from G2.19f batches 7,
   8, 9, 10). `positive`/`negative extrathymic T cell selection`, `mucosal lymphocyte homeostasis`, `adaptive immune effector
   response`, `toll-like receptor 1 signaling pathway` have no sound quote after batch 6 and `g2.19f6-reviews`; batch 7's

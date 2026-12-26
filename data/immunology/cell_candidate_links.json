@@ -2514,7 +2514,6 @@
    "agent": "immature NK T cell stage I, mouse",
    "effect": "function",
    "targets": [
-    "interleukin-4 production",
     "T cell proliferation"
    ],
    "need": 1,
@@ -2528,10 +2527,6 @@
    ],
    "cell": "CL:0002039",
    "objects": {
-    "interleukin-4 production": {
-     "rel": "RO:0002215",
-     "curie": "GO:0032633"
-    },
     "T cell proliferation": {
      "rel": "RO:0002215",
      "curie": "GO:0042098"
@@ -2575,7 +2570,7 @@
    "effect": "function",
    "targets": [
     "interleukin-4 production",
-    "type II interferon production"
+    "interleukin-17 production"
    ],
    "need": 1,
    "meaning": "A CD24-low, CD44-positive, DX5-low, NK1.1-negative NK T cell.",
@@ -2592,9 +2587,9 @@
      "rel": "RO:0002215",
      "curie": "GO:0032633"
     },
-    "type II interferon production": {
+    "interleukin-17 production": {
      "rel": "RO:0002215",
-     "curie": "GO:0032609"
+     "curie": "GO:0032620"
     }
    }
   },
