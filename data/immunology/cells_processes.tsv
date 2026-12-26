@@ -190,6 +190,7 @@ GO:0002377	CL:0000975	quote	capable_of	mouse	31308086
 GO:0002377	CL:0000975	quote	capable_of	unstated	17433651|20727034|33193450|38880648|40238876
 GO:0002377	CL:0000980	search	capable_of	human	38807606
 GO:0002377	CL:0000980	search	capable_of	mouse	15173206
+GO:0002377	CL:0001053	quote	capable_of	human	35020866
 GO:0002383	CL:0000878	quote	capable_of	unstated	33072074
 GO:0002385	CL:0000793	cl	capable_of	unstated	
 GO:0002385	CL:0000797	cl	capable_of	unstated	
@@ -834,6 +835,8 @@ GO:0032637	CL:0002399	cl	capable_of	unstated	20204387|20628149
 GO:0032638	CL:0002061	cl	capable_of	unstated	18931678|19604299|20154671
 GO:0032640	CL:0000863	cl	capable_of	unstated	19132917
 GO:0032640	CL:0000943	cl	capable_of	unstated	11101868|20224569
+GO:0032640	CL:0001051	quote	capable_of	human	35062785
+GO:0032640	CL:0001052	quote	capable_of	human	35062785
 GO:0032640	CL:0001077	quote	capable_of	human	41639064
 GO:0032640	CL:0002532	cl	capable_of	unstated	17332250
 GO:0032649	CL:2000001	go	capable_of	human	11509594
@@ -1026,6 +1029,7 @@ GO:0033152	CL:0000817	mouse_go	capable_of	mouse	16428437
 GO:0033152	CL:0000955	quote	capable_of	mouse	40394211
 GO:0033152	CL:0002047	quote	capable_of	mouse	28922373
 GO:0033152	CL:0002048	quote	capable_of	unstated	40861439
+GO:0033152	CL:0002049	quote	capable_of	mouse	32081131
 GO:0033152	CL:0002052	quote	capable_of	mouse	30060475
 GO:0033152	CL:0002400	quote	capable_of	mouse	30060475|38824171|42501330
 GO:0033153	CL:0000084	mouse_go	capable_of	mouse	10911993|12717433
@@ -1452,6 +1456,7 @@ GO:0046426	CL:0000236	go	capable_of	human	12574355
 GO:0046513	CL:0000790	mouse_go	capable_of	mouse	16325464
 GO:0046629	CL:0000798	logdef	participates_in	human	9497295|30976362
 GO:0046630	CL:0000798	quote	participates_in	human	31559018|39412302|42341104|42729209
+GO:0046630	CL:0002126	quote	capable_of	mouse	19270712|24493796
 GO:0046631	CL:0000789	logdef	participates_in	human	10604997|29789755
 GO:0046633	CL:0000789	quote	participates_in	human	9531300
 GO:0046649	CL:0000542	logdef	participates_in	human	30552163
