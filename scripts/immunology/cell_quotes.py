@@ -187,6 +187,8 @@ ROOT = pathlib.Path(__file__).parents[2]
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import import_cl as ic  # noqa: E402
 import two_vote  # noqa: E402
+sys.path.insert(0, str(pathlib.Path(__file__).parents[1] / 'evidence'))
+import links_file  # noqa: E402
 
 LINKS = ROOT / 'data' / 'immunology' / 'cell_quote_links.json'
 QUOTES = ROOT / 'data' / 'immunology' / 'cell_quotes.tsv'
@@ -392,7 +394,8 @@ def candidate_statements(terms, hub):
 
 def cmd_candidates(check):
     built = ic.build(ic.fetch(check=check), check)
-    links = candidate_statements(built[0], built[17])
+    old = links_file.read(CANDIDATE_LINKS)  # keeps the sentences `sentence_search.py seed --from` recorded
+    links = [links_file.keep_seeds(k, old.get(k['id'])) for k in candidate_statements(built[0], built[17])]
     text = json.dumps({'context': 'immune cell types (Cell Ontology)', 'links': links}, indent=1, ensure_ascii=False) + '\n'
     if check:
         if not CANDIDATE_LINKS.exists() or CANDIDATE_LINKS.read_text(encoding='utf-8') != text:

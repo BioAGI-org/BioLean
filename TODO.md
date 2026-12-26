@@ -62,6 +62,7 @@ Each goal needs a measure that a script can compute. The measures below are prop
 | G3 | Model 10 diseases on the scale of Parkinson's to 90 percent coverage, and 100 smaller diseases | per disease, the lowest share of four outside checklists (symptoms, genes, treatments, steps) joined to the model by links with 2 sound quotes each (1 for small diseases); G3 counts diseases at 90 or more | 0 of 10 large, 5 of 100 small (cystinosis, G3.15z-c; atypical HUS, G3.12k; sickle cell, G3.12n; cystic fibrosis, G3.12r-s; malaria, G3.32-n). Per-disease figures (lowest share, each checklist, which sets the floor) are generated into `docs/g3-figures.md` by `g3.py --write-figures` (C27); their history to C27 is in `docs/g3-history.md` |
 
 ## In progress
+- **g2.17e-batch-11b** (Claude Sonnet 5.6, T3 sub-agent of thread 3b80c77d, branch `g2.17e-batch-11b`, stacked on PR 739, 2026-12-26): put batch 11's unreached sentences (Bm2, CD8α-low LC) to the checker; search activated CD8α+ DC.
 ## Ready
 - **G2.17e batch 11 follow-up: let cell candidate links carry the found sentence** (small, code; from G2.17e batch
   11). `cell_quotes.py candidate_statements` writes `seed_pmids` only, so a sentence phrase search found is not put to
