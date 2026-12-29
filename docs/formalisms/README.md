@@ -1,6 +1,6 @@
 # Six Formalisms, Eleven Papers
 
-> **Historical Benchmark (`2026-10-26`):** This blind six-way comparison evaluated BioLean's initial M0 schema before Milestones M1–M4 were built. The extensions motivated below—entity refinement contexts (`BioLean/Context.lean`), hypothesis/rival layers (`BioLean/Rivalry.lean`), `Claim.noEffect`, ECO evidence mapping (`BioLean/Evidence.lean`), and explicit cross-species `Derivation.transport`—are now implemented in the core (see the **[Interactive Tech Tree](https://dbolser.github.io/BioLean/#tech-tree)**).
+> **Historical Benchmark (`2026-10-26`):** This blind six-way comparison evaluated BioLean's initial M0 schema before Milestones M1–M4 were built. The extensions motivated below—entity refinement contexts (`BioLean/Context.lean`), hypothesis/rival layers (`BioLean/Rivalry.lean`), `Claim.noEffect`, ECO evidence mapping (`BioLean/Evidence.lean`), and explicit cross-species `Derivation.transport`—are now implemented in the core (see the **[Interactive Tech Tree](https://bioagi-org.github.io/BioLean/#tech-tree)**).
 
 Six independent annotators encoded the same eleven papers in one formalism each without seeing one another's output. Shared brief: [`BRIEF.md`](BRIEF.md); input abstracts: [`data/formalisms/abstracts.json`](../../data/formalisms/abstracts.json) (five 1950s–1970s chemiosmotic papers without digital abstracts used labelled secondary summaries).
 

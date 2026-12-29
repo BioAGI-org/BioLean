@@ -35,7 +35,7 @@ if str(REPO_ROOT) not in sys.path:
 import g1  # noqa: E402
 import g3  # noqa: E402
 
-GITHUB_REPO_URL = "https://github.com/dbolser/BioLean"
+GITHUB_REPO_URL = "https://github.com/BioAGI-org/BioLean"
 PAGES_DIR = Path(__file__).resolve().parent
 DEFAULT_SITE_DIR = REPO_ROOT / "site"
 DEFAULT_DOCS_ASSETS_DIR = REPO_ROOT / "docs" / "assets"

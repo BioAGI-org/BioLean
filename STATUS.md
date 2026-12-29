@@ -3,7 +3,7 @@
 Where BioLean stands, what we have learned, and what is open. Updated at milestones, not per
 commit. History of findings and decisions: [changelog.d/](changelog.d/), one file per finding (`uv run scripts/dev/changelog.py` prints them as one; [CHANGELOG.md](CHANGELOG.md) says how). Direction: [ROADMAP.md](ROADMAP.md).
 
-Last updated 2026-12-26 (G1 at 98.3%, G2 at 52.3% with 3 of 5 lists >= 90%, G3 at 5 small diseases >= 90% and all 30 checklisted diseases modeled; live charts and milestones in [docs/progress.md](docs/progress.md), [docs/g3-figures.md](docs/g3-figures.md), and [dbolser.github.io/BioLean](https://dbolser.github.io/BioLean/)). The findings list below was last revised 2026-11-01.
+Last updated 2026-12-26 (G1 at 98.3%, G2 at 52.3% with 3 of 5 lists >= 90%, G3 at 5 small diseases >= 90% and all 30 checklisted diseases modeled; live charts and milestones in [docs/progress.md](docs/progress.md), [docs/g3-figures.md](docs/g3-figures.md), and [bioagi-org.github.io/BioLean](https://bioagi-org.github.io/BioLean/)). The findings list below was last revised 2026-11-01.
 
 ## What exists
 

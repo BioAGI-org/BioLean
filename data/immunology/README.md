@@ -1,6 +1,6 @@
 # Human Immunology Benchmark & Importers (G2)
 
-Pinned datasets and Lean 4 importers for Goal G2 (capturing human immunology with literature evidence). Live coverage across all five lists is tracked on the **[BioLean Dashboard](https://dbolser.github.io/BioLean/#progress)**.
+Pinned datasets and Lean 4 importers for Goal G2 (capturing human immunology with literature evidence). Live coverage across all five lists is tracked on the **[BioLean Dashboard](https://bioagi-org.github.io/BioLean/#progress)**.
 
 All files in this directory are generated deterministically from SHA-256-pinned upstream releases; do not edit them by hand.
 

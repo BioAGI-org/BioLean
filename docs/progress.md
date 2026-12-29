@@ -1,6 +1,6 @@
 # BioLean Formalization Progress & Trajectory
 
-**[Live Interactive Dashboard (Tech Tree, Charts & Open Decisions) →](https://dbolser.github.io/BioLean/)** · **[Live G3 Disease Figures →](g3-figures.md)** · **[Active Hand-Off Board →](../TODO.md)**
+**[Live Interactive Dashboard (Tech Tree, Charts & Open Decisions) →](https://bioagi-org.github.io/BioLean/)** · **[Live G3 Disease Figures →](g3-figures.md)** · **[Active Hand-Off Board →](../TODO.md)**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/progress-dark.svg">
@@ -74,7 +74,7 @@
 
 ## Highest-Leverage Open Decisions
 
-Full options, quantitative impact tables, and Tech Tree node links are interactive at **[dbolser.github.io/BioLean/#decisions](https://dbolser.github.io/BioLean/#decisions)** and tracked in [`TODO.md`](../TODO.md) (`## Blocked on Dan`):
+Full options, quantitative impact tables, and Tech Tree node links are interactive at **[bioagi-org.github.io/BioLean/#decisions](https://bioagi-org.github.io/BioLean/#decisions)** and tracked in [`TODO.md`](../TODO.md) (`## Blocked on Dan`):
 
 1. **`G3.40-d` · Scaling past 21 small diseases (no approved drug):** None of the remaining 79 small diseases has a ChEMBL approved drug, though 60 have symptoms, genes, and DisMech steps. *Recommended:* mark treatments `"none approved"` when ChEMBL has none (scoring over the other 3 checklists) and swap only the 19 lacking a gene or DisMech file.
 2. **`G3.17k / G3.17s / G3.8s` · Large-disease GWAS locus genes:** All 9 modeled large diseases hit hard ceilings on GWAS locus guesses with no known biological step (`663 / 784` genes under D12), and Tuberculosis has 0 genes at Open Targets ≥ 0.7. *Recommended:* scope headline gene checklists to Mendelian/coding genes plus locus genes backed by an animal model or drug target, and use IUIS mycobacterial-susceptibility genes for TB.

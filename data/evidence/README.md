@@ -1,6 +1,6 @@
 # Evidence Tables & Verbatim Quote Verification
 
-Reference mappings for evidence weighting and checked literature outputs powering Goals G2 and G3 (live metrics on the **[BioLean Dashboard](https://dbolser.github.io/BioLean/)**).
+Reference mappings for evidence weighting and checked literature outputs powering Goals G2 and G3 (live metrics on the **[BioLean Dashboard](https://bioagi-org.github.io/BioLean/)**).
 
 ## 1. Evidence Codes & Preprint Deduplication
 

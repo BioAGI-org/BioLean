@@ -1,6 +1,6 @@
 # A-Level Biology Specifications & Read-Back Judge (G1)
 
-Data files and evaluation pipeline for Goal G1 (formalizing A-level Biology in Lean 4). Live G1 progress is tracked on the **[BioLean Dashboard](https://dbolser.github.io/BioLean/#progress)**; judge design and calibration experiments are documented in [`docs/g1-judge.md`](../../docs/g1-judge.md).
+Data files and evaluation pipeline for Goal G1 (formalizing A-level Biology in Lean 4). Live G1 progress is tracked on the **[BioLean Dashboard](https://bioagi-org.github.io/BioLean/#progress)**; judge design and calibration experiments are documented in [`docs/g1-judge.md`](../../docs/g1-judge.md).
 
 ## Copyright & Verbatim Guard
 
