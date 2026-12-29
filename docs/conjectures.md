@@ -50,8 +50,8 @@ unrestricted predictions, so a search result stays a candidate. In this pilot th
 `Derivation.viaProcess` checks a real conditional proof. If imprinting increases DNA methylation
 in the relevant leaves and that methylation lowers transcription there, the composed effect on
 transcription is negative. Both premises remain obligations. The [AQA statement](../BioLean/Lib/ALevel/AQA38.lean)
-`aqa_3_8_2_2_3_h` concerns **most** instances in a different context. A regression test rejects
-using its claim as the required premise. Even the composed effect gives no count of loci.
+`aqa_3_8_2_2_3_h` concerns **most** instances in a different context. A Lean test proves that
+this claim differs from the leaf-specific premise. Even the composed effect gives no count of loci.
 
 ## What would count as evidence?
 
@@ -159,7 +159,9 @@ expected information gain.
 ## What was tested?
 
 The [Lean tests](../BioLean/Tests/Conjectures.lean) exercise missing observations, conflicting
-facts, incompatible scopes, ties, wrong-sized panels, ambiguous mechanisms and minimum costs.
+facts, impossible tallies, ties, wrong-sized panels, ambiguous mechanisms and minimum costs.
+The caller must verify that each tally uses the population and counting unit of the question.
+
 For a check on real reciprocal data, we replayed [Xu et al. (2014)](https://doi.org/10.1093/nar/gku375)
 [Tables S6 and S8](https://pmc-oa-opendata.s3.amazonaws.com/PMC4066788.1/supp_gku375_nar-00469-v-2014-File009.zip)
 from castor bean endosperm. The inference function receives the counts with parent order, without
