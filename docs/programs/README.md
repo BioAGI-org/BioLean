@@ -1,6 +1,6 @@
 # Decision Programs & Stress Suites
 
-Each program isolates one open design question in BioLean's formal system, defines concrete options, and evaluates a sourced stress set against the Lean core. Full formal rules and proposed extensions are documented in [`../formal-system.md`](../formal-system.md); current open rulings and tech-tree dependencies are browsable on the **[BioLean Dashboard](https://dbolser.github.io/BioLean/#decisions)**.
+Each program isolates one open design question in BioLean's formal system, defines concrete options, and evaluates a sourced stress set against the Lean core. Full formal rules and proposed extensions are documented in [`../formal-system.md`](../formal-system.md); current open rulings and tech-tree dependencies are browsable on the **[BioLean Dashboard](https://bioagi-org.github.io/BioLean/#decisions)**.
 
 ## Scope & Core Baseline
 

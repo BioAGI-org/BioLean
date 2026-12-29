@@ -1,6 +1,6 @@
 # BioLean: an architectural explainer
 
-*Written 2026-10-23 for a spoken overview. It explains what BioLean is, why it is built the way it is, what it borrows from earlier work, what the first demo shows, and what is still unsolved. Repository: https://github.com/dbolser/BioLean*
+*Written 2026-10-23 for a spoken overview. It explains what BioLean is, why it is built the way it is, what it borrows from earlier work, what the first demo shows, and what is still unsolved. Repository: https://github.com/BioAGI-org/BioLean*
 
 ---
 

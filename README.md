@@ -2,13 +2,13 @@
 
 Formal, evidence-weighted biology in Lean 4.
 
-**[Live Interactive Dashboard →](https://dbolser.github.io/BioLean/)** · **[Progress Report & Trajectory (`docs/progress.md`) →](docs/progress.md)** · **[G3 Disease Figures →](docs/g3-figures.md)**
+**[Live Interactive Dashboard →](https://bioagi-org.github.io/BioLean/)** · **[Progress Report & Trajectory (`docs/progress.md`) →](docs/progress.md)** · **[G3 Disease Figures →](docs/g3-figures.md)**
 
 BioLean represents biological claims as ontology-grounded `Statement`s (GO, ChEBI, UniProt, Cell Ontology, HPO, MONDO, UBERON, NCBITaxon) backed by PubMed IDs, ECO evidence codes, and verified verbatim quotes. Lean's kernel checks the logical structure of multi-step `Derivation`s—enforcing domain/range types, Relation Ontology property chains, and species/tissue contexts so mouse and human evidence never silently merge—while exact subjective-logic opinions over `ℚ` compute belief, disbelief, and uncertainty.
 
 ## Coverage Benchmarks
 
-Progress is measured automatically against pinned external specifications and databases (target: **≥ 90%** on each goal; tracked live on [GitHub Pages](https://dbolser.github.io/BioLean/#progress), [docs/progress.md](docs/progress.md), and [TODO.md](TODO.md)):
+Progress is measured automatically against pinned external specifications and databases (target: **≥ 90%** on each goal; tracked live on [GitHub Pages](https://bioagi-org.github.io/BioLean/#progress), [docs/progress.md](docs/progress.md), and [TODO.md](TODO.md)):
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/progress-dark.svg">
@@ -33,7 +33,7 @@ Progress is measured automatically against pinned external specifications and da
 | `biolean/` | Python package: ECO lookup, D11 protein-form CURIEs, preprint deduplication, cached/subagent model runner, and abstract-to-Lean CLI |
 | `data/` | Pinned external benchmarks, ontology closures, verified literature quotes, and importer manifests (`alevel/`, `immunology/`, `diseases/`, `evidence/`, `textbook/`) |
 | `scripts/` | Deterministic importers, Europe PMC quote search (`evidence/link_evidence.py`), read-back judges (`coverage/`), and Pages builder (`pages/build_site.py`) |
-| `site/` | Static interactive dashboard deployed to [GitHub Pages](https://dbolser.github.io/BioLean/) |
+| `site/` | Static interactive dashboard deployed to [GitHub Pages](https://bioagi-org.github.io/BioLean/) |
 | `docs/` | Formal specification (`formal-system.md`), goal plan (`plan-2026-12-goals.md`), route studies, and 16 decision programs (`docs/programs/`) |
 | `STATUS.md`, `ROADMAP.md`, `CHANGELOG.md` (entries in `changelog.d/`), `TODO.md` (done-log in `done.d/`) | Milestone state, architectural roadmap, dated empirical findings, and active agent hand-off board |
 

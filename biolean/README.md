@@ -1,6 +1,6 @@
 # `biolean` Python Package
 
-Shared Python utilities and CLI supporting BioLean's importers, evidence verifiers, and Lean code emitters. See the **[BioLean Dashboard](https://dbolser.github.io/BioLean/)** for the full pipeline architecture.
+Shared Python utilities and CLI supporting BioLean's importers, evidence verifiers, and Lean code emitters. See the **[BioLean Dashboard](https://bioagi-org.github.io/BioLean/)** for the full pipeline architecture.
 
 ## Core Modules
 
