@@ -1,0 +1,1 @@
+- 2026-12-29 pull request 745 (C-conjectures, Astra): Three open Genome Gazing statements and minimum separating panels. The reciprocal rule replay matched 17 of 19 published controls and abstained twice. See `docs/conjectures.md`.

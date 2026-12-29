@@ -6,6 +6,8 @@ Formal, evidence-weighted biology in Lean 4.
 
 BioLean represents biological claims as ontology-grounded `Statement`s (GO, ChEBI, UniProt, Cell Ontology, HPO, MONDO, UBERON, NCBITaxon) backed by PubMed IDs, ECO evidence codes, and verified verbatim quotes. Lean's kernel checks the logical structure of multi-step `Derivation`s—enforcing domain/range types, Relation Ontology property chains, and species/tissue contexts so mouse and human evidence never silently merge—while exact subjective-logic opinions over `ℚ` compute belief, disbelief, and uncertainty.
 
+**[Which observations would settle a Claude Conjecture?](docs/conjectures.md)** A worked BioLean pilot on peanut leaf expression, shark olfaction and mammalian gene loss, with a replay on published reciprocal crosses.
+
 ## Coverage Benchmarks
 
 Progress is measured automatically against pinned external specifications and databases (target: **≥ 90%** on each goal; tracked live on [GitHub Pages](https://bioagi-org.github.io/BioLean/#progress), [docs/progress.md](docs/progress.md), and [TODO.md](TODO.md)):
