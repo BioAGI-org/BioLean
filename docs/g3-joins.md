@@ -29036,15 +29036,24 @@ a rerun) and its quotes come from a literature search. The link `meaning` asks t
 autoreactive / encephalitogenic T-cell) CNS inflammatory response **and** demyelination or myelin loss/damage, with a
 causal verb in that direction; a plain "inflammation" with no T cell does not count. EAE counts.
 
-**Result: 4 sound supports from 4 distinct papers (bar is 2).** Haiku searcher + checker over 24 papers (full text from
-NCBI PMC, `--full-text pmc`), then Opus rechecked every Haiku-sound quote; all 4 held `supports`.
+**Result: 2 sound supports from 2 distinct papers (bar is 2).** Haiku searcher + checker over 24 papers (full text from
+NCBI PMC, `--full-text pmc`), then Opus rechecked every Haiku-sound quote; 4 held `supports`, of which 2 were later
+rejected on a Sol review (below), leaving 2 that name the Th1/Th17 inflammatory response itself causing demyelination.
 
-| pmid | quote (abridged) | kind |
-|---|---|---|
-| `42383100` | "Pro-inflammatory Th1 and Th17 responses promote ... demyelination, axonal injury, and relapse-associated neuroinflammation" | review |
-| `42885156` | IFN-gamma "secreted by Th1 cells" and IL-17A "secreted by Th17 cells ... leading to demyelinating lesions in the CNS" | mechanistic |
-| `43036088` | "Th1 and Th17 cells release cytokines that promote inflammation, damage myelin, and break down the blood-brain barrier" | review |
-| `19890056` | "autoreactive Th cells that mediate tissue inflammation and demyelination in the CNS" (EAE background) | mechanistic |
+| pmid | quote (abridged) | kind | status |
+|---|---|---|---|
+| `42383100` | "Pro-inflammatory Th1 and Th17 responses promote ... demyelination, axonal injury, and relapse-associated neuroinflammation" | review | sound |
+| `42885156` | IFN-gamma "secreted by Th1 cells" and IL-17A "secreted by Th17 cells ... leading to demyelinating lesions in the CNS" | mechanistic | sound |
+| `43036088` | "Th1 and Th17 cells release cytokines that promote inflammation, damage myelin, and break down the blood-brain barrier" | review | rejected (Sol S2) |
+| `19890056` | "autoreactive Th cells that mediate tissue inflammation and demyelination in the CNS" (EAE background) | mechanistic | rejected (Sol S2) |
+
+**Sol review (after merge, S2).** A sol-loop Sol pass (which arrived late, the Codex workspace having been out of
+credits at merge time) marked `43036088` and `19890056` as *should-reject*: both list inflammation and myelin
+damage/demyelination as **parallel** effects of the Th1/Th17 cells or their cytokines, rather than saying the
+inflammatory response (the step agent) causes the demyelination, which the link meaning requires. `42383100` ("Th1 and
+Th17 responses promote ... demyelination") and `42885156` ("promote pro-inflammatory immune responses, leading to
+demyelinating lesions") state agent -> target directly and still meet the 2-paper bar, so step 4 stays lit and no
+figure moves. The two rejected quotes are recorded in `multiple_sclerosis/steps/rejected.tsv` (by "GPT Sol").
 
 **What it reaches.** `render_step_chains.py` went from step chains 15 to 30 and gene chains through a step link 0 to 75.
 Step #4 now lies on cause-to-symptom derivations (step 4 -> demyelination -> optic neuritis / internuclear
@@ -29068,10 +29077,13 @@ Rerun (cached). `L=data/evidence/multiple_sclerosis`, `M=BioLean/Lib/Diseases/Mu
         --ids th1Th17MediatedNeuroinflammation__demyelination --out $L/steps \
         --searcher-model haiku --checker-model haiku --max-papers 24 --link-workers 1 --keep-earlier \
         --full-text pmc --rejected $L/steps/rejected.tsv --lean $M/StepStatements.lean
-    # append ONLY the new link's Haiku-sound rows to the existing haiku-sound.tsv (which holds the earlier
-    # links' pre-Opus rows); do not regenerate it from the whole marks.tsv, which is now Opus-reviewed
-    awk -F'\t' 'NR>1 && $2=="th1Th17MediatedNeuroinflammation__demyelination" && $14=="yes"' $L/steps/marks.tsv \
-        >> $L/steps-opus/haiku-sound.tsv
+    # set the new link's Haiku-sound rows in haiku-sound.tsv (which holds the earlier links' pre-Opus rows),
+    # idempotently: drop this link's old rows, then append its current ones. Do not regenerate the file from the
+    # whole marks.tsv, which is now Opus-reviewed, and do not plain-append (a rerun would duplicate the rows).
+    ID=th1Th17MediatedNeuroinflammation__demyelination
+    awk -F'\t' -v id="$ID" '$2!=id' $L/steps-opus/haiku-sound.tsv > $L/steps-opus/haiku-sound.tmp
+    awk -F'\t' -v id="$ID" 'NR>1 && $2==id && $14=="yes"' $L/steps/marks.tsv >> $L/steps-opus/haiku-sound.tmp
+    mv $L/steps-opus/haiku-sound.tmp $L/steps-opus/haiku-sound.tsv
     uv run python scripts/evidence/link_evidence.py check --links ${L}_links.json --quotes $L/steps-opus/haiku-sound.tsv \
         --ids th1Th17MediatedNeuroinflammation__demyelination --out $L/steps-opus --checker-model opus
     uv run python scripts/evidence/link_evidence.py review --links ${L}_links.json --out $L/steps \
