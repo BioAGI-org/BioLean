@@ -71,6 +71,10 @@ Each goal needs a measure that a script can compute. The measures below are prop
   the WIP commit is on that branch.
 
 ## Ready
+- **C-crux-a** (from PR 747). Blindly review a sample of the 107 covered and 163 missed entries. Check whether
+  independent readers agree on the primary question, units and evidence before seeing the plans in `docs/crux.md`.
+- **C-crux-b** (from PR 747). Test the cost model on accessible, predeclared label lists. Measure retrieval time,
+  overlap, disagreement and checks needed against a full recount. The 1,319 catalogue attachments were images.
 - **Step-out: pre-seed cell/process functions from GO-CAM or QuickGO instead of phrase-searching by hand** (investigate,
   medium; coordinator 2026-12-30). The G2.17e / G2.19f grind is manual Europe PMC phrase-search for a sentence tying a
   CL cell (or GO process) to a GO function with a human quote. GO-CAM causal models and EBI QuickGO annotations already

@@ -1,4 +1,5 @@
 import BioLean.Examples.ConjectureFollowup
+import BioLean.Tests.Crux
 
 /-!
 # Replay and adversarial checks for the open-statement pilot

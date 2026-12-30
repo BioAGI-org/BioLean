@@ -1,0 +1,123 @@
+id	earlier	decision	event	first	second	row_pin
+4		accept	reported residue assignment at a site	first codon	comparison codon	aa09ed33cbd0bd693e88
+6		accept	reported excess at a motif in the holdout	predicted motifs	unpredicted motifs	317619039c85d8b25eb3
+7		accept	multiple long inserts at a locus	focal clade	sister clade	cc607315eb631b2e80a2
+8		accept	reported parental expression pattern in a cell	cells with the switch	cells without it	a34cbafd768b7e78ba43
+10		accept	incorrect call	template strand	coding strand	06027165103714fb7594
+11		accept	recurrent stall	focal motif	control motif	bc18f902fc59d8229d2c
+13		accept	hydrogen listed in the species compendium	without maturases	with maturases	4125cce3bd7ffa6ab226
+20		accept	reported base observed in a read	candidate sites	control sites	0661f3b815fa68a4b8ec
+23		accept	G at an aligned position	first residue class	other residues	1652c1d396914dca1681
+24		intervening				dc624c371aa57713ea36
+26		accept	junction codon in the A site of a footprint	stop codons	sense codons	98b217cb0f405ea403ba
+28	units	accept	reported loss in a comparison	focal tests	control tests	ea124551a0bab8eb525e
+37		accept	reported variant in a read	focal medfly line	comparison medflies	9c05580de03cd735d1b0
+46		accept	possible change observed	synonymous changes	nonsynonymous changes	8688ed5ac66ea6ba4252
+49		accept	junction detected in the second specimen	catalogued junctions	simulated junctions	93e955bcc0788a1652c8
+52		accept	segment missing from a read	haplotype A	haplotype B	ae5363f73fa00c2cfca0
+54		accept	neighboring segment also absent from a molecule	deletion group	intact group	1bd8ab53a0ba587b7baf
+55		accept	rearrangement detected in a read	blood reads	muscle reads	a234471de61814b1f395
+56	unclear|units	accept	reported adjacent feature per locus	linked form	fused form	043884fee0a6a5505300
+63		accept	nearby copy detected per gene	giant tRNA genes	control genes	43708835cffe909e8757
+65		accept	reported protein present per genome	focal order	other orders	97c7f67a66fbfb352db4
+66		outcome				132a24262ad504268a61
+68		accept	reported error per fragment	matching RNA fragments	DNA fragments from other waters	81e13537177190fced5d
+69		accept	intron absent from a read	RNA reads	DNA reads	cd17eab3de2fb6a5b7b4
+70		outcome				3c8f0b0d5efa5dd04eaf
+73		accept	both forms on both alleles in a linkage test	focal elements	ordinary insertions	c7e452f1186e77384a4b
+78		accept	cassette match in a comparison	same genome	other genome	e12579a4de76298b8d53
+82		units				7926ca5a231f61f29dc6
+83		accept	junction detected at a site	predicted sites	other sites	eab9dc6975bae8485f69
+85	intervening	accept	minus strand observed per read pair	unspliced pairs	spliced pairs	07414cab73fbb425a2f8
+86	outcome	accept	reported shift at a site	first context	comparison context	e34ead5228f820618337
+88		accept	join to a Z-linked gene in a read	male samples	female samples	3eb52b574e4dd736b3f6
+89		outcome				422a1e53c4c49349a861
+95		units				a82ff784aa72a53aff42
+97		units				0639eeabc947bafafe73
+98		accept	correct read in the published comparison	focal sites	control sites	017530ce142b5cdbab2a
+105		accept	reported gene neighborhood per genome	focal lineage	comparison systems	732a63d55ac25631ea0d
+108		accept	length divisible by three	focal spacers	ordinary array spacers	021af267019569ae7733
+109		accept	upstream open reading frame detected per contig	AP2-like family	sister family	427e09b5419ee8dafcae
+111		accept	reported residue present per lineage	H1 lineages	conventional lineages	308508c31eb1e1651dc8
+114		accept	upstream match per gene	leader received	leader absent	9e7bc0ca753b6d333baf
+117		accept	new junctions per sibling	tip present	tip absent	eec5371824669542ff85
+118		accept	reported gene present per contig	with the focal sites	without the focal sites	294d2108688dca0fda5f
+120		accept	reported length pattern per cassette	test data	discovery data	e560280fc4b7bae7779e
+122		accept	reported sequence present per intron	third class	minor AT-AC	4a42aea32cc7183e3538
+123		accept	inherited copy detected in whole-body reads	first haplotype	other haplotype	d3b702db0b21f94e856e
+125	outcome	outcome				a80dd5bd97faf5824621
+127		accept	reported codon use at a lysine position	focal family genomes	control genomes	d317e21fe4be8252b01f
+128		accept	end variation detected per study	two sister clades	other clades	6680c3f6dc2045fe3e6f
+129		accept	polymerase slowdown in a measurement	first base class	second base class	1fb0355f48798451f34a
+131		accept	spacer detected in the samples	older spacers	newer spacers	97c068070fa2eb980a52
+133		accept	upstream indel at a site	occupied sites	unoccupied sites	cbff5c52bb0f8bd2c009
+134		outcome				0d13fc95681c414d5066
+135		accept	new deletion in a read	pattern present	other reads	568f32c8021409b3a6df
+136		accept	contact within the stated distance	reported sites	tryptophan controls	565b7387a106cadde7b4
+139		accept	motif detected per repeat	nearby repeats	other repeats	e0b2153a54cd10f0feb0
+143		accept	permuted gene present per genome	Asgard label	other labels	ec027598e15be2fca042
+145		accept	residue difference per comparison	other positions	code positions	057cedda4b6071a0fdab
+157		accept	changed RNA segment	first walnut leaf comparison	second walnut leaf comparison	b7e2a921fab05c14e5b2
+164		accept	difference within a pair in the replication panel	additional oncaeid	other copepods	8fca38ba8ee412294e0c
+165		accept	reported downstream feature per gene	first predicted class	second predicted class	a722690e37370d6d6409
+166		accept	reported neighborhood match per locus	focal loci	comparison loci	c73ce2b37ecca0a57fa8
+170		accept	full domain in corresponding homolog per protein	tagged proteins	untagged exported proteins	ef680a6d090d7a61389f
+171		accept	cluster present in a fragment	mitochondrial transcripts	nuclear respiratory transcripts	a33a0c0768b694223040
+172		accept	preceding match per fragment	junction group	control fragments	8a9674573d8aac27529a
+174		accept	premature stop in an RNA fragment	coral-associated line	cultured line	a1f7f3668175fe7611de
+175		accept	reported RNA match per element	focal elements	shuffled controls	913ec0d783b90fd84434
+176		accept	proximal box detected per gene	domain present	domain absent	3bfb3911c75dd357986c
+181		accept	tagged copy found per protein family	absent families	retained families	f7cf76fb397f85a1ad26
+182		scope				16300d5c7b45b6adaeda
+183		unclear				2f72b99ebb6a768b9946
+184		accept	tract present per copy	full-length copies	truncated copies	4e77489384cec8aeb116
+191		accept	alignment with arginine at conserved positions	first codon group	other arginine codons	dfe33987019e33eec238
+192		accept	empty site found per copy	original copies	swapped-flank controls	c4f9b669c6e5bdf18f94
+193		accept	glycine codon at corresponding position	in-frame cases	out-of-frame cases	fd885c7f39c7e32eb3fc
+200		accept	reported feature per gene	first anticodon group	control genes	6a70bfc7088c13fd9411
+204		accept	reported allele per observation	first fly group	second fly group	e237ae903beba3161669
+208		accept	structural superposition per model	candidate models	scorable control models	7d50281ba720082a4656
+217		accept	residue alignment per pairing	intact units	shuffled controls	221ad7cf2e66285830f1
+218		accept	reported orientation per lineage	first array class	second array class	a573a651b22ae31590ef
+221		accept	misread base per read	end-joining reads	other reads	96c40aea2851b15f1ef8
+223		accept	standard enzyme present per proteome	fusion present	matched controls	16cac088dfec57f17cf8
+224		intervening				d50bf9e4fa514b5f6744
+228		accept	preceding half-site per repeat	nearby repeats	relatives	7bb0776318218ad7a5cf
+230		accept	nearby tRNA gene per locus	loss branch	retaining sister branches	9f907002fbc0844144e8
+232		accept	half-methylation per gene in A. ipaensis	counterparts of half-methylated peanut genes	other genes	f7651e2562744cbffda4
+239	intervening	accept	nearest match of the reported class per genus	fungal genera	plant genera	e61c07c98203ddc0e68b
+242		accept	gain or loss per locus	units following tRNA genes	comparison islands	fa84b6200371863210eb
+243		accept	reported spacer type per lineage in the test set	first lineage group	other lineages	6bee5bd7530ac5effadb
+245		accept	single peak of fragment lengths per genus	focal genera	other genera	7762d0480f931d0daa35
+247		accept	shared starting motif per end	element ends	other palindromic ends	32dc2ce159e15a491c65
+250		accept	stop in DNA per match	in-frame matches	out-of-frame matches	10c980be2d75260cf974
+255	unclear	accept	junction detected per site end	inside the reported region	elsewhere	745bfa5821936425a660
+257		accept	junction detected in public runs	predicted junctions	control junctions	13831d660936c50c825d
+258		accept	missing triplet per catalogued record	carriers	related noncarriers	503abd30433e9a54c738
+262		accept	reported position and orientation in a model	candidate models	shuffled or reversed controls	8a34221f4281ed9dd9c3
+264		accept	reported motif absent from flanking DNA per gene	intact solitary genes	disrupted genes	cee927280c697274e748
+265		accept	multiple reported starts per species group	ordinary form	initiator-like form	07d732e9cec4a06c5b30
+274		unclear				680d52b103f8635dc19b
+275		accept	clade detected per genome in later releases	epoxidase absent	epoxidase present	93092ae24368ac6de232
+277		accept	end-joining pair	proposed circles	unclosed contigs	73bc68c2c5ec5b6bf987
+279		accept	profile detection per protein	annotated animal proteins	controls	adc37cc644d515859025
+282		accept	change per position	pairing ends	middle	c77bb0d50509e932840f
+283		accept	substitution per base	first base group	second base group	9448bc006a710aaebfaf
+288		units				5fc2ccc1c451b94739fc
+290		accept	recurring receptor set per reporting laboratory	group B tumors	other tumors	dd262c351c8d5bfae3a9
+294		accept	opposite charges per pair	same-gene pairs	control pairs	c4ea7916fd2046835a5d
+295		accept	conserved RNA motif detected per genome	focal genomes	sister clades	991b765847c3b58fc169
+296		accept	gene on a corresponding chromosome	partial loss	complete loss	d7b3a315fbed70b4a3e1
+297		accept	best match in the tandem row per array	joined to BTB exons	other arrays	86ddfbc4c8e0c5bb1ae7
+303	units|units|units	accept	both junctions observed per site	matched sites	mock sites	117bc832b0537b895e8a
+306		accept	reported residue per group	assigned groups	unassigned groups	fd7e8146a9f0a15121fc
+308		accept	multiple changes per stretch	focal stretches	control stretches	47941d2786b8be098d96
+312	units	units				e618bfbe2705f7822c2e
+313		accept	reported ending per case	first genome group	comparison genomes	cca1c2123cea7078f5f0
+314		outcome				f87658d73770a37c6f17
+315		accept	joint gain or loss per taxonomic pair	focal protein	comparison family	8d04f3c3d0b94b4f99a3
+316		repeat				15494bc5464050c43a7d
+317		accept	reported detection per locus	large clade and relatives	other loci in the family	67e83e64c2cd0a45a60e
+319		accept	reported rule fit per change	held-out genera	control rules	35dde76f4733be63d1ae
+321	intervening	accept	reported run at a repeat junction	carrier strain	noncarrier strain	d4ee7de4982f28fd1946
+323	units	units				cdc20cff41c6b50bbf37
