@@ -1,5 +1,5 @@
 """Build the static BioLean GitHub Pages dashboard (`site/index.html` and `site/data.json`)
-and static GitHub-compatible SVG progress charts (`docs/assets/progress-dark.svg`,
+with Project Crux (`site/crux/`) and GitHub-compatible SVG charts (`docs/assets/progress-dark.svg`,
 `docs/assets/progress-light.svg`).
 
 Computes live G1, G2, and G3 coverage from repository data and compiled Lean sources,
@@ -34,6 +34,7 @@ if str(REPO_ROOT) not in sys.path:
 
 import g1  # noqa: E402
 import g3  # noqa: E402
+from scripts.pages.build_crux import render_crux  # noqa: E402
 
 GITHUB_REPO_URL = "https://github.com/BioAGI-org/BioLean"
 PAGES_DIR = Path(__file__).resolve().parent
@@ -1430,6 +1431,7 @@ def render_site(
     inline_json = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     html = template.replace("__BIOLEAN_INLINE_DATA__", inline_json)
     (out_dir / "index.html").write_text(html, encoding="utf-8")
+    render_crux(out_dir / "crux")
     return payload
 
 

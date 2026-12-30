@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Crux · BioLean</title>
+  <meta name="description" content="Which observations would settle a biological conjecture? Formal evidence plans for $total Genome Gazing entries, with a worked example in Lean 4.">
+  <meta name="theme-color" content="#f6f9ff">
+  <link rel="canonical" href="https://bioagi-org.github.io/BioLean/crux/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bioagi-org.github.io/BioLean/crux/">
+  <meta property="og:title" content="Project Crux · BioLean">
+  <meta property="og:description" content="Which observations would settle a biological conjecture? Evidence plans for $total Genome Gazing entries, a worked example, and Lean 4 proofs.">
+  <meta property="og:image" content="https://bioagi-org.github.io/BioLean/crux/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Project Crux, with a blue illustration of a spotted gar">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="stylesheet" href="crux.css">
+  <script id="crux-data" type="application/json">$data</script>
+  <script defer src="crux.js"></script>
+</head>
+<body>
+  <a href="#overview" class="skip">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M6 18 18 6M6.5 6H18v11.5"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24">
+      <path d="M12 3v18m-7-7 7 7 7-7"/>
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>
+    </symbol>
+    <symbol id="reset" viewBox="0 0 24 24">
+      <path d="M3 4v6h6M3.4 9.4A9 9 0 1 1 4 16"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="../"><img src="mark.svg" width="40" height="40" alt="">BioLean</a>
+      <nav id="sections" aria-label="On this page">
+        <a href="#overview">Overview</a>
+        <a href="#status">Project status</a>
+        <a href="#method">Method</a>
+        <a href="#case">Case study</a>
+      </nav>
+      <a class="github" href="https://github.com/BioAGI-org/BioLean">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.2.8-.6v-2.2c-3.2.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.8-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.1 0 0 1-.3 3.2 1.2a11.3 11.3 0 0 1 5.9 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/>
+        </svg>
+        GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="overview" class="intro" aria-labelledby="title">
+      <div class="wrap hero">
+        <div class="lead">
+          <h1 id="title">Project Crux</h1>
+          <p class="question">Which observations would settle a biological conjecture?</p>
+          <p>Crux narrows competing explanations by inductive logic, then uses BioLean in Lean 4 to verify the smallest set of observations that tells them apart.</p>
+          <div class="actions">
+            <a class="button primary" href="#case">Try the case study <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="button" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md">Read the report <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <figure class="specimen">
+          <img src="gar.webp" alt="Blue engraving of a spotted gar, one of the fish in the case study" width="1536" height="1024" fetchpriority="high">
+          <figcaption><i lang="la">Lepisosteus oculatus</i> <a href="#case">Entry 55</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="status" class="block wrap" aria-labelledby="status-title">
+      <div class="heading">
+        <h2 id="status-title">Project status</h2>
+        <time datetime="2026-12-30">30 December 2026</time>
+      </div>
+      <div class="columns">
+        <div class="summary">
+          <p>Across all <strong>$total entries</strong> in Anthropic’s <a href="https://conjectures.claude.com/genome-gazing">Genome Gazing</a> catalogue, Crux built evidence-checking plans for <strong>$questions questions</strong> spanning <strong>$covered entries</strong>. None of the $total headline conjectures are settled yet.</p>
+          <p>Those plans cover $rates rate comparisons and $groups group-confounding checks, with entry 55 appearing in both.</p>
+          <a class="resource" href="results.tsv" download="crux-results.tsv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download results <span>(TSV)</span></a>
+        </div>
+        <figure class="coverage">
+          <figcaption>Entries with an evidence plan <strong>$share</strong></figcaption>
+          <div class="matrix" role="img" aria-label="$covered entries with a plan and $deferred without one. Each dot is one entry in catalogue ID order.">$dots</div>
+          <div class="legend" aria-hidden="true"><span>$covered with a plan</span><span>$deferred without a plan</span></div>
+        </figure>
+      </div>
+      <details>
+        <summary>What did we verify?</summary>
+        <div class="columns">
+          <p><strong>Arithmetic.</strong> Exact Fisher recalculations matched $matches of $checks printed <i>p</i>-values to the reported precision, with rounding verified in Lean. That confirms the arithmetic, not the underlying biological labels, which still need independent review.</p>
+          <p><strong>Interpretation.</strong> An LLM mapped candidate counts to the events they describe. On five hand-built pilot cases, the automated parser flagged a quantitative premise in all five, but recovered none of the full questions without human judgement. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
+        </div>
+      </details>
+    </section>
+
+    <section id="method" class="theory" aria-labelledby="method-title">
+      <div class="block wrap">
+        <h2 id="method-title">How Crux works</h2>
+        <ol class="steps">
+          <li>
+            <svg viewBox="0 0 180 76" aria-hidden="true">
+              <path d="M5 38H175M5 8Q64 5 90 38T175 68M5 68Q64 71 90 38T175 8"/>
+              <path class="dim" d="M5 23Q64 20 90 53T175 53M5 53Q64 56 90 23T175 23"/>
+              <circle cx="90" cy="38" r="6"/>
+            </svg>
+            <h3>Map the hypothesis space</h3>
+            <p>Following <a href="https://www.doc.ic.ac.uk/~shm/Papers/InvEnt.pdf">Stephen Muggleton’s</a> inductive logic programming, we define a finite hypothesis language and retain every rule consistent with the observations and background facts.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 180 76" aria-hidden="true">
+              <path d="M5 38H65C100 38 80 12 120 12H175M65 38C100 38 80 64 120 64H175"/>
+              <path class="dim" d="M5 8Q28 8 65 38M5 68Q28 68 65 38M135 0V76"/>
+              <circle cx="135" cy="12" r="6"/><circle cx="135" cy="64" r="6"/>
+            </svg>
+            <h3>Find the decisive observations</h3>
+            <p>In the spirit of <a href="https://www.aber.ac.uk/~dcswww/Research/bio/robotsci/publications/KingNature2004.pdf#page=3">Ross King’s Robot Scientist</a>, Crux finds where surviving rules diverge and picks the cheapest observation set that separates every pair predicting opposite answers.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 180 76" aria-hidden="true">
+              <path d="M5 9H36V30H67V38H117M5 67H36V46H67V38M5 30H36M5 46H36"/>
+              <path class="dim" d="M5 38H67"/><circle class="ring" cx="142" cy="38" r="25"/>
+              <path class="tick" d="M130 38 139 47 155 29"/>
+            </svg>
+            <h3>Verify the logic in Lean 4</h3>
+            <p>BioLean encodes each question as an open statement with zero initial evidence weight. Lean 4 then proves that the chosen plan forces a verdict under the stated assumptions, and that no cheaper plan in the search space can.</p>
+          </li>
+        </ol>
+        <details>
+          <summary>Read the formal guarantee</summary>
+          <div class="columns">
+            <div>
+              <p>Let <i>H</i> be the nonempty set of surviving hypotheses, <i>g</i> the question, and <i>T</i> the selected observations. Each pair in <i>H</i> that gives opposite answers to <i>g</i> must predict different outcomes on at least one observation in <i>T</i>.</p>
+              <p class="formula" aria-hidden="true">∀ h₁, h₂ ∈ H, &nbsp; g(h₁) ≠ g(h₂) &nbsp;⇒&nbsp; ∃ t ∈ T, &nbsp; h₁(t) ≠ h₂(t)</p>
+            </div>
+            <p>Lean proves soundness in <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L140">separates_sound</a> and minimality in <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L175">mem_cheapest</a>. When identical observations remain compatible with opposite headline answers, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/CruxPremise.lean#L114">unlinked</a> proves that no subset of observations can settle the headline claim.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="case" class="block wrap" aria-labelledby="case-title">
+      <div class="heading">
+        <h2 id="case-title">Tissue or fish group?</h2>
+        <a class="resource" href="https://conjectures.claude.com/genome-gazing/55">Conjecture 55 <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="columns example">
+        <div>
+          <p>Conjecture 55 asks whether spotted gar cells switch between two genes by inverting a stretch of DNA. The report counts rearrangements in 75 of 104 blood reads and 4 of 81 muscle reads, but the two tissues came from different fish. Crux isolates the confounded question:</p>
+          <p class="ask">Do rearranged reads form a majority in blood alone in both groups?</p>
+          <p>Each hypothesis assigns yes or no to the four tissue-by-group cells. If only one factor drives the pattern, two rules fit the existing counts: a majority in blood, or a majority in group B.</p>
+          <p>Allowing interactions leaves four of the 16 Boolean rules standing (including “both blood and group B” and “either blood or group B”). Fill in the two missing cells to see how the surviving rules and required measurements change.</p>
+          <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Examples/CruxCross.lean">Inspect the Lean example <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <form id="study" hidden>
+          <fieldset>
+            <legend>Which rules are allowed?</legend>
+            <div class="switch">
+              <label><input type="radio" name="model" value="single"><span>One factor</span></label>
+              <label><input type="radio" name="model" value="full" checked><span>Allow interactions</span></label>
+            </div>
+          </fieldset>
+          <table>
+            <caption>Are more than half the reads rearranged? Choose hypothetical answers for the missing cells.</caption>
+            <thead><tr><td></td><th scope="col">Muscle</th><th scope="col">Blood</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">Group A</th><td>No <small>4/81</small></td>
+                <td><select name="blood" aria-label="Blood majority in group A">
+                  <option value="unknown">Unknown</option><option value="yes">Yes</option><option value="no">No</option>
+                </select></td>
+              </tr>
+              <tr>
+                <th scope="row">Group B</th>
+                <td><select name="muscle" aria-label="Muscle majority in group B">
+                  <option value="unknown">Unknown</option><option value="yes">Yes</option><option value="no">No</option>
+                </select></td>
+                <td>Yes <small>75/104</small></td>
+              </tr>
+            </tbody>
+          </table>
+          <div id="result" role="status" aria-atomic="true">
+            <div><strong id="answer"></strong> <span id="survivors"></span></div>
+            <p id="reason"></p>
+          </div>
+          <button type="reset"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg>Reset example</button>
+        </form>
+        <noscript>
+          <p>Under the one-factor model, either missing cell guarantees a verdict. With interactions allowed, both cells are needed to guarantee one, though a single contrary observation can still rule the pattern out early. Enable JavaScript to explore the combinations.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="audit" class="next" aria-labelledby="next-title">
+      <div class="block wrap columns">
+        <div>
+          <h2 id="next-title">The next test</h2>
+          <p>Can Crux match an independent recount with fewer checks? Next, we will ask blind reviewers to formulate questions without seeing our plans, then measure agreement, data-retrieval time, and missed cases.</p>
+          <p>At each audit size, Crux selects the cheapest fixed plans—ones guaranteed to decide the question regardless of outcome. The shorter conditional plans cover the <strong>same questions</strong>, assuming access to individual labels and that sampled labels match the report.</p>
+          <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#reproduce-the-run">Reproduce the run <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="audit">
+          <div class="target">
+            <label for="target">Audit size</label>
+            <output for="target"><span id="count">$initial</span> of $rates questions</output>
+          </div>
+          <input type="range" min="1" max="$rates" value="$initial" id="target" hidden>
+          <dl id="costs" aria-live="polite" aria-atomic="true">
+            <div>
+              <dt>Fixed plans</dt><dd><strong id="fixed">$fixed</strong> checks</dd>
+            </div>
+            <div class="conditional" style="--cost: $ratio">
+              <dt>If labels match</dt><dd><strong id="matching">$matching</strong> checks</dd>
+            </div>
+          </dl>
+          <p>Each check verifies one label (such as a feature in a single read), assuming uniform check cost and no reuse across questions. Practical time savings still need empirical testing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="../"><img src="mark.svg" width="32" height="32" alt="">BioLean</a>
+      <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md">Technical report</a>
+      <a href="https://github.com/BioAGI-org/BioLean/tree/main/scripts/conjectures">Source code</a>
+      <a href="#overview">Back to top <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,5 +1,8 @@
 # Project Crux · Which observations would change the answer?
 
+[Explore the interactive case study](https://bioagi-org.github.io/BioLean/crux/#case)
+or [download the 270-entry results table](https://bioagi-org.github.io/BioLean/crux/results.tsv).
+
 We ran BioLean over all 270 entries in Anthropic’s
 [Genome Gazing catalogue](https://conjectures.claude.com/genome-gazing).
 **107 entries yielded a plan for checking a specific piece of evidence.** There are
