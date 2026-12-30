@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Project Crux · BioLean</title>
-  <meta name="description" content="Which observations would settle a biological conjecture? Formal evidence plans for $total Genome Gazing entries, with a worked example in Lean 4.">
+  <meta name="description" content="Which observations would settle a biological conjecture? Project Crux analyses $total Genome Gazing entries and proves minimum evidence plans in Lean 4.">
   <meta name="theme-color" content="#f6f9ff">
   <link rel="canonical" href="https://bioagi-org.github.io/BioLean/crux/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bioagi-org.github.io/BioLean/crux/">
   <meta property="og:title" content="Project Crux · BioLean">
-  <meta property="og:description" content="Which observations would settle a biological conjecture? Evidence plans for $total Genome Gazing entries, a worked example, and Lean 4 proofs.">
+  <meta property="og:description" content="Which observations would settle a biological conjecture? Explore $total Genome Gazing entries, try a worked example, and inspect the Lean 4 proofs.">
   <meta property="og:image" content="https://bioagi-org.github.io/BioLean/crux/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -61,7 +61,7 @@
         <div class="lead">
           <h1 id="title">Project Crux</h1>
           <p class="question">Which observations would settle a biological conjecture?</p>
-          <p>Crux narrows competing explanations by inductive logic, then uses BioLean in Lean 4 to verify the smallest set of observations that tells them apart.</p>
+          <p>Given a biological question and competing explanations, Crux rules out any explanation that contradicts existing data, then uses BioLean in Lean 4 to prove which small set of new observations would decide the answer.</p>
           <div class="actions">
             <a class="button primary" href="#case">Try the case study <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <a class="button" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md">Read the report <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
@@ -81,12 +81,12 @@
       </div>
       <div class="columns">
         <div class="summary">
-          <p>Across all <strong>$total entries</strong> in Anthropic’s <a href="https://conjectures.claude.com/genome-gazing">Genome Gazing</a> catalogue, Crux built evidence-checking plans for <strong>$questions questions</strong> spanning <strong>$covered entries</strong>. None of the $total headline conjectures are settled yet.</p>
-          <p>Those plans cover $rates rate comparisons and $groups group-confounding checks, with entry 55 appearing in both.</p>
+          <p>We ran Crux across all <strong>$total entries</strong> in Anthropic’s <a href="https://conjectures.claude.com/genome-gazing">Genome Gazing</a> catalogue—a collection of AI-proposed biological hypotheses. Across <strong>$covered entries</strong>, Crux extracted <strong>$questions questions</strong> about the reported evidence and worked out how much data must be checked to settle each one. The broader biological conjectures themselves remain open.</p>
+          <p>Of those $questions questions, $rates ask whether one reported proportion is genuinely higher than another, and $groups ask whether a reported difference reflects the biology rather than two samples having come from different groups. Entry 55 has one of each.</p>
           <a class="resource" href="results.tsv" download="crux-results.tsv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download results <span>(TSV)</span></a>
         </div>
         <figure class="coverage">
-          <figcaption>Entries with an evidence plan <strong>$share</strong></figcaption>
+          <figcaption>Entries with a checking plan <strong>$share</strong></figcaption>
           <div class="matrix" role="img" aria-label="$covered entries with a plan and $deferred without one. Each dot is one entry in catalogue ID order.">$dots</div>
           <div class="legend" aria-hidden="true"><span>$covered with a plan</span><span>$deferred without a plan</span></div>
         </figure>
@@ -94,8 +94,8 @@
       <details>
         <summary>What did we verify?</summary>
         <div class="columns">
-          <p><strong>Arithmetic.</strong> Exact Fisher recalculations matched $matches of $checks printed <i>p</i>-values to the reported precision, with rounding verified in Lean. That confirms the arithmetic, not the underlying biological labels, which still need independent review.</p>
-          <p><strong>Interpretation.</strong> An LLM mapped candidate counts to the events they describe. On five hand-built pilot cases, the automated parser flagged a quantitative premise in all five, but recovered none of the full questions without human judgement. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
+          <p><strong>Arithmetic.</strong> For the selected rate comparisons that printed a <i>p</i>-value alongside their counts, we recomputed it with Fisher’s exact test and verified the rounding in Lean 4. All $matches of $checks matched the published figures. That checks the maths, though not whether the underlying data were labelled correctly.</p>
+          <p><strong>Limits of automation.</strong> An LLM helped match counts in the text to the biological events they refer to. When we tested our parser on five earlier hand-built examples, it spotted a quantitative claim in every one, but could not reconstruct the full biological question without human judgement. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
         </div>
       </details>
     </section>
@@ -111,7 +111,7 @@
               <circle cx="90" cy="38" r="6"/>
             </svg>
             <h3>Map the hypothesis space</h3>
-            <p>Following <a href="https://www.doc.ic.ac.uk/~shm/Papers/InvEnt.pdf">Stephen Muggleton’s</a> inductive logic programming, we define a finite hypothesis language and retain every rule consistent with the observations and background facts.</p>
+            <p>Following <a href="https://www.doc.ic.ac.uk/~shm/Papers/InvEnt.pdf">Stephen Muggleton’s</a> inductive logic programming, we define a finite set of candidate rules and discard any rule that contradicts existing observations or background facts.</p>
           </li>
           <li>
             <svg viewBox="0 0 180 76" aria-hidden="true">
@@ -120,7 +120,7 @@
               <circle cx="135" cy="12" r="6"/><circle cx="135" cy="64" r="6"/>
             </svg>
             <h3>Find the decisive observations</h3>
-            <p>In the spirit of <a href="https://www.aber.ac.uk/~dcswww/Research/bio/robotsci/publications/KingNature2004.pdf#page=3">Ross King’s Robot Scientist</a>, Crux finds where surviving rules diverge and picks the cheapest observation set that separates every pair predicting opposite answers.</p>
+            <p>Following <a href="https://www.aber.ac.uk/~dcswww/Research/bio/robotsci/publications/KingNature2004.pdf#page=3">Ross King’s Robot Scientist</a>, Crux looks for measurements where the surviving rules disagree. It finds the smallest set of new observations that separates every pair of rules giving opposite yes-or-no answers.</p>
           </li>
           <li>
             <svg viewBox="0 0 180 76" aria-hidden="true">
@@ -128,18 +128,18 @@
               <path class="dim" d="M5 38H67"/><circle class="ring" cx="142" cy="38" r="25"/>
               <path class="tick" d="M130 38 139 47 155 29"/>
             </svg>
-            <h3>Verify the logic in Lean 4</h3>
-            <p>BioLean encodes each question as an open statement with zero initial evidence weight. Lean 4 then proves that the chosen plan forces a verdict under the stated assumptions, and that no cheaper plan in the search space can.</p>
+            <h3>Prove the plan in Lean 4</h3>
+            <p>BioLean represents each question formally in Lean 4 as an unsettled claim. Lean then verifies two things: that the chosen observations guarantee a verdict under the model’s assumptions, and that no cheaper plan in the search space can.</p>
           </li>
         </ol>
         <details>
           <summary>Read the formal guarantee</summary>
           <div class="columns">
             <div>
-              <p>Let <i>H</i> be the nonempty set of surviving hypotheses, <i>g</i> the question, and <i>T</i> the selected observations. Each pair in <i>H</i> that gives opposite answers to <i>g</i> must predict different outcomes on at least one observation in <i>T</i>.</p>
+              <p>Let <i>H</i> be the nonempty set of surviving hypotheses, <i>g</i> the yes-or-no question, and <i>T</i> the selected observations. Any two hypotheses in <i>H</i> that give opposite answers to <i>g</i> must predict different outcomes on at least one observation in <i>T</i>:</p>
               <p class="formula" aria-hidden="true">∀ h₁, h₂ ∈ H, &nbsp; g(h₁) ≠ g(h₂) &nbsp;⇒&nbsp; ∃ t ∈ T, &nbsp; h₁(t) ≠ h₂(t)</p>
             </div>
-            <p>Lean proves soundness in <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L140">separates_sound</a> and minimality in <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L175">mem_cheapest</a>. When identical observations remain compatible with opposite headline answers, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/CruxPremise.lean#L114">unlinked</a> proves that no subset of observations can settle the headline claim.</p>
+            <p>In Lean 4, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L140">separates_sound</a> proves that any such set <i>T</i> forces a unique answer to <i>g</i>, and <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L175">mem_cheapest</a> proves that the chosen set has minimum cost. When identical observations remain compatible with both “yes” and “no” answers to a broader conjecture, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/CruxPremise.lean#L114">unlinked</a> proves that no subset of those observations can settle it.</p>
           </div>
         </details>
       </div>
@@ -152,22 +152,22 @@
       </div>
       <div class="columns example">
         <div>
-          <p>Conjecture 55 asks whether spotted gar cells switch between two genes by inverting a stretch of DNA. The report counts rearrangements in 75 of 104 blood reads and 4 of 81 muscle reads, but the two tissues came from different fish. Crux isolates the confounded question:</p>
-          <p class="ask">Do rearranged reads form a majority in blood alone in both groups?</p>
-          <p>Each hypothesis assigns yes or no to the four tissue-by-group cells. If only one factor drives the pattern, two rules fit the existing counts: a majority in blood, or a majority in group B.</p>
-          <p>Allowing interactions leaves four of the 16 Boolean rules standing (including “both blood and group B” and “either blood or group B”). Fill in the two missing cells to see how the surviving rules and required measurements change.</p>
+          <p>Conjecture 55 proposes that spotted gar cells switch between two genes by inverting a stretch of DNA. The evidence counts this rearrangement in 75 of 104 blood reads, compared with 4 of 81 muscle reads. The catch is that the muscle sample came from one group of fish (<strong>Group A</strong>) and the blood sample from another (<strong>Group B</strong>), so the difference could reflect the tissue—or simply the fish.</p>
+          <p class="ask">Does the rearrangement appear in more than half the reads in blood, but not muscle, in both groups?</p>
+          <p>There are four combinations of tissue and fish group, and each can be “yes” (more than half rearranged) or “no”. If only one factor explains the pattern, two hypotheses fit the existing data: the rearrangement follows either the <strong>tissue</strong> (blood) or the <strong>fish</strong> (Group B).</p>
+          <p>If both factors can interact—for instance, occurring only in blood from Group B—four of the 16 possible yes/no patterns fit. Fill in hypothetical results for the two missing samples to see which hypotheses survive and what still needs to be measured.</p>
           <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Examples/CruxCross.lean">Inspect the Lean example <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <form id="study" hidden>
           <fieldset>
-            <legend>Which rules are allowed?</legend>
+            <legend>Which hypotheses are allowed?</legend>
             <div class="switch">
-              <label><input type="radio" name="model" value="single"><span>One factor</span></label>
+              <label><input type="radio" name="model" value="single"><span>One factor only</span></label>
               <label><input type="radio" name="model" value="full" checked><span>Allow interactions</span></label>
             </div>
           </fieldset>
           <table>
-            <caption>Are more than half the reads rearranged? Choose hypothetical answers for the missing cells.</caption>
+            <caption>Are more than half the reads rearranged? Pick hypothetical outcomes for the two missing samples.</caption>
             <thead><tr><td></td><th scope="col">Muscle</th><th scope="col">Blood</th></tr></thead>
             <tbody>
               <tr>
@@ -192,7 +192,7 @@
           <button type="reset"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg>Reset example</button>
         </form>
         <noscript>
-          <p>Under the one-factor model, either missing cell guarantees a verdict. With interactions allowed, both cells are needed to guarantee one, though a single contrary observation can still rule the pattern out early. Enable JavaScript to explore the combinations.</p>
+          <p>If only one factor is allowed, measuring either missing sample guarantees an answer. When interactions are allowed, both missing samples are needed to guarantee one, though a single unexpected result can still rule out the blood-only pattern early. Enable JavaScript to try the combinations.</p>
         </noscript>
       </div>
     </section>
@@ -200,26 +200,26 @@
     <section id="audit" class="next" aria-labelledby="next-title">
       <div class="block wrap columns">
         <div>
-          <h2 id="next-title">The next test</h2>
-          <p>Can Crux match an independent recount with fewer checks? Next, we will ask blind reviewers to formulate questions without seeing our plans, then measure agreement, data-retrieval time, and missed cases.</p>
-          <p>At each audit size, Crux selects the cheapest fixed plans—ones guaranteed to decide the question regardless of outcome. The shorter conditional plans cover the <strong>same questions</strong>, assuming access to individual labels and that sampled labels match the report.</p>
+          <h2 id="next-title">How few checks suffice?</h2>
+          <p>Suppose a report counts an event in 10 of 16 reads in one group and 0 of 21 in another (as in entry 52). To be sure which rate is higher without knowing the results in advance, you must re-check all 37 reads—a <strong>fixed plan</strong>. But if you can inspect specific reported reads and those calls hold up, confirming just 18 of them proves the first rate is higher, even if every unchecked read goes the other way.</p>
+          <p>The slider compares both minimums across all $rates rate comparisons, always using the <strong>same questions</strong> on both bars. Next, we will test whether these savings hold up in practice by asking independent reviewers to recount a sample blindly—measuring agreement, time spent tracking down raw data, and cases Crux missed.</p>
           <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#reproduce-the-run">Reproduce the run <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="audit">
           <div class="target">
-            <label for="target">Audit size</label>
-            <output for="target"><span id="count">$initial</span> of $rates questions</output>
+            <label for="target">Questions to check</label>
+            <output for="target"><span id="count">$initial</span> of $rates</output>
           </div>
           <input type="range" min="1" max="$rates" value="$initial" id="target" hidden>
           <dl id="costs" aria-live="polite" aria-atomic="true">
             <div>
-              <dt>Fixed plans</dt><dd><strong id="fixed">$fixed</strong> checks</dd>
+              <dt>Fixed plan</dt><dd><strong id="fixed">$fixed</strong> checks</dd>
             </div>
             <div class="conditional" style="--cost: $ratio">
-              <dt>If labels match</dt><dd><strong id="matching">$matching</strong> checks</dd>
+              <dt>If sampled calls hold</dt><dd><strong id="matching">$matching</strong> checks</dd>
             </div>
           </dl>
-          <p>Each check verifies one label (such as a feature in a single read), assuming uniform check cost and no reuse across questions. Practical time savings still need empirical testing.</p>
+          <p>One check means re-verifying a single data point (such as one sequencing read). These totals assume every check costs the same and nothing is reused across questions; real-world time savings are not yet tested.</p>
         </div>
       </div>
     </section>

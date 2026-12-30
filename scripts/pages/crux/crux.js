@@ -1,22 +1,22 @@
 // The offline Crux planner supplies every outcome and every minimum plan.
 const {scenarios, costs} = JSON.parse(document.getElementById("crux-data").textContent);
 const study = document.getElementById("study");
-const labels = {open: "Open", yes: "Yes", no: "No", conflict: "Model conflict"};
+const labels = {open: "Undecided", yes: "Yes", no: "No", conflict: "No rule fits"};
 const explanations = {
-  yes: "Only the tissue rule fits. Both groups show a majority in blood alone.",
-  no: "The blood-only pattern fails in at least one group.",
-  conflict: "Neither one-factor rule fits. Allow interactions to see what remains possible.",
+  yes: "Only the tissue hypothesis fits: in both groups of fish, the rearrangement is a majority in blood and not in muscle.",
+  no: "The blood-only hypothesis is ruled out—at least one group fails to match the pattern.",
+  conflict: "Neither single-factor hypothesis fits these results. Switch to “Allow interactions” to see which patterns remain possible.",
 };
 
 function describe({answer, plans}) {
   if (answer !== "open") return explanations[answer];
-  if (plans.length === 2) return "Either missing observation will distinguish tissue from group.";
+  if (plans.length === 2) return "Measuring either missing sample will tell tissue apart from fish group.";
   if (plans[0].length === 2) {
-    return "Both missing observations are needed to guarantee a verdict, though one contrary result can rule the pattern out.";
+    return "Both missing samples are needed to guarantee an answer, though a single unexpected result could rule out the blood-only pattern early.";
   }
   return plans[0][0] === 1
-    ? "The answer depends on whether blood in group A shows a majority."
-    : "The answer depends on whether muscle in group B shows a majority.";
+    ? "Still undecided: measure blood in Group A to settle it."
+    : "Still undecided: measure muscle in Group B to settle it.";
 }
 
 function updateExample() {
@@ -24,7 +24,7 @@ function updateExample() {
   const result = scenarios[[model.value, blood.value, muscle.value].join("-")];
   document.getElementById("answer").textContent = labels[result.answer];
   document.getElementById("survivors").textContent =
-    result.survivors === 1 ? "1 rule fits" : result.survivors + " rules fit";
+    result.survivors === 1 ? "1 hypothesis fits" : result.survivors + " hypotheses fit";
   document.getElementById("reason").textContent = describe(result);
 }
 
