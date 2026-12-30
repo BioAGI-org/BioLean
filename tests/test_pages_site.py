@@ -88,6 +88,17 @@ def test_crux_page_and_download_agree(tmp_path: Path) -> None:
     assert html.count("<i></i>") == 163
     assert "39.6%" in html and "108 questions" in html and "14 of 14" in html
 
+    # The worked examples use different questions from the same export.
+    examples = {int(row["id"]): row for row in entries}
+    gar = examples[55]
+    assert gar["cross_low"] == "muscle" and gar["cross_high"] == "blood"
+    assert f'{gar["b"]}/{gar["m"]}' in html and f'{gar["a"]}/{gar["n"]}' in html
+    audit = examples[52]
+    a_hits, b_misses = int(audit["check_a_hits"]), int(audit["check_b_misses"])
+    assert f'{a_hits + b_misses} specific confirmations' in html
+    assert f'{a_hits}/{audit["n"]}' in html
+    assert f'{int(audit["m"]) - b_misses}/{audit["m"]}' in html
+
     # Check both columns against *one* ranking, including all intermediate sizes.
     data = json.loads(html.split('id="crux-data" type="application/json">')[1].split("</script>")[0])
     fixed_order = sorted((e for e in entries if e["fixed_rank"]), key=lambda e: int(e["fixed_rank"]))

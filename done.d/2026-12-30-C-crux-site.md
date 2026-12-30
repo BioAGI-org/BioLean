@@ -1,0 +1,1 @@
+- 2026-12-30 pull request 751 (C-crux-site, Astra): Published the interactive Project Crux landing page with coverage, the gar example, audit costs and a full TSV download. See `scripts/pages/crux/`.

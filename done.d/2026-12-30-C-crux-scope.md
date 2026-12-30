@@ -1,0 +1,1 @@
+- 2026-12-30 pull request 753 (C-crux-scope, Astra): Checked the gar and rate examples against the catalogue and linked the 18-label bound to its Lean checks. See `scripts/pages/crux/index.html`.
