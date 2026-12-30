@@ -1,0 +1,16 @@
+run	experiment	BioSample	tissue	source	replicate
+SRR5409257	SRX2701547	SAMN06658950	leaf	IpaDur1 9th generation of induced allotetraploid	biological replicate 3
+SRR5409258	SRX2701548	SAMN06658949	leaf	IpaDur1 9th generation of induced allotetraploid	biological replicate 2
+SRR5409259	SRX2701549	SAMN06658948	leaf	IpaDur1 9th generation of induced allotetraploid	biological replicate 1
+SRR5409260	SRX2701550	SAMN06658947	leaf	IpaDur2 1st generation of induced allotetraploid	biological replicate 3
+SRR5409261	SRX2701551	SAMN06658946	leaf	IpaDur2 1st generation of induced allotetraploid	biological replicate 2
+SRR5409262	SRX2701552	SAMN06658945	leaf	IpaDur2 1st generation of induced allotetraploid	biological replicate 1
+SRR5409263	SRX2701553	SAMN06658944	leaf	IpaDur2 diploid hybrid	biological replicate 3
+SRR5409264	SRX2701554	SAMN06658943	leaf	IpaDur2 diploid hybrid	biological replicate 2
+SRR5409265	SRX2701555	SAMN06658942	leaf	IpaDur2 diploid hybrid	biological replicate 1
+SRR5409266	SRX2701556	SAMN06658941	leaf	K30076	biological replicate 3
+SRR5409267	SRX2701557	SAMN06658940	leaf	K30076	biological replicate 2
+SRR5409268	SRX2701558	SAMN06658939	leaf	K30076	biological replicate 1
+SRR5409269	SRX2701559	SAMN06658938	leaf	V14167	biological replicate 3
+SRR5409270	SRX2701560	SAMN06658937	leaf	V14167	biological replicate 2
+SRR5409271	SRX2701561	SAMN06658936	leaf	V14167	biological replicate 1

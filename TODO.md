@@ -63,8 +63,8 @@ Each goal needs a measure that a script can compute. The measures below are prop
 
 ## In progress
 ## Ready
-- **C-conjectures-a**. Look for the fixed 98-locus list and matched reciprocal Arachis leaf counts for entry 232.
-  Keep missing observations open. If unavailable, audit the independent lineages for 273. See [the pilot](docs/conjectures.md).
+- **C-conjectures-b** (from PR 746). Recover the versioned 98-locus table and verify what remains of IBONE's matching
+  peanut F1s. Check the 13-lineage table if released. See `docs/conjecture-evidence.md` before any new analysis.
 - **G2.17e batch 10 follow-up-a: search the corrected iNKT pins** (small; from G2.17e batch 10 follow-up). Stage
   III's IL-17 production pin (`CL:0002041`, `GO:0032620`, the papers' stage 2 NKT17 cells) has never been searched;
   run it seeds-only as batch 10 (cells do not move: stage III already counts). Stage IV (`CL:0002042`, CD44-positive,

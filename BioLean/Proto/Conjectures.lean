@@ -55,6 +55,26 @@ def compare (a b : Bounds) (margin : Nat) : Reading :=
 
 def atLeast (a : Bounds) (k : Nat) : Reading := a.compare (exactCount 0) k
 
+/-- Project a whole-panel count onto a fixed subset when the overlap with the hits
+    is unknown. At most `total - size` hits can have been left out. -/
+def subsetCount (b : Bounds) (total size : Nat) (fits : b.hi ≤ total := by decide)
+    (small : size ≤ total := by decide) : Bounds :=
+  ⟨b.lo - (total - size), min b.hi size, by have := b.valid; omega⟩
+
+/-- Every allowed count in the subset has a witness in the excluded complement,
+    and conversely. This needs no random sampling or independence assumption. -/
+theorem allows_subsetCount_iff (b : Bounds) (total size : Nat)
+    (fits : b.hi ≤ total) (small : size ≤ total) (n : Nat) :
+    (b.subsetCount total size fits small).allows n ↔
+      n ≤ size ∧ ∃ excluded ≤ total - size, b.allows (n + excluded) := by
+  simp only [allows, subsetCount]
+  have := b.valid
+  constructor
+  · intro h
+    exact ⟨by omega, b.lo - n, by omega, by omega⟩
+  · rintro ⟨h, k, hk, hk'⟩
+    omega
+
 /-- Exact for the rectangular uncertainty set. If completions are correlated, the
     forward implications remain sound but the rectangle can be conservative. -/
 theorem met_iff (a b : Bounds) (k : Nat) :
