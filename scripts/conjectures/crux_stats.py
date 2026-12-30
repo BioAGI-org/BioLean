@@ -11,8 +11,9 @@ if TYPE_CHECKING:
     from scripts.conjectures.crux import Pair
 
 PRINTED = re.compile(
-    r"(?:(one|two)-sided )?\*P\* = (0\.\d+|1\.0+|[1-9](?:\.\d+)? × 10⁻[⁰¹²³⁴⁵⁶⁷⁸⁹]+)"
-    r"(?![\w×]|[.,]\d)"
+    r"(?:(one|two)-sided )?\*P\* = "
+    r"(?:(\d(?:\.\d+)?)\s*×\s*10⁻([⁰¹²³⁴⁵⁶⁷⁸⁹]+)|(0\.\d+|1\.0+))"
+    r"(?!\w|[.,]\d|\s*×)"
 )
 DIGITS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
 
@@ -20,8 +21,8 @@ DIGITS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
 def extract(sentence: str, block: str) -> tuple[str, str, str]:
     """Use explicit sides before a default. Never select by goodness of fit."""
     values, sides = [], []
-    for side, value in PRINTED.findall(sentence):
-        values.append(value.replace(" × 10⁻", "e-").translate(DIGITS))
+    for side, mantissa, exponent, decimal in PRINTED.findall(sentence):
+        values.append(f"{mantissa}e-{exponent.translate(DIGITS)}" if exponent else decimal)
         if side:
             sides.append("sentence-" + side)
         elif "one-sided Fisher" in block and "two-sided" not in block:

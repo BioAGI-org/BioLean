@@ -51,6 +51,9 @@ def test_offsets_and_first_pair_even_if_second_is_larger():
     "2 of 7 vs. 1 of 9 or 4 of 3.", "0 of 0 vs. 1 of 9.", "2 of 1 vs. 1 of 9.",
     "1.2 of 7 vs. 1 of 9.", "2 of 7.5 vs. 1 of 9.", "2 of 7% vs. 1 of 9.",
     "1–2 of 7 vs. 1 of 9.", "2 of 7–10 vs. 1 of 9.", "≥2 of 7 versus 1 of 9.",
+    "≥ 2 of 7 vs. 1 of 9.", "1 – 2 of 7 vs. 1 of 9.", "2 of 7 – 10 vs. 1 of 9.",
+    "2 of 7 vs. ≤\u20091 of 9.", "2 of 7 vs. > 1 of 9.", "2 of 7 vs. 1 of 9 - 12.",
+    "2 of 7 vs. 1 of 9 %.", ">= 2 of 7 vs. 1 of 9.",
     "All but 2 of 7 vs. 1 of 9.", "2 of 7 versus at least 1 of 9.",
     "About 2 of 7 versus 1 of 9.", "2 of 7 versus 3 and 1 of 9.",
     "64 of 98 and 1 other, compared with 295 and 317 of 15,480.",
@@ -58,6 +61,20 @@ def test_offsets_and_first_pair_even_if_second_is_larger():
 ])
 def test_reject_ambiguous_pairs(text):
     assert not src.scan([block(text)])[1]
+
+
+def test_signed_group_label_does_not_turn_a_denominator_into_a_range():
+    # Entry 43 places a +1 category name after the denominator.
+    assert list(src.counts("554 of 587 +1 cases")) == [(0, 10, 554, 587)]
+
+
+@pytest.mark.parametrize("abbreviation", ["vs.", "VS.", "Vs.", "vS."])
+def test_comparison_abbreviation_case_preserves_sentence_and_offsets(abbreviation):
+    text = f"First. Results were 2 of 7 {abbreviation} 1 of 9. Next 3 of 6."
+    counts, pairs = src.scan([block(text)])
+    assert counts == 3 and len(pairs) == 1
+    assert (pairs[0].start_a, pairs[0].start_b) == (text.index("2 of"), text.index("1 of"))
+    assert list(src.sentences("End. lower. Upper." + src.LIMIT)) == [(0, "End. lower."), (12, "Upper.")]
 
 
 def test_limitations_order_scope_and_drift():
@@ -92,6 +109,18 @@ def test_report_precision_and_tail_precedence():
     assert extract("*P* = 0.07", "one-sided Fisher") == ("0.07", "block-one", "block")
     assert extract("*P* = 0.03", "not named") == ("0.03", "default-two", "absent")
     assert extract("*P* < 0.05", "Fisher") == ("", "", "")
+
+
+def test_scientific_values_keep_mantissa_precision_and_exponent_in_record():
+    index, page = fixture()
+    page["body"]["blocks"][1] = block(
+        "2 of 7 vs. 1 of 9 (one-sided *P* = 1.0 × 10⁻⁵, two-sided *P* = 0.5 × 10⁻³).")
+    _, pairs = src.record(index["conjectures"][0], page)
+    assert pairs[0]["p_values"] == "1.0e-5|0.5e-3"
+    assert pairs[0]["p_sides"] == "sentence-one|sentence-two"
+    assert extract("*P* = 0.050×10⁻¹²", "")[0] == "0.050e-12"
+    assert extract("*P* = 1.0 × 10⁻", "")[0] == ""
+    assert extract("*P* = 1.00", "")[0] == "1.00"
 
 
 def test_source_integrity_and_offline_replay(tmp_path, monkeypatch):

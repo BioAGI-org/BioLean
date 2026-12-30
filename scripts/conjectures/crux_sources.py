@@ -28,9 +28,13 @@ PAIRS = DATA / "pairs.tsv"
 NUMBER = r"(?:\d{1,3}(?:,\d{3})+|\d+)"
 # Require two integer fractions, not e.g. 1.5 of 9, 4 of 8%, or a coordinate range.
 COUNT = re.compile(
-    rf"(?<![\w.,+−–<>≈≥≤~/-])({NUMBER}) (?:out )?of (?:the )?({NUMBER})"
-    r"(?![\w%/–-]|[,.]\d)"
+    rf"(?<![\w.,])({NUMBER}) (?:out )?of (?:the )?({NUMBER})"
+    r"(?![\w+–-]|[,.]\d)"
 )
+# Check adjacent operators separately so whitespace never changes a bound into
+# an exact count. Keep the source untouched for the two character offsets.
+BOUND_BEFORE = re.compile(r"(?:[+−–—<>≈≥≤~±/-]|[<>]=)\s*\Z")
+BOUND_AFTER = re.compile(r"\s*(?:[%/]|[−–—±-]\s*\d)")
 CONNECTOR = re.compile(
     r"\b(?:compared (?:with|to)|versus|vs\.|against|whereas|while|but|rather than|"
     r"in contrast to|as opposed to|and only|and just|instead of)\s", re.I
@@ -40,7 +44,7 @@ QUALIFIER = re.compile(
     r"(?:more|less|fewer|greater) than|at best|over|under|all but|no more than|"
     r"at minimum|at maximum|between)\b|\d\s+(?:and|or)\s+\d+\s+of\b", re.I
 )
-SENTENCE_BREAK = re.compile(r"(?<!\bvs\.)(?<!Fig\.)(?<=[.!?])\s+(?=[A-Z0-9(*])")
+SENTENCE_BREAK = re.compile(r"(?<!\b(?i:vs)\.)(?<!Fig\.)(?<=[.!?])\s+(?=[A-Z0-9(*])")
 LIMIT = "**Limitations.**"
 PREMISE = re.compile(r"\*If (.+)…\*")
 QUANTITY = re.compile(r"^some\b|\b(?:most(?:ly)?|dozens|hundreds|thousands|several|at least four)\b")
@@ -144,6 +148,8 @@ def sentences(markdown: str):
 
 def counts(text: str):
     for match in COUNT.finditer(text):
+        if BOUND_BEFORE.search(text, 0, match.start()) or BOUND_AFTER.match(text, match.end()):
+            continue
         hits, size = (int(x.replace(",", "")) for x in match.groups())
         if hits <= size and size >= 2:
             yield match.start(), match.end(), hits, size
