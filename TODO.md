@@ -62,8 +62,6 @@ Each goal needs a measure that a script can compute. The measures below are prop
 | G3 | Model 10 diseases on the scale of Parkinson's to 90 percent coverage, and 100 smaller diseases | per disease, the lowest share of four outside checklists (symptoms, genes, treatments, steps) joined to the model by links with 2 sound quotes each (1 for small diseases); G3 counts diseases at 90 or more | 0 of 10 large, 5 of 100 small (cystinosis, G3.15z-c; atypical HUS, G3.12k; sickle cell, G3.12n; cystic fibrosis, G3.12r-s; malaria, G3.32-n). Per-disease figures (lowest share, each checklist, which sets the floor) are generated into `docs/g3-figures.md` by `g3.py --write-figures` (C27); their history to C27 is in `docs/g3-history.md` |
 
 ## In progress
-- **C-crux** (Astra, `t3/crux-catalogue`, 2026-12-30). Import the public Genome Gazing catalogue by version and
-  measure which of its 270 entries admit checkable Crux questions and decisions. Keep missing evidence explicit.
 - **G2.17e batch 12 (redo)** (Opus 5.5, thread `t3/g2-17e-batch-12...`, 2026-12-30). Fresh search slice of
   immune cells one function short (G2 floor = cells, 52.3%). The 2026-12-29 attempt stalled 17h and was cancelled
   (nothing landed). Next step if it stops part-way: the batch 11/11b recipe in its done-log.
@@ -73,6 +71,10 @@ Each goal needs a measure that a script can compute. The measures below are prop
   the WIP commit is on that branch.
 
 ## Ready
+- **C-crux-a** (from PR 747). Blindly review a sample of the 107 covered and 163 missed entries. Check whether
+  independent readers agree on the primary question, units and evidence before seeing the plans in `docs/crux.md`.
+- **C-crux-b** (from PR 747). Test the cost model on accessible, predeclared label lists. Measure retrieval time,
+  overlap, disagreement and checks needed against a full recount. The 1,319 catalogue attachments were images.
 - **Step-out: pre-seed cell/process functions from GO-CAM or QuickGO instead of phrase-searching by hand** (investigate,
   medium; coordinator 2026-12-30). The G2.17e / G2.19f grind is manual Europe PMC phrase-search for a sentence tying a
   CL cell (or GO process) to a GO function with a human quote. GO-CAM causal models and EBI QuickGO annotations already
