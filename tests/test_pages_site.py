@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import csv
 import importlib.util
 import json
+import re
+from itertools import product
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -29,6 +32,8 @@ def test_render_site_produces_valid_dashboard_and_svgs(tmp_path: Path) -> None:
     assert "__BIOLEAN_INLINE_DATA__" not in index_html
     assert "Interactive Architecture &amp; Research Tech Tree" in index_html
     assert "Progress Log &amp; Key Milestones" in index_html
+    assert 'href="crux/"' in index_html
+    assert (tmp_path / "crux/index.html").is_file()
     assert (tmp_path / ".nojekyll").exists()
 
     for svg_path in (
@@ -65,3 +70,41 @@ def test_render_site_produces_valid_dashboard_and_svgs(tmp_path: Path) -> None:
     assert len(set(dates)) == len(dates)
     assert "2026-12-22" in dates
     assert "2026-12-23" in dates
+
+
+def test_crux_page_and_download_agree(tmp_path: Path) -> None:
+    builder = _load_builder()
+    builder.render_crux(tmp_path)
+    html = (tmp_path / "index.html").read_text(encoding="utf-8")
+    for path in re.findall(r'(?:href|src)="([^"#:]*)"', html):
+        if not path.startswith("../"):
+            assert (tmp_path / path).is_file(), path
+    assert 'href="results.tsv"' in html
+    with (tmp_path / "results.tsv").open(encoding="utf-8", newline="") as source:
+        entries = list(csv.DictReader(source, delimiter="\t"))
+    assert len(entries) == 270
+    assert [int(row["id"]) for row in entries if row["plan"] == "both"] == [55]
+    assert html.count('<i class="covered"></i>') == 107
+    assert html.count("<i></i>") == 163
+    assert "39.6%" in html and "108 questions" in html and "14 of 14" in html
+
+    # Check both columns against *one* ranking, including all intermediate sizes.
+    data = json.loads(html.split('id="crux-data" type="application/json">')[1].split("</script>")[0])
+    fixed_order = sorted((e for e in entries if e["fixed_rank"]), key=lambda e: int(e["fixed_rank"]))
+    assert len(data["costs"]) == len(fixed_order) == 104
+    fixed = matching = 0
+    for entry, values in zip(fixed_order, data["costs"], strict=True):
+        fixed += int(entry["fixed_cost"])
+        matching += int(entry["matching_cost"])
+        assert values == [fixed, matching]
+    assert data["costs"][9] == [342, 138]
+
+    # Two sets of assumptions and three choices in each missing cell.
+    options = ("yes", "no", "unknown")
+    scenarios = data["scenarios"]
+    assert set(scenarios) == {"-".join(k) for k in product(("single", "full"), options, options)}
+    assert scenarios["single-unknown-unknown"]["plans"] == [[1], [2]]
+    assert scenarios["full-unknown-unknown"]["plans"] == [[1, 2]]
+    assert scenarios["single-yes-yes"]["answer"] == "conflict"
+    assert scenarios["full-yes-yes"]["answer"] == "no"
+    assert scenarios["full-yes-no"]["answer"] == "yes"

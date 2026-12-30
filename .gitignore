@@ -10,3 +10,4 @@ __pycache__/
 tagged_terms.csv
 .venv/
 .claude/
+/site/crux/

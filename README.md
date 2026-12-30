@@ -8,7 +8,7 @@ BioLean represents biological claims as ontology-grounded `Statement`s (GO, ChEB
 
 **[Which observations would settle a Claude Conjecture?](docs/conjectures.md)** A worked BioLean pilot on peanut leaf expression, shark olfaction and mammalian gene loss. The [evidence follow-up](docs/conjecture-evidence.md) traces the expression data and adds two more conjectures.
 
-**[Project Crux](docs/crux.md)** screens all 270 Genome Gazing entries. It found 108 scoped evidence questions across 107 entries and checks which observations would settle them under explicit assumptions.
+**[Project Crux](https://bioagi-org.github.io/BioLean/crux/)** screens all 270 Genome Gazing entries. It found 108 scoped evidence questions across 107 entries. Try the interactive case study or [read the technical report](docs/crux.md).
 
 ## Coverage Benchmarks
 

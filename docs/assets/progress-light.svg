@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
   <rect width="980" height="420" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
   <text x="24" y="30" font-size="15" font-weight="700" fill="#1f2328">BioLean Formalization Trajectory &amp; Benchmark Standings</text>
-  <text x="24" y="48" font-size="11.5" fill="#57606a">As of 2026-12-24 (02018ad3) · 433 Lean modules · G1 98.3% ✓ · G2 47.6% · G3 5/100 small ≥90% (30 diseases modeled)</text>
+  <text x="24" y="48" font-size="11.5" fill="#57606a">As of 2026-12-30 (68360bd2) · 444 Lean modules · G1 98.3% ✓ · G2 52.8% · G3 5/100 small ≥90% (30 diseases modeled)</text>
   <rect x="20" y="62" width="575" height="340" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
   <text x="36" y="86" font-size="12.5" font-weight="700" fill="#1f2328">Coverage Trajectory Over Time (90% Target Dashed)</text>
   <line x1="64" y1="314.0" x2="575" y2="314.0" stroke="#eaeef2" stroke-width="1"/>
@@ -17,27 +17,29 @@
   <line x1="64" y1="125.0" x2="575" y2="125.0" stroke="#57606a" stroke-width="1.3" stroke-dasharray="5 4"/>
   <text x="69" y="121.0" font-size="9.5" font-weight="600" fill="#57606a">90% goal</text>
   <text x="64.0" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 11</text>
-  <text x="142.6" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 13</text>
-  <text x="260.5" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 16</text>
-  <text x="339.2" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 18</text>
-  <text x="457.1" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 21</text>
-  <text x="575.0" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 24</text>
-  <polyline fill="none" stroke="#0969da" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,167.4 142.6,108.8 181.9,108.2 260.5,108.8 299.8,108.8 339.2,108.2 378.5,106.7 457.1,106.7 496.4,106.7 535.7,107.6 575.0,107.6"/>
+  <text x="117.8" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 13</text>
+  <text x="198.5" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 16</text>
+  <text x="252.3" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 18</text>
+  <text x="332.9" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 21</text>
+  <text x="386.7" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 23</text>
+  <text x="467.4" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 26</text>
+  <text x="575.0" y="330.0" text-anchor="middle" font-size="9.5" fill="#57606a">Dec 30</text>
+  <polyline fill="none" stroke="#0969da" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,167.4 117.8,108.8 144.7,108.2 198.5,108.8 225.4,108.8 252.3,108.2 279.2,106.7 332.9,106.7 359.8,106.7 386.7,107.6 413.6,107.6 467.4,107.6 548.1,107.6 575.0,107.6"/>
   <circle cx="575.0" cy="107.6" r="3.2" fill="#0969da"/>
-  <polyline fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,314.0 142.6,314.0 181.9,314.0 260.5,111.6 299.8,111.6 339.2,111.6 378.5,111.6 457.1,111.6 496.4,111.6 535.7,111.6 575.0,111.6"/>
+  <polyline fill="none" stroke="#1a7f37" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,314.0 117.8,314.0 144.7,314.0 198.5,111.6 225.4,111.6 252.3,111.6 279.2,111.6 332.9,111.6 359.8,111.6 386.7,111.6 413.6,111.6 467.4,111.6 548.1,111.6 575.0,111.6"/>
   <circle cx="575.0" cy="111.6" r="3.2" fill="#1a7f37"/>
-  <polyline fill="none" stroke="#097c87" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,314.0 142.6,314.0 181.9,314.0 260.5,314.0 299.8,286.1 339.2,286.1 378.5,253.9 457.1,118.1 496.4,118.1 535.7,118.1 575.0,118.1"/>
+  <polyline fill="none" stroke="#097c87" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,314.0 117.8,314.0 144.7,314.0 198.5,314.0 225.4,286.1 252.3,286.1 279.2,253.9 332.9,118.1 359.8,118.1 386.7,118.1 413.6,118.1 467.4,118.1 548.1,118.1 575.0,118.1"/>
   <circle cx="575.0" cy="118.1" r="3.2" fill="#097c87"/>
-  <polyline fill="none" stroke="#218bff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,314.0 142.6,314.0 181.9,314.0 260.5,247.8 299.8,245.5 339.2,245.5 378.5,154.2 457.1,133.6 496.4,133.6 535.7,133.6 575.0,124.6"/>
+  <polyline fill="none" stroke="#218bff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,314.0 117.8,314.0 144.7,314.0 198.5,247.8 225.4,245.5 252.3,245.5 279.2,154.2 332.9,133.6 359.8,133.6 386.7,133.6 413.6,124.6 467.4,124.6 548.1,124.6 575.0,124.6"/>
   <circle cx="575.0" cy="124.6" r="3.2" fill="#218bff"/>
-  <polyline fill="none" stroke="#bf3989" stroke-width="2.2" stroke-dasharray="4 2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,314.0 142.6,314.0 181.9,314.0 260.5,314.0 299.8,314.0 339.2,314.0 378.5,314.0 457.1,314.0 496.4,126.0 535.7,126.0 575.0,126.0"/>
+  <polyline fill="none" stroke="#bf3989" stroke-width="2.2" stroke-dasharray="4 2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,314.0 117.8,314.0 144.7,314.0 198.5,314.0 225.4,314.0 252.3,314.0 279.2,314.0 332.9,314.0 359.8,126.0 386.7,126.0 413.6,126.0 467.4,126.0 548.1,126.0 575.0,126.0"/>
   <circle cx="575.0" cy="126.0" r="3.2" fill="#bf3989"/>
-  <polyline fill="none" stroke="#cf222e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,267.4 142.6,241.1 181.9,238.2 260.5,194.5 299.8,194.5 339.2,194.5 378.5,194.5 457.1,194.5 496.4,153.6 535.7,153.6 575.0,153.6"/>
+  <polyline fill="none" stroke="#cf222e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,267.4 117.8,241.1 144.7,238.2 198.5,194.5 225.4,194.5 252.3,194.5 279.2,194.5 332.9,194.5 359.8,153.6 386.7,153.6 413.6,153.6 467.4,153.6 548.1,153.6 575.0,153.6"/>
   <circle cx="575.0" cy="153.6" r="3.2" fill="#cf222e"/>
-  <polyline fill="none" stroke="#9a6700" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,281.9 142.6,223.5 181.9,205.4 260.5,194.5 299.8,194.5 339.2,172.9 378.5,172.9 457.1,172.9 496.4,168.7 535.7,168.7 575.0,168.7"/>
-  <circle cx="575.0" cy="168.7" r="3.2" fill="#9a6700"/>
-  <polyline fill="none" stroke="#8250df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 103.3,273.3 142.6,247.2 181.9,232.1 260.5,218.9 299.8,217.8 339.2,217.4 378.5,217.0 457.1,217.0 496.4,217.0 535.7,214.0 575.0,214.0"/>
-  <circle cx="575.0" cy="214.0" r="3.2" fill="#8250df"/>
+  <polyline fill="none" stroke="#9a6700" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,281.9 117.8,223.5 144.7,205.4 198.5,194.5 225.4,194.5 252.3,172.9 279.2,172.9 332.9,172.9 359.8,168.7 386.7,168.7 413.6,168.7 467.4,165.5 548.1,165.5 575.0,165.5"/>
+  <circle cx="575.0" cy="165.5" r="3.2" fill="#9a6700"/>
+  <polyline fill="none" stroke="#8250df" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="64.0,314.0 90.9,273.3 117.8,247.2 144.7,232.1 198.5,218.9 225.4,217.8 252.3,217.4 279.2,217.0 332.9,217.0 359.8,217.0 386.7,214.0 413.6,214.0 467.4,204.2 548.1,204.2 575.0,203.1"/>
+  <circle cx="575.0" cy="203.1" r="3.2" fill="#8250df"/>
   <rect x="36" y="341" width="10" height="3" rx="1.5" fill="#0969da"/>
   <text x="50" y="346" font-size="10" fill="#1f2328">G1 A-Level <tspan fill="#57606a">98.3%</tspan></text>
   <rect x="174" y="341" width="10" height="3" rx="1.5" fill="#1a7f37"/>
@@ -51,9 +53,9 @@
   <rect x="174" y="359" width="10" height="3" rx="1.5" fill="#cf222e"/>
   <text x="188" y="364" font-size="10" fill="#1f2328">Rheumatoid Arth. <tspan fill="#57606a">76.4%</tspan></text>
   <rect x="312" y="359" width="10" height="3" rx="1.5" fill="#9a6700"/>
-  <text x="326" y="364" font-size="10" fill="#1f2328">Parkinson&#x27;s <tspan fill="#57606a">69.2%</tspan></text>
+  <text x="326" y="364" font-size="10" fill="#1f2328">Parkinson&#x27;s <tspan fill="#57606a">70.7%</tspan></text>
   <rect x="450" y="359" width="10" height="3" rx="1.5" fill="#8250df"/>
-  <text x="464" y="364" font-size="10" fill="#1f2328">G2 Immune (min) <tspan fill="#57606a">47.6%</tspan></text>
+  <text x="464" y="364" font-size="10" fill="#1f2328">G2 Immune (min) <tspan fill="#57606a">52.8%</tspan></text>
   <rect x="609" y="62" width="351" height="340" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
   <text x="625" y="86" font-size="12.5" font-weight="700" fill="#1f2328">Current Sub-List &amp; Lead Disease Floors</text>
   <text x="625" y="102" font-size="10" fill="#1f2328">G2 · Immune Genes (1,364)</text>
@@ -107,13 +109,13 @@
   <rect x="625" y="322" width="243.7" height="6" rx="3" fill="#cf222e"/>
   <line x1="912.1" y1="320.5" x2="912.1" y2="329.5" stroke="#57606a" stroke-width="1.2"/>
   <text x="625" y="342" font-size="10" fill="#1f2328">G3 · Parkinson's / Alzheimer's</text>
-  <text x="944" y="342" text-anchor="end" font-size="10" font-weight="600" fill="#57606a">69.2%</text>
+  <text x="944" y="342" text-anchor="end" font-size="10" font-weight="600" fill="#57606a">70.7%</text>
   <rect x="625" y="346" width="319" height="6" rx="3" fill="#eaeef2"/>
-  <rect x="625" y="346" width="220.7" height="6" rx="3" fill="#9a6700"/>
+  <rect x="625" y="346" width="225.5" height="6" rx="3" fill="#9a6700"/>
   <line x1="912.1" y1="344.5" x2="912.1" y2="353.5" stroke="#57606a" stroke-width="1.2"/>
   <text x="625" y="366" font-size="10" fill="#1f2328">G2 · GO Processes / CL Cells</text>
-  <text x="944" y="366" text-anchor="end" font-size="10" font-weight="600" fill="#57606a">47.6%</text>
+  <text x="944" y="366" text-anchor="end" font-size="10" font-weight="600" fill="#57606a">52.8%</text>
   <rect x="625" y="370" width="319" height="6" rx="3" fill="#eaeef2"/>
-  <rect x="625" y="370" width="151.8" height="6" rx="3" fill="#8250df"/>
+  <rect x="625" y="370" width="168.4" height="6" rx="3" fill="#8250df"/>
   <line x1="912.1" y1="368.5" x2="912.1" y2="377.5" stroke="#57606a" stroke-width="1.2"/>
 </svg>
