@@ -61,7 +61,7 @@
         <div class="lead">
           <h1 id="title">Project Crux</h1>
           <p class="question">Which observations would settle a biological conjecture?</p>
-          <p>Given a biological question and competing explanations, Crux rules out any explanation that contradicts existing data, then uses BioLean in Lean 4 to prove which small set of new observations would decide the answer.</p>
+          <p>Crux rules out explanations that contradict the data. It uses BioLean, built in Lean 4, to prove which observations can settle the question at minimum cost.</p>
           <div class="actions">
             <a class="button primary" href="#case">Try the case study <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
             <a class="button" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md">Read the report <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
@@ -81,8 +81,8 @@
       </div>
       <div class="columns">
         <div class="summary">
-          <p>We ran Crux across all <strong>$total entries</strong> in Anthropic’s <a href="https://conjectures.claude.com/genome-gazing">Genome Gazing</a> catalogue—a collection of AI-proposed biological hypotheses. Across <strong>$covered entries</strong>, Crux extracted <strong>$questions questions</strong> about the reported evidence and worked out how much data must be checked to settle each one. The broader biological conjectures themselves remain open.</p>
-          <p>Of those $questions questions, $rates ask whether one reported proportion is genuinely higher than another, and $groups ask whether a reported difference reflects the biology rather than two samples having come from different groups. Entry 55 has one of each.</p>
+          <p>We screened all <strong>$total entries</strong> in Anthropic’s <a href="https://conjectures.claude.com/genome-gazing">Genome Gazing</a> catalogue. For <strong>$covered entries</strong>, Crux found a way to check <strong>$questions questions</strong> about the supporting evidence. All $total headline claims remain open in Crux.</p>
+          <p>Of those questions, $rates ask whether one proportion exceeds another in the reported data. The other $groups ask whether a pattern holds within each of two groups. <a href="#case">Entry 55</a> has one of each.</p>
           <a class="resource" href="results.tsv" download="crux-results.tsv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download results <span>(TSV)</span></a>
         </div>
         <figure class="coverage">
@@ -95,7 +95,7 @@
         <summary>What did we verify?</summary>
         <div class="columns">
           <p><strong>Arithmetic.</strong> For the selected rate comparisons that printed a <i>p</i>-value alongside their counts, we recomputed it with Fisher’s exact test and verified the rounding in Lean 4. All $matches of $checks matched the published figures. That checks the maths, though not whether the underlying data were labelled correctly.</p>
-          <p><strong>Limits of automation.</strong> An LLM helped match counts in the text to the biological events they refer to. When we tested our parser on five earlier hand-built examples, it spotted a quantitative claim in every one, but could not reconstruct the full biological question without human judgement. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
+          <p><strong>Limits of automation.</strong> A language model helped match counts to biological events. On five earlier examples the parser found a quantity in each, but recovered none of the five complete questions unaided. The proposed checks still need independent scientific review. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
         </div>
       </details>
     </section>
@@ -129,17 +129,17 @@
               <path class="tick" d="M130 38 139 47 155 29"/>
             </svg>
             <h3>Prove the plan in Lean 4</h3>
-            <p>BioLean represents each question formally in Lean 4 as an unsettled claim. Lean then verifies two things: that the chosen observations guarantee a verdict under the model’s assumptions, and that no cheaper plan in the search space can.</p>
+            <p>BioLean records each question as an open claim. Formal verification checks that the observations guarantee an answer under the model’s assumptions and that no cheaper plan in the search space can do so.</p>
           </li>
         </ol>
         <details>
           <summary>Read the formal guarantee</summary>
           <div class="columns">
             <div>
-              <p>Let <i>H</i> be the nonempty set of surviving hypotheses, <i>g</i> the yes-or-no question, and <i>T</i> the selected observations. Any two hypotheses in <i>H</i> that give opposite answers to <i>g</i> must predict different outcomes on at least one observation in <i>T</i>:</p>
+              <p>Let <i>H</i> be the nonempty set of surviving hypotheses, <i>g</i> the yes-or-no question, and <i>T</i> the selected observations. Any two hypotheses in <i>H</i> that give opposite answers to <i>g</i> must predict different outcomes on at least one observation in <i>T</i>.</p>
               <p class="formula" aria-hidden="true">∀ h₁, h₂ ∈ H, &nbsp; g(h₁) ≠ g(h₂) &nbsp;⇒&nbsp; ∃ t ∈ T, &nbsp; h₁(t) ≠ h₂(t)</p>
             </div>
-            <p>In Lean 4, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L140">separates_sound</a> proves that any such set <i>T</i> forces a unique answer to <i>g</i>, and <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L175">mem_cheapest</a> proves that the chosen set has minimum cost. When identical observations remain compatible with both “yes” and “no” answers to a broader conjecture, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/CruxPremise.lean#L114">unlinked</a> proves that no subset of those observations can settle it.</p>
+            <p>The Lean theorem <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L140">separates_sound</a> proves that all hypotheses still consistent with the outcomes agree on the answer. If none fit, the model is in conflict. <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/Conjectures.lean#L175">mem_cheapest</a> checks minimum cost. If identical observations allow opposite answers to a broader conjecture, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Proto/CruxPremise.lean#L114">unlinked</a> shows why no subset of those observations can settle it.</p>
           </div>
         </details>
       </div>
@@ -152,10 +152,10 @@
       </div>
       <div class="columns example">
         <div>
-          <p>Conjecture 55 proposes that spotted gar cells switch between two genes by inverting a stretch of DNA. The evidence counts this rearrangement in 75 of 104 blood reads, compared with 4 of 81 muscle reads. The catch is that the muscle sample came from one group of fish (<strong>Group A</strong>) and the blood sample from another (<strong>Group B</strong>), so the difference could reflect the tissue—or simply the fish.</p>
-          <p class="ask">Does the rearrangement appear in more than half the reads in blood, but not muscle, in both groups?</p>
-          <p>There are four combinations of tissue and fish group, and each can be “yes” (more than half rearranged) or “no”. If only one factor explains the pattern, two hypotheses fit the existing data: the rearrangement follows either the <strong>tissue</strong> (blood) or the <strong>fish</strong> (Group B).</p>
-          <p>If both factors can interact—for instance, occurring only in blood from Group B—four of the 16 possible yes/no patterns fit. Fill in hypothetical results for the two missing samples to see which hypotheses survive and what still needs to be measured.</p>
+          <p>Conjecture 55 asks whether gar cells can switch between two genes by flipping a stretch of DNA. The report counts several kinds of rearrangement at that site across multiple gar species. It found rearrangements in 4 of 81 muscle reads from three fish (<strong>Group A</strong>) and 75 of 104 blood reads from three others (<strong>Group B</strong>).</p>
+          <p class="ask">In both groups, do rearranged reads form a majority in blood alone?</p>
+          <p>Each of the four cells in the table can be yes or no. If only one factor matters, two hypotheses fit. The majority follows either the <strong>tissue</strong> (blood) or the <strong>fish group</strong> (B).</p>
+          <p>Allow the factors to interact and four of the 16 possible patterns fit. A majority might require both blood and Group B, or either alone might suffice. Try the missing observations. Even a yes leaves the proposed gene switch open.</p>
           <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Examples/CruxCross.lean">Inspect the Lean example <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <form id="study" hidden>
@@ -201,8 +201,9 @@
       <div class="block wrap columns">
         <div>
           <h2 id="next-title">How few checks suffice?</h2>
-          <p>Suppose a report counts an event in 10 of 16 reads in one group and 0 of 21 in another (as in entry 52). To be sure which rate is higher without knowing the results in advance, you must re-check all 37 reads—a <strong>fixed plan</strong>. But if you can inspect specific reported reads and those calls hold up, confirming just 18 of them proves the first rate is higher, even if every unchecked read goes the other way.</p>
-          <p>The slider compares both minimums across all $rates rate comparisons, always using the <strong>same questions</strong> on both bars. Next, we will test whether these savings hold up in practice by asking independent reviewers to recount a sample blindly—measuring agreement, time spent tracking down raw data, and cases Crux missed.</p>
+          <p><a href="https://conjectures.claude.com/genome-gazing/52">Entry 52</a> reports a missing segment in 10 of 16 reads in A and 0 of 21 in B. A <strong>fixed plan</strong> that must decide whether A’s rate is higher for every possible outcome needs all 37 checks.</p>
+          <p>If the original labels are available, <a href="https://github.com/BioAGI-org/BioLean/blob/main/BioLean/Tests/Crux.lean#L59">18 specific confirmations suffice</a>. Suppose 10 reads in A lack the segment and 8 in B contain it. Even if all 13 unchecked reads in B lack the segment, 10/16 still exceeds 13/21.</p>
+          <p>Crux picks the cheapest fixed plans first. Both bars cover the <strong>same questions</strong>. Our next test is a blind recount to measure agreement, missed cases and time spent retrieving evidence.</p>
           <a class="resource" href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#reproduce-the-run">Reproduce the run <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <div class="audit">
@@ -216,10 +217,10 @@
               <dt>Fixed plan</dt><dd><strong id="fixed">$fixed</strong> checks</dd>
             </div>
             <div class="conditional" style="--cost: $ratio">
-              <dt>If sampled calls hold</dt><dd><strong id="matching">$matching</strong> checks</dd>
+              <dt>If labels match</dt><dd><strong id="matching">$matching</strong> checks</dd>
             </div>
           </dl>
-          <p>One check means re-verifying a single data point (such as one sequencing read). These totals assume every check costs the same and nothing is reused across questions; real-world time savings are not yet tested.</p>
+          <p>One check verifies one label, such as whether a read contains a segment. The model assumes equal costs and no reuse across questions. Actual time savings are unknown.</p>
         </div>
       </div>
     </section>

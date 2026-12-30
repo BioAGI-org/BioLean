@@ -3,8 +3,8 @@ const {scenarios, costs} = JSON.parse(document.getElementById("crux-data").textC
 const study = document.getElementById("study");
 const labels = {open: "Undecided", yes: "Yes", no: "No", conflict: "No rule fits"};
 const explanations = {
-  yes: "Only the tissue hypothesis fits: in both groups of fish, the rearrangement is a majority in blood and not in muscle.",
-  no: "The blood-only hypothesis is ruled out—at least one group fails to match the pattern.",
+  yes: "Only the tissue hypothesis fits. In both groups, rearranged reads form a majority in blood alone.",
+  no: "At least one group fails to show a majority in blood alone.",
   conflict: "Neither single-factor hypothesis fits these results. Switch to “Allow interactions” to see which patterns remain possible.",
 };
 
@@ -15,8 +15,8 @@ function describe({answer, plans}) {
     return "Both missing samples are needed to guarantee an answer, though a single unexpected result could rule out the blood-only pattern early.";
   }
   return plans[0][0] === 1
-    ? "Still undecided: measure blood in Group A to settle it."
-    : "Still undecided: measure muscle in Group B to settle it.";
+    ? "The answer depends on whether blood in Group A shows a majority."
+    : "The answer depends on whether muscle in Group B shows a majority.";
 }
 
 function updateExample() {
