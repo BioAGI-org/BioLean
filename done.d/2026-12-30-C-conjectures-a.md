@@ -1,0 +1,1 @@
+- 2026-12-30 pull request 746 (C-conjectures-a, Astra): Located three peanut leaf RNA runs and a reciprocal hybrid study, rechecked five mouse genes and extended the pilot to five open statements. See `docs/conjecture-evidence.md`.

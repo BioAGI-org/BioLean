@@ -62,9 +62,9 @@ Each goal needs a measure that a script can compute. The measures below are prop
 | G3 | Model 10 diseases on the scale of Parkinson's to 90 percent coverage, and 100 smaller diseases | per disease, the lowest share of four outside checklists (symptoms, genes, treatments, steps) joined to the model by links with 2 sound quotes each (1 for small diseases); G3 counts diseases at 90 or more | 0 of 10 large, 5 of 100 small (cystinosis, G3.15z-c; atypical HUS, G3.12k; sickle cell, G3.12n; cystic fibrosis, G3.12r-s; malaria, G3.32-n). Per-disease figures (lowest share, each checklist, which sets the floor) are generated into `docs/g3-figures.md` by `g3.py --write-figures` (C27); their history to C27 is in `docs/g3-history.md` |
 
 ## In progress
-- **C-conjectures-a** (Astra, `t3/conjectures-evidence`, 2026-12-29). Trace the 98-locus peanut panel and reciprocal counts,
-  audit the lineage evidence for 273 and extend the pilot using public study metadata and published counts.
 ## Ready
+- **C-conjectures-b** (from PR 746). Recover the versioned 98-locus table and verify what remains of IBONE's matching
+  peanut F1s. Check the 13-lineage table if released. See `docs/conjecture-evidence.md` before any new analysis.
 - **G2.17e batch 10 follow-up-a: search the corrected iNKT pins** (small; from G2.17e batch 10 follow-up). Stage
   III's IL-17 production pin (`CL:0002041`, `GO:0032620`, the papers' stage 2 NKT17 cells) has never been searched;
   run it seeds-only as batch 10 (cells do not move: stage III already counts). Stage IV (`CL:0002042`, CD44-positive,
