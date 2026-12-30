@@ -9,7 +9,7 @@ PMC (seeded with the papers the repository already holds for the cell) for a quo
 one of its CL markers or one of its CL functions; each quote is in its paper word for word, and Opus rechecked every
 quote Haiku passed. A quote both pass gives that CL statement with the paper as evidence: ECO:0000304, author statement supported by traceable reference used in manual assertion.
 When the quote is about mouse cells the subject is the cell in a mouse context and the item sets `taxon := mouse`.
-586 statements on 247 cells. No person has checked these marks. -/
+584 statements on 247 cells. No person has checked these marks. -/
 
 namespace BioLean.Immune.CL
 open BioLean
@@ -367,8 +367,6 @@ def quoted_CL_0000451 : List Statement × List Statement × List Statement :=
      quote 41971684 2026 "These proteins, whether intracellular or secreted, are processed in a manner akin to that of endogenous proteins.24 The proteasome breaks down cytosolic proteins into peptides, which are then attached to MHC-I molecules and displayed on the DC surface.13 To activate CD4+ T cells, peptides from extracellular or endocytosed proteins can be loaded onto MHC-II concurrently.25 Importantly, DCs can prime CD4⁺ Th1 cells with MHC-II and activate CD8⁺ T cells by “cross-presenting” vaccine-encoded antigens via MHC-I. IFN-γ, IL-2, and other cytokines secreted by CD4⁺ cells stimulate B cell antibody production, increase CTL cytotoxicity, and foster memory development.26,27 In the end, CD4⁺ helper cells increase and maintain the immune response, whereas activated CD8⁺ CTLs travel to tumors and directly kill cells exhibiting the neoantigen (Figure 1).27" "not stated"],
    qCapableOfProcess CL_0000451 GO_0002750
     [quote 16556257 2006 "In this review we discuss the evidence that dendritic cells macropinocytose exogenous solute and subsequently present antigenic peptides derived from internalized material to T cells." "not stated"],
-   qCapableOfProcess CL_0000451 GO_0002751
-    [quote 42211058 2026 "For instance, DCs can recognize specific ligands on the surface of OBs and internalize them via receptor-mediated endocytosis, thereby facilitating efficient antigen presentation." "not stated"],
    qCapableOfProcess CL_0000451 GO_0002754
     [quote 19703986 2009 "Dendritic cells (DCs) sense viral infections through a subset of nucleic acid–recognizing Toll-like receptors (TLRs) expressed in endosomal compartments (Akira et al., 2006)." "not stated",
      quote 42106368 2026 "Biologically, CpG motifs must engage TLR9 located strictly within the endosomes of dendritic cells (DCs) to trigger a MyD88-dependent pathway20." "not stated"]])
@@ -1303,8 +1301,7 @@ def quoted_CL_0000893 : List Statement × List Statement × List Statement :=
    [qExpressesGene CL_0000893 HGNC_9832
     [quote 28344082 2017 "ZNF609 was also shown to be required for Rag1 and Rag2 expression in developing thymocytes (Reed et al., 2013)." "not stated"]],
    [qParticipatesInProcess CL_0000893 GO_0002463
-    [quote 27092138 2016 "It is widely accepted that the tolerance to skin graft in adult life relies on central tolerance mechanisms that lead to the clonal deletion of donor-reactive thymocytes from the T cell repertoire, which arises from the contact and interaction between recipient thymocytes and thymic antigen-presenting cells (APCs), derived from recipient and donor precursor cells (4)." "not stated",
-     quote 41127478 2025 "This allows newly developing thymocytes to undergo negative selection if they are reactive to donor or recipient antigens, presented respectively by donor dendritic cells and recipient medullary thymic epithelium (Figure 1)." "human"],
+    [quote 41127478 2025 "This allows newly developing thymocytes to undergo negative selection if they are reactive to donor or recipient antigens, presented respectively by donor dendritic cells and recipient medullary thymic epithelium (Figure 1)." "human"],
    qParticipatesInProcess CL_0000893 GO_0033080
     [quote 8409424 1993 "TNF-alpha can enhance the proliferation of human thymocytes stimulated by the comitogen Con A." "human",
      quote 17599070 2007 "PDK1 is also essential for Notch-mediated trophic and proliferative responses in thymocytes." "not stated",
@@ -2264,9 +2261,7 @@ def quoted_CL_0002457 : List Statement × List Statement × List Statement :=
      quote 31801072 2019 "Skin DCs are a heterogeneous group of major histocompatibility complex class II (MHC class IIhi) cells that include epidermal CD103−CD207+ Langerhans cells (LCs), CD103+CD207+ double-positive dermal DCs (DP-DCs), which are part of the type 1 conventional DCs (cDC1), and CD103−CD207− double-negative dermal DCs (DN-DCs), which encompass the type 2 conventional DCs (cDC2) (Merad et al., 2008; Mildner and Jung, 2014; Murphy, 2013)." "mouse" (some Taxa.mouse),
      quote 32193426 2020 "A flow cytometric analysis identified CD45+ CD207+ MHC class II+ epidermal LCs and CD45+ MHC class II+ CD11c+ dermal DCs in the epidermis and dermis, respectively (Fig. 4a,b)." "mouse" (some Taxa.mouse),
      quote 33542915 2021 "Double IF staining of skin sections and epidermal sheets of adult mice confirmed RTN1A co-expression in MHCII+CD207+ LCs but not in dendritic epidermal T cells (DETCs) (Figure 1D)." "mouse" (some Taxa.mouse)]],
-   [qCapableOfProcess CL_0002457 GO_0002493
-    [quote 38173286 2024 "In allergic contact dermatitis (ACD), permissive ACD lipids can directly load onto CD1a expressed by epidermal Langerhans cells, dermal dendritic cells or other cells." "not stated"],
-   qCapableOfProcess CL_0002457 GO_0019882
+   [qCapableOfProcess CL_0002457 GO_0019882
     [quote 36203560 2022 "We and others have shown that LCs are capable of priming CD4 T cell responses and can also activate CD8 T cells via antigen cross-presentation, the latter more effectively than CD14+ and CD11c+ dermal dendritic cells (DCs) (5–8)." "human"],
    qMouseCapableOfProcess CL_0002457 GO_0019882
     [quote 18566408 2008 "However, when expression of cognate MHC class II was restricted to LCs and m-LCs, they were also capable of processing and presenting protein Ag to drive naive CD4 T cell proliferation in vivo." "mouse" (some Taxa.mouse)],

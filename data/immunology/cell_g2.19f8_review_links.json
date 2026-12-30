@@ -84,10 +84,11 @@
     "tolerance induction in nasopharyngeal-associated lymphoid tissue",
     "lipid antigen assembly with MHC class Ib protein complex",
     "lipid antigen transport",
-    "antigen processing and presentation following pinocytosis"
+    "antigen processing and presentation following pinocytosis",
+    "antigen processing and presentation following receptor mediated endocytosis"
    ],
    "need": 1,
-   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What tolerance induction in Peyer's patch is: Tolerance induction taking place in the Peyer's patches. What tolerance induction in nasopharyngeal-associated lymphoid tissue is: Tolerance induction taking place in the nasopharyngeal-associated lymphoid tissue (NALT). What lipid antigen assembly with MHC class Ib protein complex is: The binding of a lipid antigen to the antigen binding groove of an MHC class Ib protein complex. Class Ib here refers to non-classical class I molecules, such as those of the CD1 gene family. What lipid antigen transport is: The directed movement of a lipid antigen into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. What antigen processing and presentation following pinocytosis is: Antigen processing and presentation which is initiated by uptake of antigen via pinocytosis.",
+   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What tolerance induction in Peyer's patch is: Tolerance induction taking place in the Peyer's patches. What tolerance induction in nasopharyngeal-associated lymphoid tissue is: Tolerance induction taking place in the nasopharyngeal-associated lymphoid tissue (NALT). What lipid antigen assembly with MHC class Ib protein complex is: The binding of a lipid antigen to the antigen binding groove of an MHC class Ib protein complex. Class Ib here refers to non-classical class I molecules, such as those of the CD1 gene family. What lipid antigen transport is: The directed movement of a lipid antigen into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. What antigen processing and presentation following pinocytosis is: Antigen processing and presentation which is initiated by uptake of antigen via pinocytosis. What antigen processing and presentation following receptor mediated endocytosis is: Antigen processing and presentation which is initiated by uptake of antigen receptor-mediated endocytosis.",
    "seed_pmids": [],
    "cell": "CL:0000451",
    "objects": {
@@ -110,6 +111,10 @@
     "antigen processing and presentation following pinocytosis": {
      "rel": "RO:0002215",
      "curie": "GO:0002746"
+    },
+    "antigen processing and presentation following receptor mediated endocytosis": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002751"
     }
    }
   },
@@ -220,6 +225,40 @@
     "somatic diversification of immune receptors via alternate splicing": {
      "rel": "RO:0002215",
      "curie": "GO:0002563"
+    }
+   }
+  },
+  {
+   "id": "CL_0000451-function6",
+   "kind": "cell",
+   "agent": "dendritic cell",
+   "effect": "function",
+   "targets": [
+    "antigen processing and presentation following receptor mediated endocytosis"
+   ],
+   "need": 1,
+   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What antigen processing and presentation following receptor mediated endocytosis is: Antigen processing and presentation which is initiated by uptake of antigen receptor-mediated endocytosis.",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "42211058": [
+     "For instance, DCs can recognize specific ligands on the surface of OBs and internalize them via receptor-mediated endocytosis, thereby facilitating efficient antigen presentation."
+    ],
+    "41971684": [
+     "These proteins, whether intracellular or secreted, are processed in a manner akin to that of endogenous proteins.24 The proteasome breaks down cytosolic proteins into peptides, which are then attached to MHC-I molecules and displayed on the DC surface.13 To activate CD4+ T cells, peptides from extracellular or endocytosed proteins can be loaded onto MHC-II concurrently.25 Importantly, DCs can prime CD4⁺ Th1 cells with MHC-II and activate CD8⁺ T cells by “cross-presenting” vaccine-encoded antigens via MHC-I. IFN-γ, IL-2, and other cytokines secreted by CD4⁺ cells stimulate B cell antibody production, increase CTL cytotoxicity, and foster memory development.26,27 In the end, CD4⁺ helper cells increase and maintain the immune response, whereas activated CD8⁺ CTLs travel to tumors and directly kill cells exhibiting the neoantigen (Figure 1).27"
+    ],
+    "40855068": [
+     "Dendritic cells and macrophages can cross-present extracellular antigens on MHC class I molecules through both proteasome-dependent and proteasome-independent pathways [75–78].",
+     "For dendritic cells (DC), the immunoproteasome not only facilitates antigen processing but also broadly regulates gene expression, signaling pathways, and maturation."
+    ],
+    "40289962": [
+     "Within the MALT, distinct populations of dendritic cells (DCs) engage with dietary antigens and influence the outcome of the subsequent adaptive response, determining whether immunity or tolerance is induced."
+    ]
+   },
+   "cell": "CL:0000451",
+   "objects": {
+    "antigen processing and presentation following receptor mediated endocytosis": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002751"
     }
    }
   },

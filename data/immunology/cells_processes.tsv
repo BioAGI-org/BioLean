@@ -255,7 +255,7 @@ GO:0002454	CL:0000236	quote	participates_in	unstated	34434197|38094089
 GO:0002456	CL:0000084	cl	capable_of	unstated	
 GO:0002456	CL:0000084	logdef	capable_of	human	8180467|22767497|22795646|23086448|28011864
 GO:0002462	CL:0000815	quote	capable_of	mouse	15905542
-GO:0002463	CL:0000893	quote	participates_in	unstated	27092138|41127478
+GO:0002463	CL:0000893	quote	participates_in	human	41127478
 GO:0002464	CL:0000815	quote	capable_of	unstated	42392079
 GO:0002465	CL:1000699	quote	capable_of	unstated	38433836
 GO:0002466	CL:0000815	quote	capable_of	unstated	20636820|30804926|41461613|41607801
@@ -266,7 +266,6 @@ GO:0002470	CL:0000784	logdef	capable_of	human	18258799|20530286
 GO:0002471	CL:0000576	quote	capable_of	unstated	9169765|25205002|28832681|30581439|35615351|36719372
 GO:0002472	CL:0000235	quote	capable_of	unstated	12078484|39824178|41055954|41080604
 GO:0002474	CL:0000998	cl	capable_of	unstated	18082389
-GO:0002493	CL:0002457	quote	capable_of	unstated	38173286
 GO:0002495	CL:0000041	cl	capable_of	unstated	
 GO:0002495	CL:0000451	gocam	capable_of	human	22560444
 GO:0002495	CL:0000451	mouse_go	capable_of	mouse	22560444
@@ -345,7 +344,6 @@ GO:0002729	CL:0000923	mouse_go	capable_of	mouse	16439675
 GO:0002745	CL:0000236	quote	capable_of	mouse	9815254
 GO:0002745	CL:0000236	quote	capable_of	unstated	43176068
 GO:0002750	CL:0000451	quote	capable_of	unstated	16556257
-GO:0002751	CL:0000451	quote	capable_of	unstated	42211058
 GO:0002752	CL:0000235	go	capable_of	human	19358895
 GO:0002752	CL:0000451	go	capable_of	human	19358895
 GO:0002754	CL:0000451	quote	capable_of	unstated	19703986|42106368

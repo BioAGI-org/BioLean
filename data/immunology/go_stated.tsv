@@ -235,7 +235,7 @@ processes	GO:0002489	antigen processing and presentation of endogenous peptide a
 processes	GO:0002490	antigen processing and presentation of endogenous peptide antigen via MHC class Ib via ER pathway, TAP-independent	0	0	
 processes	GO:0002491	antigen processing and presentation of endogenous peptide antigen via MHC class II	2	1	
 processes	GO:0002492	peptide antigen assembly with MHC class Ib protein complex	0	0	
-processes	GO:0002493	lipid antigen assembly with MHC class Ib protein complex	0	0	cells:quote
+processes	GO:0002493	lipid antigen assembly with MHC class Ib protein complex	0	0	
 processes	GO:0002494	lipid antigen transport	0	0	
 processes	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1	1	cells:gocam
 processes	GO:0002496	proteolysis associated with antigen processing and presentation	0	0	cells:quote
@@ -296,7 +296,7 @@ processes	GO:0002746	antigen processing and presentation following pinocytosis	0
 processes	GO:0002747	antigen processing and presentation following phagocytosis	1	1	
 processes	GO:0002748	antigen processing and presentation initiated by pattern recognition receptor mediated uptake of antigen	0	0	
 processes	GO:0002750	antigen processing and presentation following macropinocytosis	0	0	cells:quote
-processes	GO:0002751	antigen processing and presentation following receptor mediated endocytosis	0	0	cells:quote
+processes	GO:0002751	antigen processing and presentation following receptor mediated endocytosis	0	0	
 processes	GO:0002752	cell surface pattern recognition receptor signaling pathway	14	6	cells:go
 processes	GO:0002753	cytoplasmic pattern recognition receptor signaling pathway	18	23	gocam:gocam reactome:pathway
 processes	GO:0002754	endosomal pattern recognition receptor signaling pathway	0	0	cells:quote
