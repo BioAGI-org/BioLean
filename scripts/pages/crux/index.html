@@ -94,7 +94,7 @@
       <details>
         <summary>What did we verify?</summary>
         <div class="columns">
-          <p><strong>Arithmetic.</strong> Where an entry printed a <i>p</i>-value alongside its counts, we recomputed it with Fisher’s exact test and verified the rounding in Lean 4. All $matches of $checks matched the published figures. That checks the maths, though not whether the underlying data were labelled correctly.</p>
+          <p><strong>Arithmetic.</strong> For the selected rate comparisons that printed a <i>p</i>-value alongside their counts, we recomputed it with Fisher’s exact test and verified the rounding in Lean 4. All $matches of $checks matched the published figures. That checks the maths, though not whether the underlying data were labelled correctly.</p>
           <p><strong>Limits of automation.</strong> An LLM helped match counts in the text to the biological events they refer to. When we tested our parser on five earlier hand-built examples, it spotted a quantitative claim in every one, but could not reconstruct the full biological question without human judgement. <a href="https://github.com/BioAGI-org/BioLean/blob/main/docs/crux.md#how-far-did-the-automation-get">See the breakdown</a>.</p>
         </div>
       </details>
