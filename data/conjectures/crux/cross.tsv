@@ -1,0 +1,10 @@
+id	decision	event	low	high	strata	observations	row_pin
+2	possible						8e9c3708400922088278
+55	compare	rearrangement	muscle	blood	fish groups	4/81 and 75/104 rearranged reads	a234471de61814b1f395
+57	partial						262dd8042a63faef4cdc
+70	compare	C at a candidate position	RNA	DNA	cell groups	99.7% U in RNA precludes a C majority, 96.1% C in DNA	3c8f0b0d5efa5dd04eaf
+94	compare	continuation past the break	DNA	spine RNA	individuals	0/42 and 90/98 continuing fragments	34b8501cc184dcbed87d
+97	compare	reported edited form at the pooled sites	DNA	RNA	strains	about 0.1% and 95–99% of reads	0639eeabc947bafafe73
+142	possible						dea43238aa769f66bbb1
+164	partial						8fca38ba8ee412294e0c
+187	units						c949e8d65f93207246e0
