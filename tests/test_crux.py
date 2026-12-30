@@ -3,6 +3,7 @@
 import csv
 import sys
 from collections import Counter
+from decimal import localcontext
 from fractions import Fraction
 from itertools import combinations, product
 
@@ -11,7 +12,7 @@ import pytest
 from scripts.conjectures import crux as c
 from scripts.conjectures.crux_cross import Result, solve
 from scripts.conjectures.crux_premise import FORMS, assess
-from scripts.conjectures.crux_stats import recount
+from scripts.conjectures.crux_stats import extract, recount
 
 
 def all_calls(n):
@@ -167,6 +168,20 @@ def test_portfolio_and_separate_fisher_recount():
     tests = recount(c.Pair(2, 2, 0, 2), row)
     assert [t.exact for t in tests] == [Fraction(1, 3), Fraction(1, 6), Fraction(1, 6)]
     assert [t.agrees for t in tests] == [True, True, False]
+
+
+@pytest.mark.parametrize("precision", [2, 28, 50])
+def test_recount_preserves_printed_digits_regardless_of_decimal_context(precision):
+    text = ("*P* = 0.666666666666666666666666666667 × 10⁻¹, "
+            "*P* = 0.666666666666666666666666666666 × 10⁻¹, *P* = 0.06667, *P* = 0.066670")
+    row = dict(zip(("p_values", "p_sides", "fisher_mention"), extract(text, text), strict=True))
+    with localcontext() as context:
+        context.prec = precision
+        tests = recount(c.Pair(2, 2, 0, 4), row)
+    assert all(t.exact == Fraction(1, 15) for t in tests)
+    assert [t.scale for t in tests] == [10**31, 10**31, 10**5, 10**6]
+    assert all(Fraction(t.coefficient, t.scale) == Fraction(t.display) for t in tests)
+    assert [t.agrees for t in tests] == [True, False, True, False]
 
 
 def write_tsv(path, records):

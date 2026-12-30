@@ -72,9 +72,15 @@ def recount(pair: "Pair", row: dict) -> list[Recount]:
             tail = "two-sided"
             num = sum(w for w in weights.values() if w <= weights[a])
         decimal = Decimal(value)
-        if not 0 <= decimal <= 1:
+        if not decimal.is_finite() or not 0 <= decimal <= 1:
             raise ValueError("Invalid p-value")
-        scale = 10 ** -decimal.as_tuple().exponent
+        # Decimal construction preserves the printed digits, but arithmetic
+        # on it could round them to the active context before the comparison.
+        parts = decimal.as_tuple()
+        coefficient = 0
+        for digit in parts.digits:
+            coefficient = 10 * coefficient + digit
+        scale = 10 ** max(0, -parts.exponent)
         results.append(Recount(value, side, row["fisher_mention"], tail,
-                               int(decimal * scale), scale, Fraction(num, denominator)))
+                               coefficient, scale, Fraction(num, denominator)))
     return results
