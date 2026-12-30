@@ -186,25 +186,6 @@
    }
   },
   {
-   "id": "CL_0000893-function5",
-   "kind": "cell",
-   "agent": "thymocyte",
-   "effect": "function",
-   "targets": [
-    "central tolerance induction to nonself antigen (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
-   ],
-   "need": 1,
-   "meaning": "An immature T cell located in the thymus. Also called: thymic lymphocyte. What central tolerance induction to nonself antigen is: Tolerance induction to nonself antigens in the central lymphoid organs.",
-   "seed_pmids": [],
-   "cell": "CL:0000893",
-   "objects": {
-    "central tolerance induction to nonself antigen (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
-     "rel": "RO:0000056",
-     "curie": "GO:0002463"
-    }
-   }
-  },
-  {
    "id": "CL_0000786-function2",
    "kind": "cell",
    "agent": "plasma cell",
@@ -220,6 +201,88 @@
     "immunoglobulin-mediated neutralization": {
      "rel": "RO:0002215",
      "curie": "GO:0097282"
+    }
+   }
+  },
+  {
+   "id": "CL_0000236-function10",
+   "kind": "cell",
+   "agent": "B cell",
+   "effect": "function",
+   "targets": [
+    "somatic diversification of immune receptors via alternate splicing"
+   ],
+   "need": 1,
+   "meaning": "A lymphocyte of B lineage that is capable of B cell mediated immunity. Also called: B lymphocyte; B-cell; B-lymphocyte. What somatic diversification of immune receptors via alternate splicing is: The process in which immune receptor genes are diversified through alternate splicing.",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "39845971": [
+     "Following stimulation, the B cell receptors undergo alternative splicing via an alternative terminator mechanism."
+    ]
+   },
+   "cell": "CL:0000236",
+   "objects": {
+    "somatic diversification of immune receptors via alternate splicing": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002563"
+    }
+   }
+  },
+  {
+   "id": "CL_0000451-function6",
+   "kind": "cell",
+   "agent": "dendritic cell",
+   "effect": "function",
+   "targets": [
+    "antigen processing and presentation following receptor mediated endocytosis"
+   ],
+   "need": 1,
+   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What antigen processing and presentation following receptor mediated endocytosis is: Antigen processing and presentation which is initiated by uptake of antigen receptor-mediated endocytosis.",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "42211058": [
+     "For instance, DCs can recognize specific ligands on the surface of OBs and internalize them via receptor-mediated endocytosis, thereby facilitating efficient antigen presentation."
+    ],
+    "41971684": [
+     "These proteins, whether intracellular or secreted, are processed in a manner akin to that of endogenous proteins.24 The proteasome breaks down cytosolic proteins into peptides, which are then attached to MHC-I molecules and displayed on the DC surface.13 To activate CD4+ T cells, peptides from extracellular or endocytosed proteins can be loaded onto MHC-II concurrently.25 Importantly, DCs can prime CD4⁺ Th1 cells with MHC-II and activate CD8⁺ T cells by “cross-presenting” vaccine-encoded antigens via MHC-I. IFN-γ, IL-2, and other cytokines secreted by CD4⁺ cells stimulate B cell antibody production, increase CTL cytotoxicity, and foster memory development.26,27 In the end, CD4⁺ helper cells increase and maintain the immune response, whereas activated CD8⁺ CTLs travel to tumors and directly kill cells exhibiting the neoantigen (Figure 1).27"
+    ],
+    "40855068": [
+     "Dendritic cells and macrophages can cross-present extracellular antigens on MHC class I molecules through both proteasome-dependent and proteasome-independent pathways [75–78].",
+     "For dendritic cells (DC), the immunoproteasome not only facilitates antigen processing but also broadly regulates gene expression, signaling pathways, and maturation."
+    ],
+    "40289962": [
+     "Within the MALT, distinct populations of dendritic cells (DCs) engage with dietary antigens and influence the outcome of the subsequent adaptive response, determining whether immunity or tolerance is induced."
+    ]
+   },
+   "cell": "CL:0000451",
+   "objects": {
+    "antigen processing and presentation following receptor mediated endocytosis": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002751"
+    }
+   }
+  },
+  {
+   "id": "CL_0000815-function6",
+   "kind": "cell",
+   "agent": "regulatory T cell",
+   "effect": "function",
+   "targets": [
+    "tolerance induction in mucosal-associated lymphoid tissue"
+   ],
+   "need": 1,
+   "meaning": "A T cell which regulates overall immune responses as well as the responses of other T cell subsets through direct cell-cell contact and cytokine release. Also called: regulatory T lymphocyte; regulatory T-cell; regulatory T-lymphocyte; Treg. What tolerance induction in mucosal-associated lymphoid tissue is: Tolerance induction taking place in the mucosal-associated lymphoid tissue (MALT).",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "41476721": [
+     "Mucosal associated lymphoid tissue (MALT) sites—where antigen-specific tolerogenic or immunogenic responses are moderated in part through regulatory T cells—are considered integral in balancing immunity and tolerance at portals of antigen entry to the body, such as the oral cavity, respiratory tract, gastrointestinal tract, and urogenital tract (24)."
+    ]
+   },
+   "cell": "CL:0000815",
+   "objects": {
+    "tolerance induction in mucosal-associated lymphoid tissue": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002401"
     }
    }
   }

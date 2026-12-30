@@ -9,7 +9,7 @@ PMC (seeded with the papers the repository already holds for the cell) for a quo
 one of its CL markers or one of its CL functions; each quote is in its paper word for word, and Opus rechecked every
 quote Haiku passed. A quote both pass gives that CL statement with the paper as evidence: ECO:0000304, author statement supported by traceable reference used in manual assertion.
 When the quote is about mouse cells the subject is the cell in a mouse context and the item sets `taxon := mouse`.
-579 statements on 247 cells. No person has checked these marks. -/
+584 statements on 247 cells. No person has checked these marks. -/
 
 namespace BioLean.Immune.CL
 open BioLean
@@ -90,7 +90,10 @@ def quoted_CL_0000084 : List Statement × List Statement × List Statement :=
    qCapableOfProcess CL_0000084 GO_0072683
     [quote 43032451 2026 "Downregulation of endothelial adhesion molecules impairs T cell traversal across the vessel wall, resulting in an immunologically “cold” tumor with immune exclusion." "not stated"],
    qMouseCapableOfProcess CL_0000084 GO_0072683
-    [quote 42419429 2026 "We also find, in a murine major-MHC-mismatched lung transplant model of IRI, that targeting TRPV4 activity prevents T cell extravasation, reduces donor-antigen-specific T cell activation, and promotes immunosuppression-mediated allograft acceptance." "mouse" (some Taxa.mouse)]])
+    [quote 42419429 2026 "We also find, in a murine major-MHC-mismatched lung transplant model of IRI, that targeting TRPV4 activity prevents T cell extravasation, reduces donor-antigen-specific T cell activation, and promotes immunosuppression-mediated allograft acceptance." "mouse" (some Taxa.mouse)],
+   qCapableOfProcess CL_0000084 GO_0090718
+    [quote 38235375 2023 "During the tumor progression, T cells are activated after recognizing tumor antigens and exert adaptive immune effector functions." "not stated",
+     quote 42123412 2026 "T cells are the core adaptive immune effector cells of intestinal immune tolerance and inflammatory responses, and their activation status and function are particularly critical in IBD." "not stated"]])
 
 /-- granulocyte: lineage, markers, functions -/
 def quoted_CL_0000094 : List Statement × List Statement × List Statement :=
@@ -349,12 +352,19 @@ def quoted_CL_0000451 : List Statement × List Statement × List Statement :=
      quote 39617785 2024 "While DCs can secrete a diverse array of cytokines that profoundly shape the immune milieu, exogenous cytokines are often needed to maintain the survival, proliferation, and differentiation of DCs, T cells, and B cells." "not stated"],
    qMouseCapableOfProcess CL_0000451 GO_0002371
     [quote 33440149 2021 "Bone-marrow-derived and/or splenic dendritic cells (DCs) grown in vitro at physiological resting stiffness have reduced proliferation, activation, and cytokine production compared with cells grown under higher stiffness, mimicking fibro-inflammatory disease." "mouse" (some Taxa.mouse)],
+   qCapableOfProcess CL_0000451 GO_0002401
+    [quote 40289962 2025 "Within the MALT, distinct populations of dendritic cells (DCs) engage with dietary antigens and influence the outcome of the subsequent adaptive response, determining whether immunity or tolerance is induced." "not stated"],
    qCapableOfProcess CL_0000451 GO_0002405
     [quote 9382745 1997 "In gut and nasal-associated lymphoid tissue, Salmonella are taken up by dendritic cells which form a dense cellular network in the dome regions of MALT." "not stated",
      quote 15681746 2004 "Dendritic cells (DCs) sample enteric antigens in the lamina propria and Peyer's patches, and transport them within the patch or to mesenteric nodes where they are presented to lymphocytes." "not stated"],
    qMouseCapableOfProcess CL_0000451 GO_0002405
     [quote 18268033 2008 "Intestinal dendritic cells (DCs) are believed to sample and present commensal bacteria to the gut-associated immune system to maintain immune homeostasis." "mouse" (some Taxa.mouse),
      quote 22155637 2012 "We describe an antigen sampling mechanism that occurs in PPs and involves cooperation between M cells of the follicle-associated epithelium and DCs of the subepithelial dome." "mouse" (some Taxa.mouse)],
+   qCapableOfProcess CL_0000451 GO_0002497
+    [quote 40855068 2025 "Dendritic cells and macrophages can cross-present extracellular antigens on MHC class I molecules through both proteasome-dependent and proteasome-independent pathways [75–78]." "not stated",
+     quote 40855068 2025 "For dendritic cells (DC), the immunoproteasome not only facilitates antigen processing but also broadly regulates gene expression, signaling pathways, and maturation." "not stated",
+     quote 41971684 2026 "The proteasome breaks down cytosolic proteins into peptides, which are then attached to MHC-I molecules and displayed on the DC surface." "not stated",
+     quote 41971684 2026 "These proteins, whether intracellular or secreted, are processed in a manner akin to that of endogenous proteins.24 The proteasome breaks down cytosolic proteins into peptides, which are then attached to MHC-I molecules and displayed on the DC surface.13 To activate CD4+ T cells, peptides from extracellular or endocytosed proteins can be loaded onto MHC-II concurrently.25 Importantly, DCs can prime CD4⁺ Th1 cells with MHC-II and activate CD8⁺ T cells by “cross-presenting” vaccine-encoded antigens via MHC-I. IFN-γ, IL-2, and other cytokines secreted by CD4⁺ cells stimulate B cell antibody production, increase CTL cytotoxicity, and foster memory development.26,27 In the end, CD4⁺ helper cells increase and maintain the immune response, whereas activated CD8⁺ CTLs travel to tumors and directly kill cells exhibiting the neoantigen (Figure 1).27" "not stated"],
    qCapableOfProcess CL_0000451 GO_0002750
     [quote 16556257 2006 "In this review we discuss the evidence that dendritic cells macropinocytose exogenous solute and subsequently present antigenic peptides derived from internalized material to T cells." "not stated"],
    qCapableOfProcess CL_0000451 GO_0002754
@@ -417,6 +427,8 @@ def quoted_CL_0000542 : List Statement × List Statement × List Statement :=
    qMouseParticipatesInProcess CL_0000542 GO_0002260
     [quote 7481803 1995 "Thus, CTLA-4 acts as a negative regulator of T cell activation and is vital for the control of lymphocyte homeostasis." "mouse" (some Taxa.mouse),
      quote 42583514 2026 "We also demonstrate that Tgfbr3 is dispensable for the maintenance of immune homeostasis, in contrast to Tgfbr1 and Tgfbr2 , either of which is essential for lymphocyte homeostasis." "mouse" (some Taxa.mouse)],
+   qParticipatesInProcess CL_0000542 GO_0002261
+    [quote 41467015 2023 "Macrophages can respond to a wide range of microbial products, and play an important role in maintaining intestinal lymphocyte homeostasis." "not stated"],
    qCapableOfProcess CL_0000542 GO_0001767
     [quote 15749731 2005 "A selective pharmacological inhibitor of classical PKC isoforms, Go6976, suppressed lymphocyte polarization and migration following CD44 ligation." "human"],
    qCapableOfProcess CL_0000542 GO_0002449
@@ -1288,7 +1300,9 @@ def quoted_CL_0000893 : List Statement × List Statement × List Statement :=
   ([],
    [qExpressesGene CL_0000893 HGNC_9832
     [quote 28344082 2017 "ZNF609 was also shown to be required for Rag1 and Rag2 expression in developing thymocytes (Reed et al., 2013)." "not stated"]],
-   [qParticipatesInProcess CL_0000893 GO_0033080
+   [qParticipatesInProcess CL_0000893 GO_0002463
+    [quote 41127478 2025 "This allows newly developing thymocytes to undergo negative selection if they are reactive to donor or recipient antigens, presented respectively by donor dendritic cells and recipient medullary thymic epithelium (Figure 1)." "human"],
+   qParticipatesInProcess CL_0000893 GO_0033080
     [quote 8409424 1993 "TNF-alpha can enhance the proliferation of human thymocytes stimulated by the comitogen Con A." "human",
      quote 17599070 2007 "PDK1 is also essential for Notch-mediated trophic and proliferative responses in thymocytes." "not stated",
      quote 17922946 2007 "Additionally, thymocyte proliferation is compromised in acutely-infected subjects." "not stated",

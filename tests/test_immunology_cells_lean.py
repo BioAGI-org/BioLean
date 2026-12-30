@@ -622,15 +622,16 @@ def test_g2_19f_batch_5_reviews_round_rereads_its_misses():
 
 def test_g2_19f_batch_6_reviews_round_rereads_its_misses():
     """G2.19f batch 7: batch 6's reviews round rereads its 9 misses and 3 mouse-only processes, unseeded and with GO
-    definitions; GO:0002404, pinned under its child GO:0002405, is not reread."""
+    definitions; GO:0002404, pinned under its child GO:0002405, is not reread. G2.19f-seeds-b confirmed GO:0002261
+    (lymphocyte), so `block-reviews` no longer lists it."""
     sys.path.insert(0, str(SCRIPT.parent))
     import cell_quotes as cq
     rnd, path = cq.block_round('G2.19f batch 6')
     assert rnd == 'g2.19f6-reviews' and rnd in cq.ROUNDS and cq.round_links(rnd) == path
     links = json.loads(path.read_text(encoding='utf-8'))['links']
     got = {o['curie'] for k in links for o in k['objects'].values()}
-    assert got == {'GO:0002346', 'GO:0002453', 'GO:0002454', 'GO:0045067', 'GO:0045068', 'GO:0002681', 'GO:0002261',
-                   'GO:0090718', 'GO:0002427', 'GO:0002466', 'GO:0034130', 'GO:0140635'}
+    assert got == {'GO:0002346', 'GO:0002453', 'GO:0002454', 'GO:0045067', 'GO:0045068', 'GO:0002681', 'GO:0090718',
+                   'GO:0002427', 'GO:0002466', 'GO:0034130', 'GO:0140635'}
     assert all(k['seed_pmids'] == [] for k in links)
 
 
@@ -650,7 +651,8 @@ def test_g2_19f_batch_7_reviews_round_rereads_its_misses():
 
 
 def test_g2_19f_batch_8_reviews_round_rereads_its_misses():
-    """G2.19f batch 9: batch 8's reviews round rereads its 18 misses and 1 mouse-only process, unseeded."""
+    """G2.19f batch 9: batch 8's reviews round rereads its 18 misses and 1 mouse-only process, unseeded. G2.19f-seeds-b
+    confirmed GO:0002463 (thymocyte), so `block-reviews` no longer lists it."""
     sys.path.insert(0, str(SCRIPT.parent))
     import cell_quotes as cq
     rnd, path = cq.block_round('G2.19f batch 8')
@@ -658,8 +660,8 @@ def test_g2_19f_batch_8_reviews_round_rereads_its_misses():
     links = json.loads(path.read_text(encoding='utf-8'))['links']
     got = {o['curie'] for k in links for o in k['objects'].values()}
     assert got == {'GO:0002203', 'GO:0002299', 'GO:0002338', 'GO:0002388', 'GO:0002389', 'GO:0002400', 'GO:0002401',
-                   'GO:0002463', 'GO:0002493', 'GO:0002494', 'GO:0002497', 'GO:0002498', 'GO:0002499', 'GO:0002563',
-                   'GO:0002745', 'GO:0002746', 'GO:0002748', 'GO:0002751', 'GO:0097282'}
+                   'GO:0002493', 'GO:0002494', 'GO:0002497', 'GO:0002498', 'GO:0002499', 'GO:0002563', 'GO:0002745',
+                   'GO:0002746', 'GO:0002748', 'GO:0002751', 'GO:0097282'}
     assert all(k['seed_pmids'] == [] for k in links)
 
 

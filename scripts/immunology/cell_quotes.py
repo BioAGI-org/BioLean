@@ -132,7 +132,8 @@ seeds-only into immune_cells-functions-g2.17e11 (`sound --round g2.17e11`).
 G2.19f-seeds: the G2.19f processes batches 6-10 and the gN-reviews rounds left without a sound human quote are
 reseeded with papers whose full text names the cell and the process, found by Europe PMC exact-phrase search
 (`# G2.19f-seeds` block of `cell_function_candidates.tsv`), and run seeds-only (`--max-papers 0`) into
-immune_cells-functions-g2.19f-seeds (`sound --round g2.19f-seeds`), as G2.17k.
+immune_cells-functions-g2.19f-seeds (`sound --round g2.19f-seeds`), as G2.17k. Its second slice (`# G2.19f-seeds-b`
+block) runs into the same round.
 G2.19g-a: batch 4's processes with mouse quotes only are reread in round g2.19f4-reviews (`block-reviews --block
 "G2.19f batch 4"`).
 

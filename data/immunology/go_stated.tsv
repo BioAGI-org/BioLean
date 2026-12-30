@@ -49,7 +49,7 @@ processes	GO:0002251	organ or tissue specific immune response	1	1
 processes	GO:0002252	immune effector process	1	1	
 processes	GO:0002253	activation of immune response	2	1	
 processes	GO:0002260	lymphocyte homeostasis	0	0	cells:quote
-processes	GO:0002261	mucosal lymphocyte homeostasis	0	0	
+processes	GO:0002261	mucosal lymphocyte homeostasis	0	0	cells:quote
 processes	GO:0002262	myeloid cell homeostasis	0	0	
 processes	GO:0002263	cell activation involved in immune response	1	1	
 processes	GO:0002264	endothelial cell activation involved in immune response	1	1	
@@ -149,7 +149,7 @@ processes	GO:0002389	tolerance induction in Peyer's patch	0	0
 processes	GO:0002394	tolerance induction in gut-associated lymphoid tissue	0	0	
 processes	GO:0002395	immune response in nasopharyngeal-associated lymphoid tissue	1	1	cells:cl
 processes	GO:0002400	tolerance induction in nasopharyngeal-associated lymphoid tissue	0	0	
-processes	GO:0002401	tolerance induction in mucosal-associated lymphoid tissue	0	0	
+processes	GO:0002401	tolerance induction in mucosal-associated lymphoid tissue	0	0	cells:quote
 processes	GO:0002402	B cell tolerance induction in mucosal-associated lymphoid tissue	0	0	
 processes	GO:0002403	T cell tolerance induction in mucosal-associated lymphoid tissue	0	0	
 processes	GO:0002404	antigen sampling in mucosal-associated lymphoid tissue	0	0	
@@ -205,7 +205,7 @@ processes	GO:0002459	adaptive immune response based on somatic recombination of 
 processes	GO:0002460	adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains	0	0	
 processes	GO:0002461	tolerance induction dependent upon immune response	1	1	
 processes	GO:0002462	tolerance induction to nonself antigen	0	0	
-processes	GO:0002463	central tolerance induction to nonself antigen	0	0	
+processes	GO:0002463	central tolerance induction to nonself antigen	0	0	cells:quote
 processes	GO:0002464	peripheral tolerance induction to nonself antigen	0	0	cells:quote
 processes	GO:0002465	peripheral tolerance induction	0	0	cells:quote
 processes	GO:0002466	peripheral tolerance induction to self antigen	0	0	cells:quote
@@ -239,7 +239,7 @@ processes	GO:0002493	lipid antigen assembly with MHC class Ib protein complex	0	
 processes	GO:0002494	lipid antigen transport	0	0	
 processes	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1	1	cells:gocam
 processes	GO:0002496	proteolysis associated with antigen processing and presentation	0	0	cells:quote
-processes	GO:0002497	proteasomal proteolysis associated with antigen processing and presentation	0	0	
+processes	GO:0002497	proteasomal proteolysis associated with antigen processing and presentation	0	0	cells:quote
 processes	GO:0002498	proteolysis within endoplasmic reticulum associated with antigen processing and presentation	0	0	
 processes	GO:0002499	proteolysis within endosome associated with antigen processing and presentation	0	0	
 processes	GO:0002500	proteolysis within lysosome associated with antigen processing and presentation	0	0	cells:quote
@@ -620,7 +620,7 @@ processes	GO:0090714	innate immunity memory response	0	0	cells:quote
 processes	GO:0090715	immunological memory formation process	0	0	
 processes	GO:0090716	adaptive immune memory response	1	1	
 processes	GO:0090717	adaptive immune memory response involving T cells and B cells	2	1	
-processes	GO:0090718	adaptive immune effector response	0	0	
+processes	GO:0090718	adaptive immune effector response	0	0	cells:quote
 processes	GO:0090719	adaptive immune effector response involving T cells and B lineage cells	0	0	cells:quote
 processes	GO:0090720	primary adaptive immune response	1	1	
 processes	GO:0090721	primary adaptive immune response involving T cells and B cells	1	1	
