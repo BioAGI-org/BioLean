@@ -1,5 +1,8 @@
 # Which observations would settle a Claude Conjecture?
 
+[Project Crux](crux.md) extends this pilot across all 270 entries and reports where
+the program still needs scientific judgment.
+
 The [evidence follow-up](conjecture-evidence.md) locates the peanut runs, tests a mouse
 expression prediction and extends the pilot to five questions.
 
