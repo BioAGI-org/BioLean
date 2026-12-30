@@ -9933,6 +9933,253 @@
      "curie": "GO:0002493"
     }
    }
+  },
+  {
+   "id": "CL_0009114-function",
+   "kind": "cell",
+   "agent": "monocytoid B cell",
+   "effect": "function",
+   "targets": [
+    "somatic hypermutation of immunoglobulin genes",
+    "B cell proliferation"
+   ],
+   "need": 1,
+   "meaning": "A B cell found in the perisinusoidal area of a lymph node. In humans, monocytoid B cells are a morphologically distinct B cell population\\n(oval nuclei, abundant cytoplasm, monocyte-like appearance), share many similarities with marginal zone B cells including marker expression, and are increased in disease settings.",
+   "seed_pmids": [
+    "22486786",
+    "15832082",
+    "30874345",
+    "33324003",
+    "10515883"
+   ],
+   "seed_sentences": {
+    "22486786": [
+     "Proliferation, ongoing mutation as well as expression of AID, combined, is evidence that monocytoid B cells acquire the mutations in the extrafollicular perisinusoidal area of the lymph node and pleads against a postgerminal centre B cell origin."
+    ],
+    "15832082": [
+     "Monocytoid cells are a subset of B lymphocytes with characteristic morphology and immunophenotype, which proliferate in a broad variety of reactive lymph node conditions."
+    ],
+    "30874345": [
+     "These cells lack expression of memory (CD27) and germinal center (BCL6) markers, and several lines of evidence suggest that monocytoid B cells may be undergoing extrafollicular activation and differentiation which include: active proliferation, expression of AID/AICDA and the presence of a substantial population of class switched cells that express mutated IgG transcripts that appeared to be locally generated (85, 88)."
+    ]
+   },
+   "cell": "CL:0009114",
+   "objects": {
+    "somatic hypermutation of immunoglobulin genes": {
+     "rel": "RO:0002215",
+     "curie": "GO:0016446"
+    },
+    "B cell proliferation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0042100"
+    }
+   }
+  },
+  {
+   "id": "CL_0000582-function2",
+   "kind": "cell",
+   "agent": "neutrophilic metamyelocyte",
+   "effect": "function",
+   "targets": [
+    "phagocytosis",
+    "neutrophil migration"
+   ],
+   "need": 1,
+   "meaning": "A neutrophil precursor in the granulocytic series, being a cell intermediate in development between a myelocyte and the band form neutrophil. The protein synthesis seen in earlier stages decreases or stops; the nucleus becomes indented where the indentation is smaller than half the distance to the farthest nuclear margin; chromatin becomes coarse and clumped; specific granules predominate while primary granules are rare; and the cytoplasm becomes amphophilic like that of a mature granulocyte. This cell type is integrin alpha-M-positive, CD13-negative, CD15-positive, CD16-positive, CD33-positive, CD24-positive, fMLP receptor-negative and has expression of C/EBP-a, C/EBP-e, PU.1 transcription factor, lactotransferrin, myeloperoxidase and neutrophil gelatinase associated lipocalin. Also called: juvenile neutrophil.",
+   "seed_pmids": [
+    "30619354",
+    "3304391",
+    "33936029",
+    "10618520",
+    "12560239",
+    "15514007"
+   ],
+   "seed_sentences": {
+    "30619354": [
+     "Neutrophils are known to phagocytose iRBC in vivo as observed in blood films from children (35) and in bone marrow aspirates which show phagocytosis of merozoites and occasionally trophozoites by neutrophils and neutrophil metamyelocytes (neutrophil precursors undergoing granulopoiesis) (36)."
+    ],
+    "3304391": [
+     "Various abnormalities were found including: (1) an increase in plasma cells and macrophages, sometimes to a marked degree; (2) phagocytosis of parasitized red cells by macrophages and of merozoites by neutrophil metamyelocytes, neutrophil granulocytes and macrophages; (3) an increase in the proportion of eosinophil granulocytes and their precursors; (4) the presence of giant metamyelocytes; and (5) morphological abnormalities of erythroblasts, particularly irregularly-shaped nuclei and karyorrhexis."
+    ],
+    "33936029": [
+     "Metamyelocytes are the first stage to perform transmigration and diapedesis through a vessel wall, which correlates with gelatinase granule formation."
+    ]
+   },
+   "cell": "CL:0000582",
+   "objects": {
+    "phagocytosis": {
+     "rel": "RO:0002215",
+     "curie": "GO:0006909"
+    },
+    "neutrophil migration": {
+     "rel": "RO:0002215",
+     "curie": "GO:1990266"
+    }
+   }
+  },
+  {
+   "id": "CL_0002037-function2",
+   "kind": "cell",
+   "agent": "CD2-positive, CD5-positive, CD44-positive alpha-beta intraepithelial T cell",
+   "effect": "function",
+   "targets": [
+    "negative regulation of T cell proliferation"
+   ],
+   "need": 1,
+   "meaning": "Intraepithelial T cells with a memory phenotype of CD2-positive, CD5-positive, and CD44-positive. Also called: memory alpha beta IEL.",
+   "seed_pmids": [
+    "27198196",
+    "16048545"
+   ],
+   "seed_sentences": {
+    "27198196": [
+     "CD4+ induced IELs inhibit T-cell proliferation in vitro by a mechanism dependent on LAG-3, CTLA-4 and transforming growth factor-beta (TGF-β).",
+     "WT-CD4+ induced IELs efficiently suppressed responder T-cell proliferation in vitro, although CD4+ T cells from WT-MLN did not (Fig. 8d)."
+    ]
+   },
+   "cell": "CL:0002037",
+   "objects": {
+    "negative regulation of T cell proliferation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0042130"
+    }
+   }
+  },
+  {
+   "id": "CL_0009081-function",
+   "kind": "cell",
+   "agent": "specified double negative thymocyte (Homo sapiens)",
+   "effect": "function",
+   "targets": [
+    "T cell receptor V(D)J recombination"
+   ],
+   "need": 1,
+   "meaning": "The human equivalent of a DN2 thymocyte; typically contains two phases, in the latter of which these thymocytes begin the process of beta selection.",
+   "seed_pmids": [
+    "15928199",
+    "38562929",
+    "25135298",
+    "32304633",
+    "30949166"
+   ],
+   "seed_sentences": {
+    "15928199": [
+     "TCRB rearrangement starts at the CD34+CD38+CD1a- stage and complete in-frame TCRB rearrangements were first detected in the immature single positive stage.",
+     "The first TCRG rearrangements (Vγ-Jγ1.1/2.1) were detected in the CD34+CD38+CD1a− thymic subset, earlier than we reported previously (4), and one stage after the initiation of TCRD rearrangement."
+    ],
+    "38562929": [
+     "TCRB gene rearrangement begins at the CD34+CD38+CD1a- stage, followed by the expression of CD4 and the immature single positive CD4+ T cells (CD4 ISP) (35)."
+    ],
+    "25135298": [
+     "As previously reported (Dik et al., 2005), Dδ2-Dδ3 rearrangements were readily detected in CD34+/CD1a− thymocytes, whereas Dδ2-Jδ1 rearrangements were detected at a lower level."
+    ]
+   },
+   "cell": "CL:0009081",
+   "objects": {
+    "T cell receptor V(D)J recombination": {
+     "rel": "RO:0002215",
+     "curie": "GO:0033153"
+    }
+   }
+  },
+  {
+   "id": "CL_0009082-function",
+   "kind": "cell",
+   "agent": "committed double negative thymocyte (Homo sapiens)",
+   "effect": "function",
+   "targets": [
+    "T cell receptor V(D)J recombination"
+   ],
+   "need": 1,
+   "meaning": "The human equivalent of a DN3 thymocyte; these thymocytes finish the process of beta selection.",
+   "seed_pmids": [
+    "35967340",
+    "25135298",
+    "28163708",
+    "32304633",
+    "30949166"
+   ],
+   "seed_sentences": {
+    "35967340": [
+     "From here onwards, committed thymocytes start to rearrange their δ, γ and β T cell receptor (TCR) chains in a process known as V(D)J recombination, mediated by the Recombination-Activating Gene (RAG) proteins (17)."
+    ],
+    "25135298": [
+     "In CD34+/CD1a+ thymocytes, Dδ2-Jδ1 rearrangement reached maximum levels and Dδ2-Dδ3 rearrangement declined (Fig. 2, A and B)."
+    ],
+    "28163708": [
+     "αβ T-cell committed thymocytes have initiated or completed TCRB gene rearrangements."
+    ]
+   },
+   "cell": "CL:0009082",
+   "objects": {
+    "T cell receptor V(D)J recombination": {
+     "rel": "RO:0002215",
+     "curie": "GO:0033153"
+    }
+   }
+  },
+  {
+   "id": "CL_0002103-function2",
+   "kind": "cell",
+   "agent": "IgG-positive double negative memory B cell",
+   "effect": "function",
+   "targets": [
+    "antigen processing and presentation",
+    "B cell proliferation"
+   ],
+   "need": 1,
+   "meaning": "An IgG-positive double negative memory B cell is a double negative memory B cell with the phenotype IgG-positive, IgD-negative, and CD27-negative. Also called: IgG+ dn memory B cell; IgG+ dn memory B lymphocyte; IgG+ dn memory B-cell; IgG+ dn memory B-lymphocyte; IgG+ double negative memory B cell; IgG+ double negative memory B lymphocyte; IgG+ double negative memory B-cell; IgG+ double negative memory B-lymphocyte; IgG-positive dn memory B cell; IgG-positive dn memory B lymphocyte; IgG-positive dn memory B-cell; IgG-positive dn memory B-lymphocyte; IgG-positive double negative memory B lymphocyte; IgG-positive double negative memory B-cell; IgG-positive double negative memory B-lymphocyte.",
+   "seed_pmids": [
+    "37868967",
+    "34758841",
+    "20123131"
+   ],
+   "seed_sentences": {
+    "37868967": [
+     "The functional prowess of TIL-B cells in inciting T cell effector responses is exemplified in ovarian and liver cancer, where atypical CD20+CD27-IgG+ memory B cells colocalizing with CD8+ T cells had the ability to present antigens, and the coexistence of both cells benefited prognosis (142, 151)."
+    ],
+    "34758841": [
+     "IgM+ atypical MBCs are short-lived cells that may be derived from naïve B cells and IgM+ FcRL5− MBCs, while IgG+ atypical MBCs undergo higher rates of clonal expansion and appear most strongly connected with FcRL5+ IgG+ classical MBCs."
+    ]
+   },
+   "cell": "CL:0002103",
+   "objects": {
+    "antigen processing and presentation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0019882"
+    },
+    "B cell proliferation": {
+     "rel": "RO:0002215",
+     "curie": "GO:0042100"
+    }
+   }
+  },
+  {
+   "id": "CL_0002117-function2",
+   "kind": "cell",
+   "agent": "IgG-negative class switched memory B cell",
+   "effect": "function",
+   "targets": [
+    "interleukin-10 production"
+   ],
+   "need": 1,
+   "meaning": "A class switched memory B cell that lacks IgG on the cell surface. Also called: IgG- class switched memory B cell; IgG- class switched memory B lymphocyte; IgG- class switched memory B-cell; IgG- class switched memory B-lymphocyte; IgG-negative class switched memory B lymphocyte; IgG-negative class switched memory B-cell; IgG-negative class switched memory B-lymphocyte.",
+   "seed_pmids": [
+    "40449958",
+    "20123131"
+   ],
+   "seed_sentences": {
+    "40449958": [
+     "Dot plots of cluster abundance confirmed seven clusters as significantly more abundant in the “no toxicity” patients at baseline: IL-10+plasmablast populations (Clusters 6, 9, 10); DN IgD-CD27- populations (Clusters 4, 7, 12); and an alternatively class-switched IgG- memory B cell population expressing IL-10 and CD95 (Cluster 11)."
+    ]
+   },
+   "cell": "CL:0002117",
+   "objects": {
+    "interleukin-10 production": {
+     "rel": "RO:0002215",
+     "curie": "GO:0032613"
+    }
+   }
   }
  ]
 }

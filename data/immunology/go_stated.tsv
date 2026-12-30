@@ -658,7 +658,7 @@ processes	GO:1904157	DN4 thymocyte differentiation	0	0
 processes	GO:1904784	NLRP1 inflammasome complex assembly	1	8	gocam:gocam
 processes	GO:1905517	macrophage migration	0	0	cells:quote
 processes	GO:1990117	B cell receptor apoptotic signaling pathway	1	1	
-processes	GO:1990266	neutrophil migration	4	3	cells:logdef
+processes	GO:1990266	neutrophil migration	4	3	cells:logdef cells:quote
 processes	GO:1990959	eosinophil homeostasis	0	0	cells:quote
 processes	GO:1990960	basophil homeostasis	0	0	cells:quote
 genes	RNAcentral:URS000006FDD4_9606	hsa-miR-19a-3p	5	4	
