@@ -84,11 +84,10 @@
     "tolerance induction in nasopharyngeal-associated lymphoid tissue",
     "lipid antigen assembly with MHC class Ib protein complex",
     "lipid antigen transport",
-    "antigen processing and presentation following pinocytosis",
-    "antigen processing and presentation following receptor mediated endocytosis"
+    "antigen processing and presentation following pinocytosis"
    ],
    "need": 1,
-   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What tolerance induction in Peyer's patch is: Tolerance induction taking place in the Peyer's patches. What tolerance induction in nasopharyngeal-associated lymphoid tissue is: Tolerance induction taking place in the nasopharyngeal-associated lymphoid tissue (NALT). What lipid antigen assembly with MHC class Ib protein complex is: The binding of a lipid antigen to the antigen binding groove of an MHC class Ib protein complex. Class Ib here refers to non-classical class I molecules, such as those of the CD1 gene family. What lipid antigen transport is: The directed movement of a lipid antigen into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. What antigen processing and presentation following pinocytosis is: Antigen processing and presentation which is initiated by uptake of antigen via pinocytosis. What antigen processing and presentation following receptor mediated endocytosis is: Antigen processing and presentation which is initiated by uptake of antigen receptor-mediated endocytosis.",
+   "meaning": "A cell of hematopoietic origin, typically resident in particular tissues, specialized in the uptake, processing, and transport of antigens to lymph nodes for the purpose of stimulating an immune response via T cell activation. These cells are lineage negative (CD3-negative, CD19-negative, CD34-negative, and CD56-negative). What tolerance induction in Peyer's patch is: Tolerance induction taking place in the Peyer's patches. What tolerance induction in nasopharyngeal-associated lymphoid tissue is: Tolerance induction taking place in the nasopharyngeal-associated lymphoid tissue (NALT). What lipid antigen assembly with MHC class Ib protein complex is: The binding of a lipid antigen to the antigen binding groove of an MHC class Ib protein complex. Class Ib here refers to non-classical class I molecules, such as those of the CD1 gene family. What lipid antigen transport is: The directed movement of a lipid antigen into, out of or within a cell, or between cells, by means of some agent such as a transporter or pore. What antigen processing and presentation following pinocytosis is: Antigen processing and presentation which is initiated by uptake of antigen via pinocytosis.",
    "seed_pmids": [],
    "cell": "CL:0000451",
    "objects": {
@@ -111,10 +110,6 @@
     "antigen processing and presentation following pinocytosis": {
      "rel": "RO:0002215",
      "curie": "GO:0002746"
-    },
-    "antigen processing and presentation following receptor mediated endocytosis": {
-     "rel": "RO:0002215",
-     "curie": "GO:0002751"
     }
    }
   },
@@ -186,25 +181,6 @@
    }
   },
   {
-   "id": "CL_0000893-function5",
-   "kind": "cell",
-   "agent": "thymocyte",
-   "effect": "function",
-   "targets": [
-    "central tolerance induction to nonself antigen (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)"
-   ],
-   "need": 1,
-   "meaning": "An immature T cell located in the thymus. Also called: thymic lymphocyte. What central tolerance induction to nonself antigen is: Tolerance induction to nonself antigens in the central lymphoid organs.",
-   "seed_pmids": [],
-   "cell": "CL:0000893",
-   "objects": {
-    "central tolerance induction to nonself antigen (cells of this type undergo it: the quote must say they are what it acts on, not that they do it to others)": {
-     "rel": "RO:0000056",
-     "curie": "GO:0002463"
-    }
-   }
-  },
-  {
    "id": "CL_0000786-function2",
    "kind": "cell",
    "agent": "plasma cell",
@@ -220,6 +196,54 @@
     "immunoglobulin-mediated neutralization": {
      "rel": "RO:0002215",
      "curie": "GO:0097282"
+    }
+   }
+  },
+  {
+   "id": "CL_0000236-function10",
+   "kind": "cell",
+   "agent": "B cell",
+   "effect": "function",
+   "targets": [
+    "somatic diversification of immune receptors via alternate splicing"
+   ],
+   "need": 1,
+   "meaning": "A lymphocyte of B lineage that is capable of B cell mediated immunity. Also called: B lymphocyte; B-cell; B-lymphocyte. What somatic diversification of immune receptors via alternate splicing is: The process in which immune receptor genes are diversified through alternate splicing.",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "39845971": [
+     "Following stimulation, the B cell receptors undergo alternative splicing via an alternative terminator mechanism."
+    ]
+   },
+   "cell": "CL:0000236",
+   "objects": {
+    "somatic diversification of immune receptors via alternate splicing": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002563"
+    }
+   }
+  },
+  {
+   "id": "CL_0000815-function6",
+   "kind": "cell",
+   "agent": "regulatory T cell",
+   "effect": "function",
+   "targets": [
+    "tolerance induction in mucosal-associated lymphoid tissue"
+   ],
+   "need": 1,
+   "meaning": "A T cell which regulates overall immune responses as well as the responses of other T cell subsets through direct cell-cell contact and cytokine release. Also called: regulatory T lymphocyte; regulatory T-cell; regulatory T-lymphocyte; Treg. What tolerance induction in mucosal-associated lymphoid tissue is: Tolerance induction taking place in the mucosal-associated lymphoid tissue (MALT).",
+   "seed_pmids": [],
+   "seed_sentences": {
+    "41476721": [
+     "Mucosal associated lymphoid tissue (MALT) sites—where antigen-specific tolerogenic or immunogenic responses are moderated in part through regulatory T cells—are considered integral in balancing immunity and tolerance at portals of antigen entry to the body, such as the oral cavity, respiratory tract, gastrointestinal tract, and urogenital tract (24)."
+    ]
+   },
+   "cell": "CL:0000815",
+   "objects": {
+    "tolerance induction in mucosal-associated lymphoid tissue": {
+     "rel": "RO:0002215",
+     "curie": "GO:0002401"
     }
    }
   }
