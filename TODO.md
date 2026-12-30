@@ -62,7 +62,21 @@ Each goal needs a measure that a script can compute. The measures below are prop
 | G3 | Model 10 diseases on the scale of Parkinson's to 90 percent coverage, and 100 smaller diseases | per disease, the lowest share of four outside checklists (symptoms, genes, treatments, steps) joined to the model by links with 2 sound quotes each (1 for small diseases); G3 counts diseases at 90 or more | 0 of 10 large, 5 of 100 small (cystinosis, G3.15z-c; atypical HUS, G3.12k; sickle cell, G3.12n; cystic fibrosis, G3.12r-s; malaria, G3.32-n). Per-disease figures (lowest share, each checklist, which sets the floor) are generated into `docs/g3-figures.md` by `g3.py --write-figures` (C27); their history to C27 is in `docs/g3-history.md` |
 
 ## In progress
+- **G2.17e batch 12 (redo)** (Opus 5.5, thread `t3/g2-17e-batch-12...`, 2026-12-30). Fresh search slice of
+  immune cells one function short (G2 floor = cells, 52.3%). The 2026-12-29 attempt stalled 17h and was cancelled
+  (nothing landed). Next step if it stops part-way: the batch 11/11b recipe in its done-log.
+- **G2.19f-seeds remainder (validate & land)** (Opus 5.5, branch `t3/g2-19f-seeds-remainder-phrase-search-the`,
+  2026-12-30). The 2026-12-29 carbon child's Haiku+Opus recheck output (8 links meet bar) was rescued as a WIP commit
+  and pushed; this child validates which processes are genuinely new/sound and opens the PR. Next step if it stops:
+  the WIP commit is on that branch.
+
 ## Ready
+- **Step-out: pre-seed cell/process functions from GO-CAM or QuickGO instead of phrase-searching by hand** (investigate,
+  medium; coordinator 2026-12-30). The G2.17e / G2.19f grind is manual Europe PMC phrase-search for a sentence tying a
+  CL cell (or GO process) to a GO function with a human quote. GO-CAM causal models and EBI QuickGO annotations already
+  carry gene/cell → GO-process associations with PMID evidence. Check whether importing these (filtered to human,
+  experimental evidence codes) can pre-generate candidate links so the pipeline only has to verify quotes, not discover
+  them. If yes, it could retire most of the remaining cell/process search backlog. Decide feasibility before building.
 - **C-conjectures-b** (from PR 746). Recover the versioned 98-locus table and verify what remains of IBONE's matching
   peanut F1s. Check the 13-lineage table if released. See `docs/conjecture-evidence.md` before any new analysis.
 - **G2.17e batch 10 follow-up-a: search the corrected iNKT pins** (small; from G2.17e batch 10 follow-up). Stage
