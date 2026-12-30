@@ -1,5 +1,8 @@
 # Which observations would settle a Claude Conjecture?
 
+The [evidence follow-up](conjecture-evidence.md) locates the peanut runs, tests a mouse
+expression prediction and extends the pilot to five questions.
+
 **Start with [peanut leaf expression](https://conjectures.claude.com/genome-gazing/232).**
 The published comparison leaves two simple rules standing. The same allele is both maternal
 and from one particular parent strain. Reversing parentage makes those rules predict opposite
@@ -190,7 +193,7 @@ uv run --locked pytest -q tests/test_conjectures.py
 uv run --locked python scripts/conjectures/check_sources.py
 ```
 
-**Next decision.** Seek the locus-level eligibility list and matched reciprocal leaf data for
+**Next decision.** Obtain the locus-level eligibility list and matched reciprocal leaf data for
 232 first. Freeze the comparison and missingness rules before inspecting new labels. If only
 forward data are available, keep the statement open and prioritize the independent 273 audit.
 Before expanding the sample, record the eligible catalogue denominator, costs, conflicts,

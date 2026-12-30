@@ -160,6 +160,7 @@ The witness worlds below are logical counterexamples, never observations. -/
 
 inductive Test
   | repeatForward | reciprocal | family | others | phylogeny
+  | originByMembership | resolveSpecies
   deriving DecidableEq, Repr
 
 def menu : List Test := [.repeatForward, .reciprocal, .family, .others, .phylogeny]

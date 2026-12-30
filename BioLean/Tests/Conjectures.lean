@@ -1,4 +1,4 @@
-import BioLean.Examples.ClaudeConjectures
+import BioLean.Examples.ConjectureFollowup
 
 /-!
 # Replay and adversarial checks for the open-statement pilot
@@ -14,6 +14,8 @@ open Proto.Conjectures Examples.ClaudeConjectures ConjectureData
 example : Peanut.question.opinion = Opinion.vacuous := proposal_vacuous ..
 example : Shark.question.opinion = Opinion.vacuous := proposal_vacuous ..
 example : HairCells.question.opinion = Opinion.vacuous := proposal_vacuous ..
+example : Hotspots.question.opinion = Opinion.vacuous := proposal_vacuous ..
+example : Lepidoptera.question.opinion = Opinion.vacuous := proposal_vacuous ..
 
 -- Negative type check. The textbook's quantifier and context prevent this shortcut.
 example : ALevel.AQA38.aqa_3_8_2_2_3_h.claim ≠
@@ -81,6 +83,26 @@ example : HairCells.lineage [some false, some false, some false, none, none] =
     some .missed := by decide +kernel
 example : HairCells.lineage (List.replicate 6 (some true)) = none := by decide +kernel
 
+-- A guarantee on all 78 sites need not survive restricting to the 38 unlisted ones.
+example : Hotspots.whole.atLeast (majority Hotspots.total) = .met := by decide +kernel
+example : Hotspots.retained = ⟨1, 38, by decide⟩ := by decide +kernel
+example : Hotspots.assess 0 0 = some .unresolved := by decide +kernel
+example : Hotspots.assess 19 18 = some .unresolved := by decide +kernel
+example : Hotspots.assess 20 18 = some .met := by decide +kernel
+example : Hotspots.assess 19 19 = some .missed := by decide +kernel
+-- All maternal sites cannot fit in the 40 removed positions.
+example : Hotspots.assess 0 38 = none := by decide +kernel
+example : Hotspots.assess 20 19 = none := by decide +kernel
+
+-- Freezing the meaning of "shared" matters. Only three species are undetermined.
+example : Lepidoptera.species = 16 ∧ Lepidoptera.unknown = 3 := by decide +kernel
+example : Lepidoptera.assess false 0 0 = some .unresolved := by decide +kernel
+example : Lepidoptera.assess true 0 0 = some .met := by decide +kernel
+example : Lepidoptera.assess false 0 2 = some .unresolved := by decide +kernel
+example : Lepidoptera.assess false 1 0 = some .met := by decide +kernel
+example : Lepidoptera.assess false 0 3 = some .missed := by decide +kernel
+example : Lepidoptera.assess false 1 3 = none := by decide +kernel
+
 -- Exhaustive panels. Costs here count complete readouts, not currency or sample size.
 #guard panels 0 == [[]]
 #guard (panels 1).length == 2 && (panels 1).contains [.reciprocal] && (panels 1).contains [.phylogeny]
@@ -93,6 +115,10 @@ example : HairCells.lineage (List.replicate 6 (some true)) = none := by decide +
 #guard cheapest menu (fun _ => 1) [imprintMechanism] 1 == []
 #guard cheapest menu (fun | .phylogeny | .reciprocal => 3 | _ => 1) questions 1 ==
   [[.family, .others]]
+#guard extendedPanels 4 == [[.reciprocal, .phylogeny, .originByMembership, .resolveSpecies]]
+#guard extendedPanels 5 ==
+  [[.reciprocal, .family, .others, .phylogeny, .originByMembership, .resolveSpecies]]
+#guard extendedPanels 6 == []
 
 namespace Control
 open Peanut
@@ -148,21 +174,26 @@ private def testName : Test → String
   | .family => "family"
   | .others => "others"
   | .phylogeny => "phylogeny"
+  | .originByMembership => "origin by database membership"
+  | .resolveSpecies => "resolve species"
 
 private def plans (ps : List (List Test)) : String :=
   String.intercalate " or " (ps.map fun ts =>
     if ts.isEmpty then "no new readout" else String.intercalate " + " (ts.map testName))
 
 def report : IO Unit := do
-  for s in [Peanut.question, Shark.question, HairCells.question] do
+  for s in [Peanut.question, Shark.question, HairCells.question, Hotspots.question, Lepidoptera.question] do
     IO.println s!"{s.id} {s.opinion} {s.claim}"
   IO.println s!"#232 forward {lowMaternal.1}/{lowMaternal.2}, {Peanut.afterForward.length} rules remain"
   IO.println s!"#232 reciprocal unresolved {Peanut.assess 0 0 == some .unresolved}, mechanism identifiable {imprintMechanism menu}"
   IO.println s!"#22 RNA majority {Shark.rnaMajority}, functional roster missing"
   IO.println s!"#273 reported panel meets threshold {HairCells.published == some .met}, outside-placental 25% test {HairCells.outsideQuarter}"
+  IO.println s!"#152 possible maternal sites among {Hotspots.unlisted} unlisted: {Hotspots.retained.lo}–{Hotspots.retained.hi}"
+  IO.println s!"#49 shared in {Lepidoptera.shared}/{Lepidoptera.species} species, {Lepidoptera.unknown} undetermined"
   for n in [1, 2, 3] do
     IO.println s!"Minimum readouts for {n} questions: {plans (panels n)}"
     IO.println s!"  Accepting the published #273 count: {plans (withPublished n)}"
+  IO.println s!"Minimum for all five scoped questions: {plans (extendedPanels 5)}"
   IO.println s!"Xu S6: {(paternal.map Control.infer).count (some .maternal)}/{paternal.length} maternal-low"
   IO.println s!"Xu S8: {(accession.map Control.infer).countP Control.fixed}/{accession.length} fixed-strain"
   IO.println s!"Abstentions: {Control.abstentions}"

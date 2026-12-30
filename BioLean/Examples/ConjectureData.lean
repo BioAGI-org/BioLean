@@ -1,5 +1,5 @@
 /-! Counts checked by scripts/conjectures/check_sources.py. See docs/conjectures.md.
-Anthropic, Claude Conjectures, Genome Gazing, consulted 2026-12-29.
+Anthropic, Claude Conjectures, Genome Gazing, consulted 2026-12-30.
 The control counts are adapted from Xu et al. (2014), doi:10.1093/nar/gku375,
 Tables S6 and S8, https://creativecommons.org/licenses/by/3.0/ . -/
 
@@ -10,6 +10,11 @@ def lowMaternal : Nat × Nat := (64, 98)    -- #232, Fig. 3a, one direction
 def sixGeneLosses : Nat × Nat := (72, 104) -- #273, discovery, events
 def newLineages : Nat × Nat := (4, 13)   -- #273, replication, affected lineages
 def nonPlacental : Nat × Nat := (14, 78)  -- #273, outgroup, events
+
+-- #49, Fig. 3a. Shared, partly shared, absent, undetermined (species).
+def sharing : Nat × Nat × Nat × Nat := (8, 3, 2, 3)
+-- #152, Figs. 3 and 4. Total sites, assigned maternal, absent from gnomAD.
+def hotspots : Nat × Nat × Nat := (78, 41, 38)
 
 -- Each site gives maternal then paternal reads, first with ZB107 as mother,
 -- then with ZB306 as mother. Each gene is one control regardless of site count.
